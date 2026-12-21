@@ -1,0 +1,702 @@
+[
+  {
+    "question": "The Great Bath was found at:",
+    "options": [
+      "Kalibangan",
+      "Harappa",
+      "Lothal",
+      "Mohenjo-daro"
+    ],
+    "correctAnswer": 3,
+    "explanation": "It is in present-day Sindh.",
+    "date": "Sample General Knowledge",
+    "topic": "",
+    "subject": "General Knowledge"
+  },
+  {
+    "question": "Where did the Buddha deliver his first sermon?",
+    "options": [
+      "Kushinagar",
+      "Lumbini",
+      "Bodh Gaya",
+      "Sarnath"
+    ],
+    "correctAnswer": 3,
+    "explanation": "The event is called Dharmachakra Pravartana.",
+    "date": "Sample General Knowledge",
+    "topic": "",
+    "subject": "General Knowledge"
+  },
+  {
+    "question": "Who composed the Prayag Prashasti praising Samudragupta?",
+    "options": [
+      "Kalidasa",
+      "Ravikirti",
+      "Harishena",
+      "Banabhatta"
+    ],
+    "correctAnswer": 2,
+    "explanation": "It is on the Allahabad Pillar.",
+    "date": "Sample General Knowledge",
+    "topic": "",
+    "subject": "General Knowledge"
+  },
+  {
+    "question": "Which ruler assumed the title 'Gangaikonda'?",
+    "options": [
+      "Rajaraja I",
+      "Rajendra I",
+      "Parantaka I",
+      "Kulottunga I"
+    ],
+    "correctAnswer": 1,
+    "explanation": "It marked his Ganga expedition.",
+    "date": "Sample General Knowledge",
+    "topic": "",
+    "subject": "General Knowledge"
+  },
+  {
+    "question": "Who introduced token currency?",
+    "options": [
+      "Muhammad bin Tughlaq",
+      "Balban",
+      "Firoz Shah Tughlaq",
+      "Alauddin Khalji"
+    ],
+    "correctAnswer": 0,
+    "explanation": "The experiment failed due to forgery.",
+    "date": "Sample General Knowledge",
+    "topic": "",
+    "subject": "General Knowledge"
+  },
+  {
+    "question": "Who wrote the Ain-i-Akbari?",
+    "options": [
+      "Todar Mal",
+      "Faizi",
+      "Badauni",
+      "Abul Fazl"
+    ],
+    "correctAnswer": 3,
+    "explanation": "It is part of the Akbarnama.",
+    "date": "Sample General Knowledge",
+    "topic": "",
+    "subject": "General Knowledge"
+  },
+  {
+    "question": "The Permanent Settlement of 1793 was introduced by:",
+    "options": [
+      "Lord Wellesley",
+      "Lord Dalhousie",
+      "Warren Hastings",
+      "Lord Cornwallis"
+    ],
+    "correctAnswer": 3,
+    "explanation": "It fixed land revenue with zamindars.",
+    "date": "Sample General Knowledge",
+    "topic": "",
+    "subject": "General Knowledge"
+  },
+  {
+    "question": "The Jallianwala Bagh massacre took place in:",
+    "options": [
+      "1931",
+      "1905",
+      "1920",
+      "1919"
+    ],
+    "correctAnswer": 3,
+    "explanation": "It occurred on 13 April 1919.",
+    "date": "Sample General Knowledge",
+    "topic": "",
+    "subject": "General Knowledge"
+  },
+  {
+    "question": "Who chaired the Drafting Committee?",
+    "options": [
+      "Jawaharlal Nehru",
+      "B. R. Ambedkar",
+      "Rajendra Prasad",
+      "B. N. Rau"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Rajendra Prasad presided over the Assembly.",
+    "date": "Sample General Knowledge",
+    "topic": "",
+    "subject": "General Knowledge"
+  },
+  {
+    "question": "Who administers the oath to the President of India?",
+    "options": [
+      "Prime Minister",
+      "Chief Justice of India",
+      "Speaker of Lok Sabha",
+      "Vice-President"
+    ],
+    "correctAnswer": 1,
+    "explanation": "This is provided in Article 60.",
+    "date": "Sample General Knowledge",
+    "topic": "",
+    "subject": "General Knowledge"
+  },
+  {
+    "question": "Fundamental Duties are contained in:",
+    "options": [
+      "Article 45",
+      "Article 51A",
+      "Article 368",
+      "Article 32"
+    ],
+    "correctAnswer": 1,
+    "explanation": "They were added by the 42nd Amendment.",
+    "date": "Sample General Knowledge",
+    "topic": "",
+    "subject": "General Knowledge"
+  },
+  {
+    "question": "A Financial Emergency is proclaimed under:",
+    "options": [
+      "Article 352",
+      "Article 356",
+      "Article 360",
+      "Article 365"
+    ],
+    "correctAnswer": 2,
+    "explanation": "It has never been proclaimed.",
+    "date": "Sample General Knowledge",
+    "topic": "",
+    "subject": "General Knowledge"
+  },
+  {
+    "question": "The minimum age to be a Rajya Sabha member is:",
+    "options": [
+      "21 years",
+      "30 years",
+      "25 years",
+      "35 years"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Article 84 sets it.",
+    "date": "Sample General Knowledge",
+    "topic": "",
+    "subject": "General Knowledge"
+  },
+  {
+    "question": "The Finance Commission is constituted under:",
+    "options": [
+      "Article 280",
+      "Article 263",
+      "Article 312",
+      "Article 324"
+    ],
+    "correctAnswer": 0,
+    "explanation": "It is constituted every five years or earlier.",
+    "date": "Sample General Knowledge",
+    "topic": "",
+    "subject": "General Knowledge"
+  },
+  {
+    "question": "The anti-defection law is in which Schedule?",
+    "options": [
+      "Seventh",
+      "Eighth",
+      "Tenth",
+      "Ninth"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Added by the 52nd Amendment.",
+    "date": "Sample General Knowledge",
+    "topic": "",
+    "subject": "General Knowledge"
+  },
+  {
+    "question": "Municipalities were given constitutional status by the:",
+    "options": [
+      "74th Amendment",
+      "86th Amendment",
+      "64th Amendment",
+      "73rd Amendment"
+    ],
+    "correctAnswer": 0,
+    "explanation": "It added Part IXA.",
+    "date": "Sample General Knowledge",
+    "topic": "",
+    "subject": "General Knowledge"
+  },
+  {
+    "question": "Which is the highest peak of the Western Ghats?",
+    "options": [
+      "Kalsubai",
+      "Mullayanagiri",
+      "Doddabetta",
+      "Anamudi"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Anamudi is in Kerala.",
+    "date": "Sample General Knowledge",
+    "topic": "",
+    "subject": "General Knowledge"
+  },
+  {
+    "question": "Chilika Lake is in which state?",
+    "options": [
+      "Odisha",
+      "Tamil Nadu",
+      "Andhra Pradesh",
+      "Kerala"
+    ],
+    "correctAnswer": 0,
+    "explanation": "It is a brackish lagoon.",
+    "date": "Sample General Knowledge",
+    "topic": "",
+    "subject": "General Knowledge"
+  },
+  {
+    "question": "The 'Mango Showers' occur mainly in:",
+    "options": [
+      "Assam and Sikkim",
+      "Kerala and Karnataka",
+      "Punjab and Haryana",
+      "Rajasthan and Gujarat"
+    ],
+    "correctAnswer": 1,
+    "explanation": "These pre-monsoon rains help mangoes ripen.",
+    "date": "Sample General Knowledge",
+    "topic": "",
+    "subject": "General Knowledge"
+  },
+  {
+    "question": "Kaziranga National Park is famous for the:",
+    "options": [
+      "Hangul",
+      "Snow leopard",
+      "One-horned rhinoceros",
+      "Asiatic lion"
+    ],
+    "correctAnswer": 2,
+    "explanation": "It is in Assam.",
+    "date": "Sample General Knowledge",
+    "topic": "",
+    "subject": "General Knowledge"
+  },
+  {
+    "question": "Jharia is famous for:",
+    "options": [
+      "Bauxite",
+      "Copper",
+      "Coal",
+      "Gold"
+    ],
+    "correctAnswer": 2,
+    "explanation": "It is in Jharkhand.",
+    "date": "Sample General Knowledge",
+    "topic": "",
+    "subject": "General Knowledge"
+  },
+  {
+    "question": "Which is the largest ocean?",
+    "options": [
+      "Arctic",
+      "Pacific",
+      "Indian",
+      "Atlantic"
+    ],
+    "correctAnswer": 1,
+    "explanation": "It is larger than all land combined.",
+    "date": "Sample General Knowledge",
+    "topic": "",
+    "subject": "General Knowledge"
+  },
+  {
+    "question": "Which of these major ports is a riverine port?",
+    "options": [
+      "Mormugao",
+      "Kochi",
+      "Kolkata",
+      "Kandla"
+    ],
+    "correctAnswer": 2,
+    "explanation": "It lies on the Hooghly river.",
+    "date": "Sample General Knowledge",
+    "topic": "",
+    "subject": "General Knowledge"
+  },
+  {
+    "question": "Which mirror is used as a rear-view mirror?",
+    "options": [
+      "Parabolic concave",
+      "Plane only",
+      "Concave",
+      "Convex"
+    ],
+    "correctAnswer": 3,
+    "explanation": "It gives a wider field of view.",
+    "date": "Sample General Knowledge",
+    "topic": "",
+    "subject": "General Knowledge"
+  },
+  {
+    "question": "Sound cannot travel through:",
+    "options": [
+      "Water",
+      "Air",
+      "Vacuum",
+      "Steel"
+    ],
+    "correctAnswer": 2,
+    "explanation": "It needs a material medium.",
+    "date": "Sample General Knowledge",
+    "topic": "",
+    "subject": "General Knowledge"
+  },
+  {
+    "question": "A 12 V supply drives 2 A through a resistor. Its resistance is:",
+    "options": [
+      "14 Ω",
+      "10 Ω",
+      "6 Ω",
+      "24 Ω"
+    ],
+    "correctAnswer": 2,
+    "explanation": "R = V/I.",
+    "date": "Sample General Knowledge",
+    "topic": "",
+    "subject": "General Knowledge"
+  },
+  {
+    "question": "Which gas is released when zinc reacts with dilute HCl?",
+    "options": [
+      "Oxygen",
+      "Hydrogen",
+      "Carbon dioxide",
+      "Chlorine"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Zn + 2HCl gives ZnCl₂ + H₂.",
+    "date": "Sample General Knowledge",
+    "topic": "",
+    "subject": "General Knowledge"
+  },
+  {
+    "question": "The atomic number of carbon is:",
+    "options": [
+      "6",
+      "14",
+      "12",
+      "8"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Carbon has six protons.",
+    "date": "Sample General Knowledge",
+    "topic": "",
+    "subject": "General Knowledge"
+  },
+  {
+    "question": "Rusting of iron requires:",
+    "options": [
+      "Oxygen and moisture",
+      "Hydrogen only",
+      "Dry air only",
+      "Nitrogen only"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Rust is hydrated iron oxide.",
+    "date": "Sample General Knowledge",
+    "topic": "",
+    "subject": "General Knowledge"
+  },
+  {
+    "question": "Insulin is secreted by the:",
+    "options": [
+      "Kidney",
+      "Thyroid",
+      "Liver",
+      "Pancreas"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Beta cells make insulin.",
+    "date": "Sample General Knowledge",
+    "topic": "",
+    "subject": "General Knowledge"
+  },
+  {
+    "question": "Malaria is spread by the female:",
+    "options": [
+      "Sandfly",
+      "Anopheles mosquito",
+      "Culex mosquito",
+      "Aedes mosquito"
+    ],
+    "correctAnswer": 1,
+    "explanation": "The parasite is Plasmodium.",
+    "date": "Sample General Knowledge",
+    "topic": "",
+    "subject": "General Knowledge"
+  },
+  {
+    "question": "The functional unit of the kidney is the:",
+    "options": [
+      "Villus",
+      "Alveolus",
+      "Nephron",
+      "Neuron"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Nephrons filter blood.",
+    "date": "Sample General Knowledge",
+    "topic": "",
+    "subject": "General Knowledge"
+  },
+  {
+    "question": "1 kilobyte in binary measure equals:",
+    "options": [
+      "512 bytes",
+      "1024 bytes",
+      "1000 bits",
+      "2048 bytes"
+    ],
+    "correctAnswer": 1,
+    "explanation": "2¹⁰ = 1024.",
+    "date": "Sample General Knowledge",
+    "topic": "",
+    "subject": "General Knowledge"
+  },
+  {
+    "question": "Which part of the CPU directs the sequence of operations?",
+    "options": [
+      "Control Unit",
+      "ALU",
+      "Hard disk",
+      "Cache"
+    ],
+    "correctAnswer": 0,
+    "explanation": "It decodes and coordinates instructions.",
+    "date": "Sample General Knowledge",
+    "topic": "",
+    "subject": "General Knowledge"
+  },
+  {
+    "question": "Which shortcut selects everything in a document?",
+    "options": [
+      "Ctrl + E",
+      "Ctrl + A",
+      "Ctrl + S",
+      "Ctrl + L"
+    ],
+    "correctAnswer": 1,
+    "explanation": "A stands for all.",
+    "date": "Sample General Knowledge",
+    "topic": "",
+    "subject": "General Knowledge"
+  },
+  {
+    "question": "The extension .pptx belongs to:",
+    "options": [
+      "An audio file",
+      "A spreadsheet",
+      "A system driver",
+      "A presentation"
+    ],
+    "correctAnswer": 3,
+    "explanation": "It is used by PowerPoint.",
+    "date": "Sample General Knowledge",
+    "topic": "",
+    "subject": "General Knowledge"
+  },
+  {
+    "question": "A firewall is used to:",
+    "options": [
+      "Print documents",
+      "Filter network traffic",
+      "Cool the processor",
+      "Increase storage"
+    ],
+    "correctAnswer": 1,
+    "explanation": "It blocks unauthorised access.",
+    "date": "Sample General Knowledge",
+    "topic": "",
+    "subject": "General Knowledge"
+  },
+  {
+    "question": "URL stands for:",
+    "options": [
+      "User Resource Language",
+      "Universal Read Link",
+      "Unified Routing Line",
+      "Uniform Resource Locator"
+    ],
+    "correctAnswer": 3,
+    "explanation": "It is a web address.",
+    "date": "Sample General Knowledge",
+    "topic": "",
+    "subject": "General Knowledge"
+  },
+  {
+    "question": "NABARD was established in:",
+    "options": [
+      "1982",
+      "1969",
+      "1991",
+      "1975"
+    ],
+    "correctAnswer": 0,
+    "explanation": "It is the apex rural development bank.",
+    "date": "Sample General Knowledge",
+    "topic": "",
+    "subject": "General Knowledge"
+  },
+  {
+    "question": "Which body regulates the securities market in India?",
+    "options": [
+      "SEBI",
+      "PFRDA",
+      "IRDAI",
+      "RBI"
+    ],
+    "correctAnswer": 0,
+    "explanation": "SEBI got statutory powers in 1992.",
+    "date": "Sample General Knowledge",
+    "topic": "",
+    "subject": "General Knowledge"
+  },
+  {
+    "question": "Unemployment where more people work than are needed is:",
+    "options": [
+      "Disguised",
+      "Frictional",
+      "Structural",
+      "Cyclical"
+    ],
+    "correctAnswer": 0,
+    "explanation": "It is common in agriculture.",
+    "date": "Sample General Knowledge",
+    "topic": "",
+    "subject": "General Knowledge"
+  },
+  {
+    "question": "The Human Development Index is published by:",
+    "options": [
+      "UNDP",
+      "IMF",
+      "World Bank",
+      "WTO"
+    ],
+    "correctAnswer": 0,
+    "explanation": "It covers health, education and income.",
+    "date": "Sample General Knowledge",
+    "topic": "",
+    "subject": "General Knowledge"
+  },
+  {
+    "question": "FERA was replaced by:",
+    "options": [
+      "MRTP",
+      "FRBM",
+      "SARFAESI",
+      "FEMA"
+    ],
+    "correctAnswer": 3,
+    "explanation": "FEMA was enacted in 1999.",
+    "date": "Sample General Knowledge",
+    "topic": "",
+    "subject": "General Knowledge"
+  },
+  {
+    "question": "Zakir Hussain was famous for playing the:",
+    "options": [
+      "Sarod",
+      "Flute",
+      "Sitar",
+      "Tabla"
+    ],
+    "correctAnswer": 3,
+    "explanation": "He was a renowned tabla maestro.",
+    "date": "Sample General Knowledge",
+    "topic": "",
+    "subject": "General Knowledge"
+  },
+  {
+    "question": "The Hornbill Festival is celebrated in:",
+    "options": [
+      "Meghalaya",
+      "Tripura",
+      "Nagaland",
+      "Mizoram"
+    ],
+    "correctAnswer": 2,
+    "explanation": "It is held every December.",
+    "date": "Sample General Knowledge",
+    "topic": "",
+    "subject": "General Knowledge"
+  },
+  {
+    "question": "The 2025 Nobel Prize in Chemistry was awarded for work on:",
+    "options": [
+      "Lithium-ion batteries",
+      "Click chemistry",
+      "Metal-organic frameworks",
+      "Quantum dots"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Kitagawa, Robson and Yaghi shared it.",
+    "date": "Sample General Knowledge",
+    "topic": "",
+    "subject": "General Knowledge"
+  },
+  {
+    "question": "Who won the men's singles title at the 2025 Australian Open?",
+    "options": [
+      "Novak Djokovic",
+      "Jannik Sinner",
+      "Carlos Alcaraz",
+      "Alexander Zverev"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Sinner defeated Zverev.",
+    "date": "Sample General Knowledge",
+    "topic": "",
+    "subject": "General Knowledge"
+  },
+  {
+    "question": "Who became Prime Minister of Canada in March 2025?",
+    "options": [
+      "Mark Carney",
+      "Justin Trudeau",
+      "Pierre Poilievre",
+      "Chrystia Freeland"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Carney succeeded Trudeau.",
+    "date": "Sample General Knowledge",
+    "topic": "",
+    "subject": "General Knowledge"
+  },
+  {
+    "question": "India's May 2025 strikes on targets in Pakistan were named:",
+    "options": [
+      "Operation Vijay",
+      "Operation Meghdoot",
+      "Operation Sindoor",
+      "Operation Ajay"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Launched on 7 May 2025.",
+    "date": "Sample General Knowledge",
+    "topic": "",
+    "subject": "General Knowledge"
+  },
+  {
+    "question": "Which country won the ICC Women's Cricket World Cup 2025?",
+    "options": [
+      "India",
+      "South Africa",
+      "England",
+      "Australia"
+    ],
+    "correctAnswer": 0,
+    "explanation": "India beat South Africa in the final.",
+    "date": "Sample General Knowledge",
+    "topic": "",
+    "subject": "General Knowledge"
+  }
+]
