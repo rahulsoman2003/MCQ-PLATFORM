@@ -2371,6 +2371,116 @@ body {
       }
     };
 
+    // GITHUB REPO AUTO-PUSH HELPERS (writes to questions/ & questions/manifest.json)
+    const GITHUB_SYNC_KEY = 'mcq_github_sync_v1';
+    const DEFAULT_GITHUB_SYNC = {
+      owner: 'rahulsoman2003',
+      repo: 'MCQ-PLATFORM',
+      branch: 'main',
+      token: ''
+    };
+
+    const toBase64Utf8 = (str) => btoa(unescape(encodeURIComponent(str)));
+    const fromBase64Utf8 = (b64) => decodeURIComponent(escape(atob(b64.replace(/\s/g, ''))));
+
+    const githubGetFile = async (cfg, path) => {
+      const res = await fetch(
+        `https://api.github.com/repos/${cfg.owner}/${cfg.repo}/contents/${path}?ref=${cfg.branch}`,
+        {
+          headers: {
+            Authorization: `Bearer ${cfg.token}`,
+            Accept: 'application/vnd.github+json'
+          }
+        }
+      );
+      if (res.status === 404) return null;
+      if (!res.ok) {
+        const err = await res.json().catch(() => ({}));
+        throw new Error(err.message || `GitHub API error (${res.status})`);
+      }
+      return res.json();
+    };
+
+    const githubPutFile = async (cfg, path, contentStr, message, sha = null) => {
+      const body = {
+        message,
+        content: toBase64Utf8(contentStr),
+        branch: cfg.branch
+      };
+      if (sha) body.sha = sha;
+      const res = await fetch(
+        `https://api.github.com/repos/${cfg.owner}/${cfg.repo}/contents/${path}`,
+        {
+          method: 'PUT',
+          headers: {
+            Authorization: `Bearer ${cfg.token}`,
+            Accept: 'application/vnd.github+json',
+            'Content-Type': 'application/json'
+          },
+          body: JSON.stringify(body)
+        }
+      );
+      if (!res.ok) {
+        const err = await res.json().catch(() => ({}));
+        throw new Error(err.message || `Failed to commit ${path} (${res.status})`);
+      }
+      return res.json();
+    };
+
+    const pushSectionJsonToGitHub = async (cfg, { sectionName, questionsArray, fileNameHint }) => {
+      if (!cfg?.token) throw new Error('GitHub token is not configured.');
+      const slug = (sectionName || 'section')
+        .toLowerCase()
+        .replace(/[^a-z0-9]+/g, '_')
+        .replace(/^_+|_+$/g, '') || 'section';
+      let safeFile = (fileNameHint || `${slug}_${Date.now()}.json`).replace(/[^a-zA-Z0-9._-]/g, '_');
+      if (!safeFile.toLowerCase().endsWith('.json')) safeFile += '.json';
+
+      const filePath = `questions/${safeFile}`;
+      const existingFile = await githubGetFile(cfg, filePath);
+      const cleanQuestions = questionsArray.map(({ id, ...rest }) => ({ ...rest, date: sectionName }));
+
+      await githubPutFile(
+        cfg,
+        filePath,
+        JSON.stringify(cleanQuestions, null, 2) + '\n',
+        `Add/update ${filePath} for section "${sectionName}"`,
+        existingFile?.sha || null
+      );
+
+      const manifestFile = await githubGetFile(cfg, 'questions/manifest.json');
+      let manifest = [];
+      if (manifestFile?.content) {
+        try {
+          manifest = JSON.parse(fromBase64Utf8(manifestFile.content));
+          if (!Array.isArray(manifest)) manifest = [];
+        } catch {
+          manifest = [];
+        }
+      }
+
+      const alreadyExists = manifest.some(
+        (m) => m.file === safeFile && m.section === sectionName
+      );
+      if (!alreadyExists) {
+        const existingByFile = manifest.findIndex((m) => m.file === safeFile);
+        if (existingByFile >= 0) {
+          manifest[existingByFile] = { section: sectionName, file: safeFile };
+        } else {
+          manifest.push({ section: sectionName, file: safeFile });
+        }
+        await githubPutFile(
+          cfg,
+          'questions/manifest.json',
+          JSON.stringify(manifest, null, 2) + '\n',
+          `Update questions/manifest.json with "${sectionName}"`,
+          manifestFile?.sha || null
+        );
+      }
+
+      return { filePath };
+    };
+
     // CRISP SVG ICONS
     const Icons = {
       Dashboard: () => (
@@ -4867,6 +4977,28 @@ body {
       const [importError, setImportError] = useState('');
       const [importSuccess, setImportSuccess] = useState('');
 
+      // GitHub Repo Auto-Push State
+      const [ghConfig, setGhConfig] = useState(() => Storage.get(GITHUB_SYNC_KEY, DEFAULT_GITHUB_SYNC));
+      const [showGhSetup, setShowGhSetup] = useState(false);
+      const [ghTokenDraft, setGhTokenDraft] = useState('');
+      const [autoPushGitHub, setAutoPushGitHub] = useState(() => !!Storage.get(GITHUB_SYNC_KEY, DEFAULT_GITHUB_SYNC)?.token);
+      const [isPushingGitHub, setIsPushingGitHub] = useState(false);
+
+      const maybePushToGitHub = async (dest, importedQuestions, fileNameHint) => {
+        if (!autoPushGitHub || !ghConfig?.token) return null;
+        setIsPushingGitHub(true);
+        try {
+          const result = await pushSectionJsonToGitHub(ghConfig, {
+            sectionName: dest,
+            questionsArray: importedQuestions,
+            fileNameHint
+          });
+          return result.filePath;
+        } finally {
+          setIsPushingGitHub(false);
+        }
+      };
+
       const subjects = useMemo(() => Array.from(new Set(questions.map(q => q.subject).filter(Boolean))), [questions]);
       const dates = useMemo(() => Array.from(new Set(questions.map(q => q.date).filter(Boolean))).sort().reverse(), [questions]);
 
@@ -4948,7 +5080,7 @@ body {
         reader.readAsText(file);
       };
 
-      const handleConfirmFileUpload = () => {
+      const handleConfirmFileUpload = async () => {
         if (!uploadedFile || uploadedFile.length === 0) {
           setImportError('No valid questions to import.');
           return;
@@ -4958,13 +5090,27 @@ body {
           setImportError('Please enter a section name before importing.');
           return;
         }
+        setImportError('');
         const questionsWithSection = uploadedFile.map(q => ({ ...q, date: dest }));
         onUpdateQuestions([...questionsWithSection, ...questions]);
-        setImportSuccess(`Successfully imported ${questionsWithSection.length} questions into section "${dest}"!`);
+
+        const sourceFileName = uploadedFileName;
         setTargetSectionChoice(dest);
         setNewSectionNameInput('');
         setUploadedFile(null);
         setUploadedFileName('');
+
+        if (autoPushGitHub && ghConfig?.token) {
+          setImportSuccess(`Imported ${questionsWithSection.length} questions locally. Pushing to GitHub repo...`);
+          try {
+            const pushedPath = await maybePushToGitHub(dest, questionsWithSection, sourceFileName);
+            setImportSuccess(`Imported ${questionsWithSection.length} questions into "${dest}" AND saved to GitHub (${pushedPath})! Live site updates in ~1 min.`);
+          } catch (err) {
+            setImportError(`Imported locally, but GitHub push failed: ${err.message}`);
+          }
+        } else {
+          setImportSuccess(`Successfully imported ${questionsWithSection.length} questions into section "${dest}"!`);
+        }
       };
 
       const [newQ, setNewQ] = useState({
@@ -5044,7 +5190,7 @@ body {
         downloadAnchor.remove();
       };
 
-      const handleImportPastedJSON = () => {
+      const handleImportPastedJSON = async () => {
         setImportError('');
         setImportSuccess('');
 
@@ -5061,10 +5207,21 @@ body {
           const sanitized = processQuestionsArray(parsed, destinationDate);
 
           onUpdateQuestions([...sanitized, ...questions]);
-          setImportSuccess(`Successfully imported ${sanitized.length} questions into section "${destinationDate}"!`);
           setTargetSectionChoice(destinationDate);
           setNewSectionNameInput('');
           setJsonInput('');
+
+          if (autoPushGitHub && ghConfig?.token) {
+            setImportSuccess(`Imported ${sanitized.length} questions locally. Pushing to GitHub repo...`);
+            try {
+              const pushedPath = await maybePushToGitHub(destinationDate, sanitized, null);
+              setImportSuccess(`Imported ${sanitized.length} questions into "${destinationDate}" AND saved to GitHub (${pushedPath})! Live site updates in ~1 min.`);
+            } catch (err) {
+              setImportError(`Imported locally, but GitHub push failed: ${err.message}`);
+            }
+          } else {
+            setImportSuccess(`Successfully imported ${sanitized.length} questions into section "${destinationDate}"!`);
+          }
         } catch (err) {
           setImportError(err.message);
         }
@@ -5099,14 +5256,88 @@ body {
             </div>
           </div>
 
-          {/* GitHub Repo Storage Info Card */}
+          {/* GitHub Repo Auto-Save Card */}
           <div className="card" style={{ marginBottom: '20px', background: 'var(--bg-secondary)', border: '1px solid var(--border)' }}>
-            <div style={{ fontWeight: 700, marginBottom: '6px' }}>📦 Permanent Storage in GitHub Repo (<code>questions/</code>)</div>
-            <div style={{ fontSize: '0.84rem', color: 'var(--text-muted)', lineHeight: 1.5 }}>
-              To store a JSON file permanently in your GitHub repo so every visitor sees it (instead of <code>localStorage</code>):
-              upload your <code>.json</code> file into the <code>questions/</code> folder on GitHub and add an entry like{' '}
-              <code>{`{ "section": "Your Section Name", "file": "your_file.json" }`}</code> to <code>questions/manifest.json</code>.
+            <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', flexWrap: 'wrap', gap: '10px' }}>
+              <div>
+                <div style={{ fontWeight: 700, marginBottom: '4px' }}>
+                  📦 Auto-Save Imported JSON to GitHub Repo ({ghConfig.owner}/{ghConfig.repo})
+                </div>
+                <div style={{ fontSize: '0.83rem', color: 'var(--text-muted)' }}>
+                  {ghConfig.token
+                    ? '✅ Connected — imported JSONs can be committed directly to questions/ and questions/manifest.json.'
+                    : 'Not connected yet. Add a GitHub Personal Access Token (stored only in your browser) to auto-push imports to GitHub.'}
+                </div>
+              </div>
+              <div style={{ display: 'flex', gap: '8px' }}>
+                <button
+                  type="button"
+                  className="btn btn-outline btn-sm"
+                  onClick={() => { setGhTokenDraft(ghConfig.token || ''); setShowGhSetup(prev => !prev); }}
+                >
+                  {showGhSetup ? 'Close' : (ghConfig.token ? 'Change Token' : 'Connect GitHub Token')}
+                </button>
+                {ghConfig.token && (
+                  <button
+                    type="button"
+                    className="btn btn-danger btn-sm"
+                    onClick={() => {
+                      const cleared = { ...ghConfig, token: '' };
+                      setGhConfig(cleared);
+                      Storage.set(GITHUB_SYNC_KEY, cleared);
+                      setAutoPushGitHub(false);
+                      setShowGhSetup(false);
+                    }}
+                  >
+                    Disconnect
+                  </button>
+                )}
+              </div>
             </div>
+
+            {showGhSetup && (
+              <div style={{ marginTop: '14px', paddingTop: '14px', borderTop: '1px solid var(--border)' }}>
+                <div style={{ fontSize: '0.82rem', color: 'var(--text-muted)', marginBottom: '10px', lineHeight: 1.5 }}>
+                  Create a <strong>Fine-grained Personal Access Token</strong> at{' '}
+                  <strong>GitHub → Settings → Developer settings → Personal access tokens → Fine-grained tokens</strong>{' '}
+                  (Repository access: <code>{ghConfig.repo}</code>, Permissions: <strong>Contents → Read and write</strong>).
+                </div>
+                <div style={{ display: 'flex', gap: '8px', flexWrap: 'wrap' }}>
+                  <input
+                    type="password"
+                    className="form-input"
+                    placeholder="github_pat_..."
+                    value={ghTokenDraft}
+                    onChange={(e) => setGhTokenDraft(e.target.value)}
+                    style={{ flex: 1, minWidth: '240px' }}
+                  />
+                  <button
+                    type="button"
+                    className="btn btn-primary btn-sm"
+                    onClick={() => {
+                      const next = { ...ghConfig, token: ghTokenDraft.trim() };
+                      setGhConfig(next);
+                      Storage.set(GITHUB_SYNC_KEY, next);
+                      if (next.token) setAutoPushGitHub(true);
+                      setShowGhSetup(false);
+                    }}
+                  >
+                    Save Token
+                  </button>
+                </div>
+              </div>
+            )}
+
+            {ghConfig.token && (
+              <label style={{ display: 'flex', alignItems: 'center', gap: '8px', marginTop: '12px', fontSize: '0.86rem', fontWeight: 600, cursor: 'pointer' }}>
+                <input
+                  type="checkbox"
+                  checked={autoPushGitHub}
+                  onChange={(e) => setAutoPushGitHub(e.target.checked)}
+                />
+                Automatically commit &amp; push imported JSON to GitHub (<code>questions/</code>){isPushingGitHub ? ' — Pushing...' : ''}
+              </label>
+            )}
           </div>
 
           {/* JSON Import Card - File Upload & Paste Tabs */}
