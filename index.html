@@ -2957,6 +2957,53 @@ body {
         localStorage.setItem('mcq_theme_v1', theme);
       }, [theme]);
 
+      // Load shared JSON question files from GitHub repo (questions/manifest.json)
+      useEffect(() => {
+        let cancelled = false;
+        const loadRepoQuestions = async () => {
+          try {
+            const manifestRes = await fetch(`./questions/manifest.json?t=${Date.now()}`);
+            if (!manifestRes.ok) return;
+            const manifest = await manifestRes.json();
+            if (!Array.isArray(manifest) || manifest.length === 0) return;
+
+            const loadedSets = await Promise.all(
+              manifest.map(async (entry) => {
+                if (!entry || !entry.file) return [];
+                try {
+                  const res = await fetch(`./questions/${entry.file}?t=${Date.now()}`);
+                  if (!res.ok) return [];
+                  const items = await res.json();
+                  if (!Array.isArray(items)) return [];
+                  return items.map((item, idx) => ({
+                    ...item,
+                    id: item.id || `repo_${entry.file}_${idx}`,
+                    date: item.date || entry.section || 'General',
+                    subject: item.subject || 'General Knowledge',
+                    topic: item.topic || '',
+                    explanation: item.explanation || 'No explanation provided.'
+                  }));
+                } catch {
+                  return [];
+                }
+              })
+            );
+
+            const repoQuestions = loadedSets.flat();
+            if (!cancelled && repoQuestions.length > 0) {
+              setQuestions((prev) => {
+                const localOnly = prev.filter((q) => !String(q.id).startsWith('repo_'));
+                return [...repoQuestions, ...localOnly];
+              });
+            }
+          } catch {
+            // Silently ignore when opened directly via file:// without a server
+          }
+        };
+        loadRepoQuestions();
+        return () => { cancelled = true; };
+      }, []);
+
       // Safe navigation router that protects against accidental test abandonment
       const handleNavigate = (targetView, date = null) => {
         if (activeView === 'test' && targetView !== 'test') {
@@ -5049,6 +5096,16 @@ body {
                   <Icons.Refresh /> Reset Defaults
                 </button>
               </div>
+            </div>
+          </div>
+
+          {/* GitHub Repo Storage Info Card */}
+          <div className="card" style={{ marginBottom: '20px', background: 'var(--bg-secondary)', border: '1px solid var(--border)' }}>
+            <div style={{ fontWeight: 700, marginBottom: '6px' }}>📦 Permanent Storage in GitHub Repo (<code>questions/</code>)</div>
+            <div style={{ fontSize: '0.84rem', color: 'var(--text-muted)', lineHeight: 1.5 }}>
+              To store a JSON file permanently in your GitHub repo so every visitor sees it (instead of <code>localStorage</code>):
+              upload your <code>.json</code> file into the <code>questions/</code> folder on GitHub and add an entry like{' '}
+              <code>{`{ "section": "Your Section Name", "file": "your_file.json" }`}</code> to <code>questions/manifest.json</code>.
             </div>
           </div>
 
