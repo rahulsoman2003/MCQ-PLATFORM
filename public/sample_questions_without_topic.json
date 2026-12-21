@@ -1,0 +1,24 @@
+[
+  {
+    "question": "Which gas is most abundant in Earth's atmosphere?",
+    "options": [
+      "Oxygen",
+      "Nitrogen",
+      "Carbon Dioxide",
+      "Argon"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Nitrogen makes up approximately 78% of Earth's atmosphere."
+  },
+  {
+    "question": "Which protocol is primarily used for securely transferring files over the Internet?",
+    "options": [
+      "HTTP",
+      "SFTP",
+      "Telnet",
+      "SMTP"
+    ],
+    "correctAnswer": 1,
+    "explanation": "SFTP (SSH File Transfer Protocol) provides secure file transfer over an encrypted SSH connection."
+  }
+]

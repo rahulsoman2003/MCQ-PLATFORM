@@ -1,0 +1,35 @@
+[
+  {
+    "question": "Which is the largest and deepest ocean on Earth?",
+    "options": [
+      "Atlantic Ocean",
+      "Indian Ocean",
+      "Pacific Ocean",
+      "Arctic Ocean"
+    ],
+    "correctAnswer": 2,
+    "explanation": "The Pacific Ocean is both the largest and deepest of Earth's oceanic divisions, extending from the Arctic in the north to the Southern Ocean."
+  },
+  {
+    "question": "Light year is a unit of which physical quantity?",
+    "options": [
+      "Time",
+      "Distance",
+      "Speed",
+      "Intensity of Light"
+    ],
+    "correctAnswer": 1,
+    "explanation": "A light-year is a unit of astronomical distance, equivalent to the distance that light travels in one Julian year (approx. 9.46 trillion kilometers)."
+  },
+  {
+    "question": "Under which Article of the Indian Constitution is the Election Commission of India established?",
+    "options": [
+      "Article 280",
+      "Article 324",
+      "Article 352",
+      "Article 370"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Article 324 provides for the superintendence, direction, and control of elections to be vested in the Election Commission of India."
+  }
+]
