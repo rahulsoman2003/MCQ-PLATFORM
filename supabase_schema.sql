@@ -22,30 +22,38 @@ create or replace function public.is_admin()
 returns boolean
 language sql
 security definer
+set search_path = ''
 stable
 as $$
   select exists (
     select 1 from public.profiles
-    where id = auth.uid() and role = 'admin'
+    where id = (select auth.uid()) and role = 'admin'
   );
 $$;
 
 -- Profiles policies
 create policy "Users can view own profile"
   on public.profiles for select
-  using (auth.uid() = id);
+  to authenticated
+  using ((select auth.uid()) = id);
 
 create policy "Admins can view all profiles"
   on public.profiles for select
+  to authenticated
   using (public.is_admin());
 
 create policy "Users can update own profile status"
   on public.profiles for update
-  using (auth.uid() = id)
-  with check (auth.uid() = id);
+  to authenticated
+  using ((select auth.uid()) = id)
+  with check (
+    (select auth.uid()) = id
+    and role = (select p.role from public.profiles p where p.id = (select auth.uid()))
+  );
 
 create policy "Admins can update any profile"
   on public.profiles for update
+  to authenticated
   using (public.is_admin());
 
 -- Auto-create profile on signup (first registered user becomes 'admin' automatically!)
@@ -53,6 +61,7 @@ create or replace function public.handle_new_user()
 returns trigger
 language plpgsql
 security definer
+set search_path = ''
 as $$
 declare
   user_count integer;
@@ -102,7 +111,8 @@ alter table public.questions enable row level security;
 
 create policy "Authenticated users can read questions"
   on public.questions for select
-  using (auth.role() = 'authenticated');
+  to authenticated
+  using (true);
 
 create policy "Only admins can insert questions"
   on public.questions for insert
