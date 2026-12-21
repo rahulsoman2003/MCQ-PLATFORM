@@ -5,10 +5,11 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Daily Current Affairs - Date-wise MCQ Study & Test Platform</title>
   
-  <!-- React 18 and Babel Standalone for Instant Local Execution -->
+  <!-- React 18, Babel Standalone & Supabase JS v2 -->
   <script crossorigin src="https://unpkg.com/react@18/umd/react.production.min.js"></script>
   <script crossorigin src="https://unpkg.com/react-dom@18/umd/react-dom.production.min.js"></script>
   <script src="https://unpkg.com/@babel/standalone/babel.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
   
   <style>
 /* ==========================================================================
@@ -2371,6 +2372,43 @@ body {
       }
     };
 
+    // ==========================================
+    // SUPABASE CONFIGURATION & CLIENT
+    // ==========================================
+    // Optional: Hardcode your Supabase Project URL & Anon Key here for zero-config visitors
+    const DEFAULT_SUPABASE_URL = '';
+    const DEFAULT_SUPABASE_ANON_KEY = '';
+    const SUPABASE_CONFIG_KEY = 'mcq_supabase_config_v1';
+
+    let _supabaseClient = null;
+    let _supabaseConfigCache = null;
+
+    const getSupabaseConfig = () => {
+      if (DEFAULT_SUPABASE_URL && DEFAULT_SUPABASE_ANON_KEY) {
+        return { url: DEFAULT_SUPABASE_URL.trim(), anonKey: DEFAULT_SUPABASE_ANON_KEY.trim() };
+      }
+      const saved = Storage.get(SUPABASE_CONFIG_KEY, null);
+      if (saved && saved.url && saved.anonKey) {
+        return { url: saved.url.trim(), anonKey: saved.anonKey.trim() };
+      }
+      return null;
+    };
+
+    const getSupabase = () => {
+      const cfg = getSupabaseConfig();
+      if (!cfg || !window.supabase) return null;
+      if (!_supabaseClient || _supabaseConfigCache?.url !== cfg.url || _supabaseConfigCache?.anonKey !== cfg.anonKey) {
+        _supabaseClient = window.supabase.createClient(cfg.url, cfg.anonKey);
+        _supabaseConfigCache = cfg;
+      }
+      return _supabaseClient;
+    };
+
+    const resetSupabaseClient = () => {
+      _supabaseClient = null;
+      _supabaseConfigCache = null;
+    };
+
     // CRISP SVG ICONS
     const Icons = {
       Dashboard: () => (
@@ -2502,6 +2540,8 @@ body {
         items.push({ label: 'Bookmarked Questions', active: true });
       } else if (activeView === 'manage') {
         items.push({ label: 'Storage & JSON Import', active: true });
+      } else if (activeView === 'admin') {
+        items.push({ label: 'Admin Control Center (#/admin)', active: true });
       } else if (activeView === 'history') {
         items.push({ label: 'Study History', active: true });
       } else if (activeView === 'settings') {
@@ -2922,13 +2962,620 @@ body {
       );
     }
 
+    // ==========================================
+    // SUPABASE SETUP VIEW (IF NOT CONFIGURED)
+    // ==========================================
+    function SupabaseSetupView({ onConnected }) {
+      const existing = getSupabaseConfig();
+      const [url, setUrl] = useState(existing?.url || '');
+      const [anonKey, setAnonKey] = useState(existing?.anonKey || '');
+      const [error, setError] = useState('');
+      const [testing, setTesting] = useState(false);
+
+      const handleConnect = async (e) => {
+        e.preventDefault();
+        setError('');
+        const cleanUrl = url.trim().replace(/\/+$/, '');
+        const cleanKey = anonKey.trim();
+        if (!cleanUrl.startsWith('https://') || !cleanKey) {
+          setError('Please enter a valid Supabase Project URL (https://...) and Anon Key.');
+          return;
+        }
+        setTesting(true);
+        try {
+          Storage.set(SUPABASE_CONFIG_KEY, { url: cleanUrl, anonKey: cleanKey });
+          resetSupabaseClient();
+          const sb = getSupabase();
+          if (!sb) throw new Error('Supabase SDK failed to load. Check your internet connection.');
+          const { error: pingErr } = await sb.from('profiles').select('id', { count: 'exact', head: true });
+          if (pingErr && pingErr.code !== 'PGRST116' && pingErr.message?.includes('Failed to fetch')) {
+            throw new Error('Could not reach Supabase URL. Please double-check your Project URL.');
+          }
+          onConnected();
+        } catch (err) {
+          setError(err.message || 'Connection failed.');
+        } finally {
+          setTesting(false);
+        }
+      };
+
+      return (
+        <div style={{ minHeight: '100vh', display: 'flex', alignItems: 'center', justifyContent: 'center', padding: '24px', background: 'var(--bg-main)' }}>
+          <div className="card" style={{ maxWidth: '560px', width: '100%', padding: '32px' }}>
+            <div style={{ display: 'flex', alignItems: 'center', gap: '12px', marginBottom: '12px' }}>
+              <div className="brand-logo-badge"><Icons.Study /></div>
+              <div>
+                <h2 style={{ fontSize: '1.35rem', fontWeight: 700, margin: 0 }}>Connect Supabase Cloud Backend</h2>
+                <div style={{ fontSize: '0.85rem', color: 'var(--text-muted)' }}>Required for multi-user login, admin JSON sharing & progress tracking</div>
+              </div>
+            </div>
+
+            <div style={{ background: 'var(--primary-light)', padding: '14px', borderRadius: 'var(--radius)', fontSize: '0.85rem', marginBottom: '20px', border: '1px solid var(--border)' }}>
+              <strong>One-time Setup:</strong>
+              <ol style={{ margin: '8px 0 0 18px', lineHeight: 1.6 }}>
+                <li>Create a free project at <strong>supabase.com</strong>.</li>
+                <li>Open <strong>SQL Editor</strong> and run the <code>supabase_schema.sql</code> file from this repository.</li>
+                <li>Go to <strong>Project Settings → API</strong> and paste your <strong>Project URL</strong> and <strong>anon public key</strong> below.</li>
+              </ol>
+            </div>
+
+            <form onSubmit={handleConnect}>
+              <div className="form-group">
+                <label className="form-label">Supabase Project URL</label>
+                <input
+                  type="url"
+                  className="form-input"
+                  placeholder="https://your-project-id.supabase.co"
+                  value={url}
+                  onChange={(e) => setUrl(e.target.value)}
+                  required
+                />
+              </div>
+              <div className="form-group">
+                <label className="form-label">Supabase Anon (Public) Key</label>
+                <input
+                  type="password"
+                  className="form-input"
+                  placeholder="eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9..."
+                  value={anonKey}
+                  onChange={(e) => setAnonKey(e.target.value)}
+                  required
+                />
+              </div>
+              {error && (
+                <div style={{ padding: '10px 14px', background: 'var(--danger-bg)', color: 'var(--danger)', borderRadius: 'var(--radius)', fontSize: '0.85rem', marginBottom: '14px' }}>
+                  {error}
+                </div>
+              )}
+              <button type="submit" className="btn btn-primary" style={{ width: '100%' }} disabled={testing}>
+                {testing ? 'Connecting...' : 'Save & Connect to Supabase'}
+              </button>
+            </form>
+          </div>
+        </div>
+      );
+    }
+
+    // ==========================================
+    // AUTHENTICATION VIEW (SIGN IN / CREATE ACCOUNT)
+    // ==========================================
+    function AuthView({ onAuthSuccess, onResetConfig }) {
+      const [mode, setMode] = useState('login'); // 'login' | 'signup'
+      const [fullName, setFullName] = useState('');
+      const [email, setEmail] = useState('');
+      const [password, setPassword] = useState('');
+      const [loading, setLoading] = useState(false);
+      const [error, setError] = useState('');
+      const [info, setInfo] = useState('');
+
+      const handleSubmit = async (e) => {
+        e.preventDefault();
+        setError('');
+        setInfo('');
+        const sb = getSupabase();
+        if (!sb) {
+          setError('Supabase is not configured.');
+          return;
+        }
+        setLoading(true);
+        try {
+          if (mode === 'signup') {
+            if (!fullName.trim()) throw new Error('Please enter your full name.');
+            const { data, error: signUpErr } = await sb.auth.signUp({
+              email: email.trim(),
+              password,
+              options: {
+                data: { full_name: fullName.trim() }
+              }
+            });
+            if (signUpErr) throw signUpErr;
+            if (data.session) {
+              onAuthSuccess(data.session);
+            } else {
+              setInfo('Account created! Please check your email to confirm your account, then sign in. (Tip: Disable "Confirm email" in Supabase Auth → Providers → Email for instant login.)');
+              setMode('login');
+            }
+          } else {
+            const { data, error: signInErr } = await sb.auth.signInWithPassword({
+              email: email.trim(),
+              password
+            });
+            if (signInErr) throw signInErr;
+            if (data.session) {
+              onAuthSuccess(data.session);
+            }
+          }
+        } catch (err) {
+          setError(err.message || 'Authentication failed.');
+        } finally {
+          setLoading(false);
+        }
+      };
+
+      return (
+        <div style={{ minHeight: '100vh', display: 'flex', alignItems: 'center', justifyContent: 'center', padding: '24px', background: 'var(--bg-main)' }}>
+          <div className="card" style={{ maxWidth: '440px', width: '100%', padding: '32px' }}>
+            <div style={{ textAlign: 'center', marginBottom: '24px' }}>
+              <div className="brand-logo-badge" style={{ margin: '0 auto 12px', width: '48px', height: '48px' }}>
+                <Icons.Study />
+              </div>
+              <h2 style={{ fontSize: '1.4rem', fontWeight: 700, marginBottom: '4px' }}>Current Affairs MCQ Platform</h2>
+              <p style={{ fontSize: '0.85rem', color: 'var(--text-muted)' }}>
+                {mode === 'login' ? 'Sign in to access sections, take tests & track your progress' : 'Create a new student account (the first registered user becomes Admin)'}
+              </p>
+            </div>
+
+            <div style={{ display: 'flex', gap: '8px', marginBottom: '20px' }}>
+              <button
+                type="button"
+                className={`import-tab-btn ${mode === 'login' ? 'active' : ''}`}
+                style={{ flex: 1 }}
+                onClick={() => { setMode('login'); setError(''); setInfo(''); }}
+              >
+                Sign In
+              </button>
+              <button
+                type="button"
+                className={`import-tab-btn ${mode === 'signup' ? 'active' : ''}`}
+                style={{ flex: 1 }}
+                onClick={() => { setMode('signup'); setError(''); setInfo(''); }}
+              >
+                Create Account
+              </button>
+            </div>
+
+            <form onSubmit={handleSubmit}>
+              {mode === 'signup' && (
+                <div className="form-group">
+                  <label className="form-label">Full Name</label>
+                  <input
+                    type="text"
+                    className="form-input"
+                    placeholder="e.g., Rahul Soman"
+                    value={fullName}
+                    onChange={(e) => setFullName(e.target.value)}
+                    required
+                  />
+                </div>
+              )}
+              <div className="form-group">
+                <label className="form-label">Email Address</label>
+                <input
+                  type="email"
+                  className="form-input"
+                  placeholder="you@example.com"
+                  value={email}
+                  onChange={(e) => setEmail(e.target.value)}
+                  required
+                />
+              </div>
+              <div className="form-group">
+                <label className="form-label">Password</label>
+                <input
+                  type="password"
+                  className="form-input"
+                  placeholder="Minimum 6 characters"
+                  minLength={6}
+                  value={password}
+                  onChange={(e) => setPassword(e.target.value)}
+                  required
+                />
+              </div>
+
+              {error && (
+                <div style={{ padding: '10px 14px', background: 'var(--danger-bg)', color: 'var(--danger)', borderRadius: 'var(--radius)', fontSize: '0.85rem', marginBottom: '14px' }}>
+                  {error}
+                </div>
+              )}
+              {info && (
+                <div style={{ padding: '10px 14px', background: 'var(--success-bg)', color: 'var(--success)', borderRadius: 'var(--radius)', fontSize: '0.85rem', marginBottom: '14px' }}>
+                  {info}
+                </div>
+              )}
+
+              <button type="submit" className="btn btn-primary" style={{ width: '100%', padding: '11px' }} disabled={loading}>
+                {loading ? 'Please wait...' : (mode === 'login' ? 'Sign In' : 'Create Account')}
+              </button>
+            </form>
+
+            {!(DEFAULT_SUPABASE_URL && DEFAULT_SUPABASE_ANON_KEY) && (
+              <div style={{ marginTop: '18px', textAlign: 'center', fontSize: '0.8rem', color: 'var(--text-muted)' }}>
+                <button
+                  type="button"
+                  onClick={onResetConfig}
+                  style={{ background: 'none', border: 'none', color: 'var(--primary)', cursor: 'pointer', textDecoration: 'underline', fontSize: '0.8rem' }}
+                >
+                  Change Supabase Connection
+                </button>
+              </div>
+            )}
+          </div>
+        </div>
+      );
+    }
+
+    // ==========================================
+    // ADMIN PORTAL VIEW (#/admin - ADMIN ONLY)
+    // ==========================================
+    function AdminPortalView({
+      currentUser,
+      questions,
+      onImportQuestions,
+      onDeleteQuestion,
+      onDeleteSection,
+      onSeedDefaults
+    }) {
+      const [adminTab, setAdminTab] = useState('users'); // 'users' | 'progress' | 'import'
+      const [users, setUsers] = useState([]);
+      const [allAttempts, setAllAttempts] = useState([]);
+      const [allStudySessions, setAllStudySessions] = useState([]);
+      const [selectedUserId, setSelectedUserId] = useState('all');
+      const [loadingAdminData, setLoadingAdminData] = useState(true);
+      const [adminError, setAdminError] = useState('');
+
+      const fetchAdminOverview = async () => {
+        const sb = getSupabase();
+        if (!sb) return;
+        setLoadingAdminData(true);
+        setAdminError('');
+        try {
+          const [profRes, attRes, studyRes] = await Promise.all([
+            sb.from('profiles').select('*').order('created_at', { ascending: false }),
+            sb.from('test_attempts').select('*').order('completed_at', { ascending: false }),
+            sb.from('study_sessions').select('*').order('completed_at', { ascending: false })
+          ]);
+          if (profRes.error) throw profRes.error;
+          if (attRes.error) throw attRes.error;
+          if (studyRes.error) throw studyRes.error;
+          setUsers(profRes.data || []);
+          setAllAttempts(attRes.data || []);
+          setAllStudySessions(studyRes.data || []);
+        } catch (err) {
+          setAdminError(err.message || 'Failed to load admin data.');
+        } finally {
+          setLoadingAdminData(false);
+        }
+      };
+
+      useEffect(() => {
+        fetchAdminOverview();
+      }, []);
+
+      const isUserOnline = (u) => {
+        if (!u.is_logged_in) return false;
+        if (!u.last_seen_at) return true;
+        return (Date.now() - new Date(u.last_seen_at).getTime()) < 5 * 60 * 1000;
+      };
+
+      const handleToggleRole = async (targetUser) => {
+        if (targetUser.id === currentUser.id) {
+          alert('You cannot change your own admin role.');
+          return;
+        }
+        const nextRole = targetUser.role === 'admin' ? 'user' : 'admin';
+        if (!confirm(`Change ${targetUser.full_name} (${targetUser.email}) to "${nextRole}"?`)) return;
+        const sb = getSupabase();
+        const { error } = await sb.from('profiles').update({ role: nextRole }).eq('id', targetUser.id);
+        if (error) {
+          alert('Failed to update role: ' + error.message);
+          return;
+        }
+        fetchAdminOverview();
+      };
+
+      const onlineCount = users.filter(isUserOnline).length;
+      const userMap = useMemo(() => {
+        const m = {};
+        users.forEach(u => { m[u.id] = u; });
+        return m;
+      }, [users]);
+
+      const filteredAttempts = useMemo(() => {
+        if (selectedUserId === 'all') return allAttempts;
+        return allAttempts.filter(a => a.user_id === selectedUserId);
+      }, [allAttempts, selectedUserId]);
+
+      const filteredStudies = useMemo(() => {
+        if (selectedUserId === 'all') return allStudySessions;
+        return allStudySessions.filter(s => s.user_id === selectedUserId);
+      }, [allStudySessions, selectedUserId]);
+
+      const avgAllScore = filteredAttempts.length > 0
+        ? (filteredAttempts.reduce((sum, a) => sum + Number(a.percentage || 0), 0) / filteredAttempts.length).toFixed(1)
+        : 0;
+
+      return (
+        <div>
+          <div className="card" style={{ marginBottom: '20px', borderLeft: '4px solid var(--primary)' }}>
+            <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', flexWrap: 'wrap', gap: '12px' }}>
+              <div>
+                <h2 style={{ fontSize: '1.35rem', fontWeight: 700, marginBottom: '4px' }}>
+                  🛡️ Admin Control Center <span className="brand-badge" style={{ marginLeft: '8px' }}>#/admin</span>
+                </h2>
+                <p style={{ color: 'var(--text-muted)', fontSize: '0.85rem' }}>
+                  Manage registered users, monitor active logins & test progress, and import JSON question sections for all users.
+                </p>
+              </div>
+              <button className="btn btn-outline btn-sm" onClick={fetchAdminOverview} disabled={loadingAdminData}>
+                <Icons.Refresh /> {loadingAdminData ? 'Refreshing...' : 'Refresh Data'}
+              </button>
+            </div>
+          </div>
+
+          {adminError && (
+            <div style={{ padding: '12px 16px', background: 'var(--danger-bg)', color: 'var(--danger)', borderRadius: 'var(--radius)', marginBottom: '16px' }}>
+              {adminError}
+            </div>
+          )}
+
+          {/* Admin Portal Navigation Tabs */}
+          <div style={{ display: 'flex', gap: '8px', marginBottom: '20px', flexWrap: 'wrap' }}>
+            <button
+              className={`import-tab-btn ${adminTab === 'users' ? 'active' : ''}`}
+              onClick={() => setAdminTab('users')}
+            >
+              👥 Registered & Logged-In Users ({users.length})
+            </button>
+            <button
+              className={`import-tab-btn ${adminTab === 'progress' ? 'active' : ''}`}
+              onClick={() => setAdminTab('progress')}
+            >
+              📊 All Users' Progress ({allAttempts.length} Tests)
+            </button>
+            <button
+              className={`import-tab-btn ${adminTab === 'import' ? 'active' : ''}`}
+              onClick={() => setAdminTab('import')}
+            >
+              📥 JSON Import & Questions ({questions.length})
+            </button>
+          </div>
+
+          {/* TAB 1: REGISTERED & LOGGED-IN USERS */}
+          {adminTab === 'users' && (
+            <div>
+              <div className="stats-grid" style={{ marginBottom: '20px' }}>
+                <div className="stat-card">
+                  <div className="stat-label">Total Registered Users</div>
+                  <div className="stat-value">{users.length}</div>
+                </div>
+                <div className="stat-card">
+                  <div className="stat-label">Currently Logged In</div>
+                  <div className="stat-value" style={{ color: 'var(--success)' }}>{onlineCount}</div>
+                </div>
+                <div className="stat-card">
+                  <div className="stat-label">Total Tests Completed</div>
+                  <div className="stat-value">{allAttempts.length}</div>
+                </div>
+                <div className="stat-card">
+                  <div className="stat-label">Total Study Completions</div>
+                  <div className="stat-value">{allStudySessions.length}</div>
+                </div>
+              </div>
+
+              <div className="card">
+                <div className="card-title">
+                  <span>Registered Accounts & Login Status</span>
+                </div>
+                <div style={{ overflowX: 'auto' }}>
+                  <table className="data-table">
+                    <thead>
+                      <tr>
+                        <th>User</th>
+                        <th>Email</th>
+                        <th>Role</th>
+                        <th>Login Status</th>
+                        <th>Last Login</th>
+                        <th>Tests / Studied</th>
+                        <th>Actions</th>
+                      </tr>
+                    </thead>
+                    <tbody>
+                      {users.map(u => {
+                        const online = isUserOnline(u);
+                        const uTests = allAttempts.filter(a => a.user_id === u.id);
+                        const uStudies = allStudySessions.filter(s => s.user_id === u.id);
+                        return (
+                          <tr key={u.id}>
+                            <td style={{ fontWeight: 600 }}>{u.full_name}</td>
+                            <td style={{ color: 'var(--text-muted)' }}>{u.email}</td>
+                            <td>
+                              <span className={`status-tag ${u.role === 'admin' ? 'status-completed' : 'status-pending'}`}>
+                                {u.role.toUpperCase()}
+                              </span>
+                            </td>
+                            <td>
+                              <span className={`status-tag ${online ? 'status-completed' : 'status-pending'}`}>
+                                {online ? '🟢 Logged In' : (u.is_logged_in ? '🟡 Idle' : '⚪ Logged Out')}
+                              </span>
+                            </td>
+                            <td style={{ fontSize: '0.82rem', color: 'var(--text-muted)' }}>
+                              {u.last_login_at ? new Date(u.last_login_at).toLocaleString() : 'Never'}
+                            </td>
+                            <td>
+                              <strong>{uTests.length}</strong> tests • <strong>{uStudies.length}</strong> studied
+                            </td>
+                            <td>
+                              <div style={{ display: 'flex', gap: '6px', flexWrap: 'wrap' }}>
+                                <button
+                                  className="btn btn-outline btn-sm"
+                                  onClick={() => { setSelectedUserId(u.id); setAdminTab('progress'); }}
+                                >
+                                  View Progress
+                                </button>
+                                {u.id !== currentUser.id && (
+                                  <button
+                                    className="btn btn-outline btn-sm"
+                                    onClick={() => handleToggleRole(u)}
+                                  >
+                                    {u.role === 'admin' ? 'Demote' : 'Make Admin'}
+                                  </button>
+                                )}
+                              </div>
+                            </td>
+                          </tr>
+                        );
+                      })}
+                    </tbody>
+                  </table>
+                </div>
+              </div>
+            </div>
+          )}
+
+          {/* TAB 2: ALL USERS' PROGRESS */}
+          {adminTab === 'progress' && (
+            <div>
+              <div className="card" style={{ marginBottom: '20px' }}>
+                <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', flexWrap: 'wrap', gap: '12px' }}>
+                  <div style={{ flex: 1, minWidth: '240px' }}>
+                    <label className="form-label">Filter Progress by User:</label>
+                    <select
+                      className="form-select"
+                      value={selectedUserId}
+                      onChange={(e) => setSelectedUserId(e.target.value)}
+                    >
+                      <option value="all">All Registered Users ({users.length})</option>
+                      {users.map(u => (
+                        <option key={u.id} value={u.id}>
+                          {u.full_name} ({u.email})
+                        </option>
+                      ))}
+                    </select>
+                  </div>
+                  <div style={{ display: 'flex', gap: '16px', flexWrap: 'wrap' }}>
+                    <div>
+                      <div style={{ fontSize: '0.78rem', color: 'var(--text-muted)' }}>Tests Taken</div>
+                      <div style={{ fontSize: '1.25rem', fontWeight: 700 }}>{filteredAttempts.length}</div>
+                    </div>
+                    <div>
+                      <div style={{ fontSize: '0.78rem', color: 'var(--text-muted)' }}>Average Score</div>
+                      <div style={{ fontSize: '1.25rem', fontWeight: 700, color: 'var(--primary)' }}>{avgAllScore}%</div>
+                    </div>
+                    <div>
+                      <div style={{ fontSize: '0.78rem', color: 'var(--text-muted)' }}>Sections Studied</div>
+                      <div style={{ fontSize: '1.25rem', fontWeight: 700 }}>{filteredStudies.length}</div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <div className="card">
+                <div className="card-title">
+                  <span>Test Attempts Log</span>
+                </div>
+                {filteredAttempts.length === 0 ? (
+                  <p style={{ color: 'var(--text-muted)' }}>No test attempts recorded yet for this selection.</p>
+                ) : (
+                  <div style={{ overflowX: 'auto' }}>
+                    <table className="data-table">
+                      <thead>
+                        <tr>
+                          <th>User</th>
+                          <th>Section</th>
+                          <th>Score</th>
+                          <th>Percentage</th>
+                          <th>Correct / Wrong</th>
+                          <th>Completed At</th>
+                        </tr>
+                      </thead>
+                      <tbody>
+                        {filteredAttempts.map(a => {
+                          const u = userMap[a.user_id];
+                          const sInfo = formatSectionDate(a.date);
+                          return (
+                            <tr key={a.id}>
+                              <td>
+                                <div style={{ fontWeight: 600 }}>{u ? u.full_name : 'Unknown'}</div>
+                                <div style={{ fontSize: '0.75rem', color: 'var(--text-muted)' }}>{u ? u.email : a.user_id}</div>
+                              </td>
+                              <td>
+                                <div style={{ fontWeight: 600 }}>{sInfo.main}</div>
+                                {sInfo.year && <div style={{ fontSize: '0.75rem', color: 'var(--text-muted)' }}>{sInfo.year}</div>}
+                              </td>
+                              <td>{Number(a.score).toFixed(2)} / {a.total_marks}</td>
+                              <td>
+                                <span style={{ fontWeight: 700, color: Number(a.percentage) >= 60 ? 'var(--success)' : 'var(--danger)' }}>
+                                  {a.percentage}%
+                                </span>
+                              </td>
+                              <td>{a.correct} ✓ / {a.wrong} ✗</td>
+                              <td style={{ fontSize: '0.82rem', color: 'var(--text-muted)' }}>
+                                {new Date(a.completed_at).toLocaleString()}
+                              </td>
+                            </tr>
+                          );
+                        })}
+                      </tbody>
+                    </table>
+                  </div>
+                )}
+              </div>
+            </div>
+          )}
+
+          {/* TAB 3: JSON IMPORT & QUESTION MANAGER (ADMIN ONLY) */}
+          {adminTab === 'import' && (
+            <div>
+              {questions.length === 0 && (
+                <div className="card" style={{ marginBottom: '20px', background: 'var(--primary-light)' }}>
+                  <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', flexWrap: 'wrap', gap: '12px' }}>
+                    <div>
+                      <strong>Database has 0 questions right now.</strong>
+                      <div style={{ fontSize: '0.85rem', color: 'var(--text-muted)' }}>
+                        Import a JSON file below or load the built-in sample questions so users can start studying.
+                      </div>
+                    </div>
+                    <button className="btn btn-primary btn-sm" onClick={onSeedDefaults}>
+                      Seed Default Sample Questions
+                    </button>
+                  </div>
+                </div>
+              )}
+
+              <ManageQuestionsView
+                questions={questions}
+                onUpdateQuestions={onImportQuestions}
+                onResetDefaults={onSeedDefaults}
+              />
+            </div>
+          )}
+        </div>
+      );
+    }
+
     // MAIN APP COMPONENT
     function App() {
+      // Supabase Config & Auth State
+      const [supabaseConfigured, setSupabaseConfigured] = useState(() => !!getSupabaseConfig());
+      const [session, setSession] = useState(null);
+      const [profile, setProfile] = useState(null);
+      const [authLoading, setAuthLoading] = useState(true);
+
       // Platform State
-      const [questions, setQuestions] = useState(() => Storage.get('mcq_questions_v1', INITIAL_QUESTIONS));
-      const [studySessions, setStudySessions] = useState(() => Storage.get('mcq_study_sessions_v1', {}));
-      const [testHistory, setTestHistory] = useState(() => Storage.get('mcq_test_history_v1', []));
-      const [bookmarks, setBookmarks] = useState(() => Storage.get('mcq_bookmarks_v1', []));
+      const [questions, setQuestions] = useState([]);
+      const [studySessions, setStudySessions] = useState({});
+      const [testHistory, setTestHistory] = useState([]);
+      const [bookmarks, setBookmarks] = useState([]);
       const [theme, setThemeState] = useState(() => localStorage.getItem('mcq_theme_v1') || 'light');
       const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
       const [showIntroVideo, setShowIntroVideo] = useState(true);
@@ -2942,7 +3589,7 @@ body {
       }));
 
       // Navigation State
-      const [activeView, setActiveView] = useState('dashboard');
+      const [activeView, setActiveView] = useState(() => window.location.hash === '#/admin' ? 'admin' : 'dashboard');
       const [selectedDate, setSelectedDate] = useState(null);
       const [settingsSectionDate, setSettingsSectionDate] = useState(null);
       const [activeReviewTest, setActiveReviewTest] = useState(null);
@@ -2951,18 +3598,171 @@ body {
       const [showExitExamModal, setShowExitExamModal] = useState(false);
       const [pendingNavigation, setPendingNavigation] = useState(null);
 
+      const isAdmin = profile?.role === 'admin';
+
       // Apply theme
       useEffect(() => {
         document.documentElement.setAttribute('data-theme', theme);
         localStorage.setItem('mcq_theme_v1', theme);
       }, [theme]);
 
+      // Load user's profile + shared questions + user's own progress from Supabase
+      const loadUserDataFromSupabase = async (activeSession) => {
+        const sb = getSupabase();
+        if (!sb || !activeSession?.user) return;
+        const uid = activeSession.user.id;
+        try {
+          // 1. Profile & mark logged in
+          let { data: prof } = await sb.from('profiles').select('*').eq('id', uid).single();
+          if (prof) {
+            await sb.from('profiles').update({
+              is_logged_in: true,
+              last_login_at: new Date().toISOString(),
+              last_seen_at: new Date().toISOString()
+            }).eq('id', uid);
+            prof = { ...prof, is_logged_in: true };
+            setProfile(prof);
+          }
+
+          // 2. Shared Questions (created by Admin)
+          const { data: qData } = await sb.from('questions').select('*').order('id', { ascending: false });
+          setQuestions(qData || []);
+
+          // 3. User's own Study Sessions
+          const { data: sData } = await sb.from('study_sessions').select('*').eq('user_id', uid);
+          const sMap = {};
+          (sData || []).forEach(s => {
+            sMap[s.section_date] = { completedAt: s.completed_at, totalQuestions: s.total_questions };
+          });
+          setStudySessions(sMap);
+
+          // 4. User's own Test History
+          const { data: tData } = await sb.from('test_attempts').select('*').eq('user_id', uid).order('completed_at', { ascending: false });
+          const mappedTests = (tData || []).map(row => ({
+            id: row.id,
+            date: row.date,
+            timestamp: row.completed_at,
+            totalQuestions: row.details?.totalQuestions || (row.correct + row.wrong + row.unanswered),
+            correct: row.correct,
+            wrong: row.wrong,
+            unanswered: row.unanswered,
+            totalMarks: Number(row.total_marks),
+            marksObtained: Number(row.score),
+            percentage: Number(row.percentage),
+            accuracy: row.details?.accuracy ?? 0,
+            timeTakenSeconds: row.time_taken,
+            answersReview: row.details?.answersReview || [],
+            settings: row.details?.settings || {}
+          }));
+          setTestHistory(mappedTests);
+
+          // 5. User's own Bookmarks
+          const { data: bData } = await sb.from('bookmarks').select('question_id').eq('user_id', uid);
+          setBookmarks((bData || []).map(b => b.question_id));
+        } catch (err) {
+          console.error('Error loading Supabase data:', err);
+        }
+      };
+
+      // Initialize Auth Session & Listener
+      useEffect(() => {
+        if (!supabaseConfigured) {
+          setAuthLoading(false);
+          return;
+        }
+        const sb = getSupabase();
+        if (!sb) {
+          setAuthLoading(false);
+          return;
+        }
+
+        let mounted = true;
+        sb.auth.getSession().then(({ data: { session: currentSession } }) => {
+          if (!mounted) return;
+          setSession(currentSession);
+          if (currentSession) {
+            loadUserDataFromSupabase(currentSession).finally(() => {
+              if (mounted) setAuthLoading(false);
+            });
+          } else {
+            setAuthLoading(false);
+          }
+        });
+
+        const { data: { subscription } } = sb.auth.onAuthStateChange((_event, newSession) => {
+          setSession(newSession);
+          if (newSession) {
+            loadUserDataFromSupabase(newSession);
+          } else {
+            setProfile(null);
+            setQuestions([]);
+            setStudySessions({});
+            setTestHistory([]);
+            setBookmarks([]);
+          }
+        });
+
+        return () => {
+          mounted = false;
+          subscription?.unsubscribe();
+        };
+      }, [supabaseConfigured]);
+
+      // Heartbeat to keep last_seen_at fresh while logged in
+      useEffect(() => {
+        if (!session?.user) return;
+        const sb = getSupabase();
+        const interval = setInterval(() => {
+          if (sb && session?.user) {
+            sb.from('profiles').update({ last_seen_at: new Date().toISOString(), is_logged_in: true }).eq('id', session.user.id);
+          }
+        }, 60000);
+        return () => clearInterval(interval);
+      }, [session]);
+
+      // Enforce Admin-only access on #/admin URL hash
+      useEffect(() => {
+        const handleHashChange = () => {
+          if (window.location.hash.startsWith('#/admin')) {
+            if (isAdmin) {
+              setActiveView('admin');
+            } else {
+              window.location.hash = '';
+              setActiveView('dashboard');
+            }
+          }
+        };
+        handleHashChange();
+        window.addEventListener('hashchange', handleHashChange);
+        return () => window.removeEventListener('hashchange', handleHashChange);
+      }, [isAdmin]);
+
+      const handleLogout = async () => {
+        const sb = getSupabase();
+        if (sb && session?.user) {
+          await sb.from('profiles').update({ is_logged_in: false, last_seen_at: new Date().toISOString() }).eq('id', session.user.id);
+          await sb.auth.signOut();
+        }
+        window.location.hash = '';
+        setActiveView('dashboard');
+      };
+
       // Safe navigation router that protects against accidental test abandonment
       const handleNavigate = (targetView, date = null) => {
+        if ((targetView === 'admin' || targetView === 'manage') && !isAdmin) {
+          alert('Access denied: Only Admin users can access this section.');
+          return;
+        }
         if (activeView === 'test' && targetView !== 'test') {
           setPendingNavigation({ view: targetView, date });
           setShowExitExamModal(true);
           return;
+        }
+
+        if (targetView === 'admin') {
+          window.location.hash = '#/admin';
+        } else if (window.location.hash.startsWith('#/admin')) {
+          window.location.hash = '';
         }
 
         if (targetView === 'settings_all') {
@@ -3001,47 +3801,135 @@ body {
         } else if (activeView === 'settings' && settingsSectionDate) {
           setSettingsSectionDate(null);
         } else {
-          setActiveView('dashboard');
+          handleNavigate('dashboard');
         }
       };
 
-      // Save handlers
-      const updateQuestions = (newQuestions) => {
-        setQuestions(newQuestions);
-        Storage.set('mcq_questions_v1', newQuestions);
+      // Admin-only Question Mutations -> Synced to Supabase
+      const insertQuestionsToSupabase = async (newQs) => {
+        if (!isAdmin) return;
+        const sb = getSupabase();
+        const rows = newQs.map(q => ({
+          date: q.date,
+          subject: q.subject || 'General Knowledge',
+          topic: q.topic || '',
+          question: q.question,
+          options: q.options,
+          correctAnswer: q.correctAnswer,
+          explanation: q.explanation || 'No explanation provided.',
+          created_by: session?.user?.id || null
+        }));
+        const { data, error } = await sb.from('questions').insert(rows).select();
+        if (error) {
+          alert('Failed to save questions to Supabase: ' + error.message);
+          return;
+        }
+        setQuestions(prev => [...(data || []), ...prev]);
       };
 
-      const handleDeleteQuestion = (questionId) => {
-        const updated = questions.filter(q => q.id !== questionId);
-        updateQuestions(updated);
+      const updateQuestions = async (nextFullList) => {
+        if (!isAdmin) return;
+        const existingIds = new Set(questions.map(q => q.id));
+        const nextIds = new Set(nextFullList.map(q => q.id));
+        const added = nextFullList.filter(q => !existingIds.has(q.id));
+        const removed = questions.filter(q => !nextIds.has(q.id));
+
+        if (added.length > 0) {
+          await insertQuestionsToSupabase(added);
+        }
+        if (removed.length > 0) {
+          const sb = getSupabase();
+          await sb.from('questions').delete().in('id', removed.map(r => r.id));
+          setQuestions(prev => prev.filter(q => nextIds.has(q.id)));
+        }
       };
 
-      const handleDeleteSection = (dateToDelete) => {
-        const updatedQuestions = questions.filter(q => q.date !== dateToDelete);
-        updateQuestions(updatedQuestions);
-        const nextSessions = { ...studySessions };
-        delete nextSessions[dateToDelete];
-        setStudySessions(nextSessions);
-        Storage.set('mcq_study_sessions_v1', nextSessions);
+      const handleSeedDefaults = async () => {
+        if (!isAdmin) return;
+        await insertQuestionsToSupabase(INITIAL_QUESTIONS);
       };
 
-      const toggleBookmark = (id) => {
-        const next = bookmarks.includes(id) ? bookmarks.filter(b => b !== id) : [...bookmarks, id];
+      const handleDeleteQuestion = async (questionId) => {
+        if (!isAdmin) return;
+        const sb = getSupabase();
+        const { error } = await sb.from('questions').delete().eq('id', questionId);
+        if (error) {
+          alert('Failed to delete question: ' + error.message);
+          return;
+        }
+        setQuestions(prev => prev.filter(q => q.id !== questionId));
+      };
+
+      const handleDeleteSection = async (dateToDelete) => {
+        if (!isAdmin) return;
+        const sb = getSupabase();
+        const { error } = await sb.from('questions').delete().eq('date', dateToDelete);
+        if (error) {
+          alert('Failed to delete section: ' + error.message);
+          return;
+        }
+        setQuestions(prev => prev.filter(q => q.date !== dateToDelete));
+      };
+
+      // Per-User Progress Mutations -> Synced to Supabase
+      const toggleBookmark = async (id) => {
+        const sb = getSupabase();
+        const uid = session?.user?.id;
+        if (!sb || !uid) return;
+        const exists = bookmarks.includes(id);
+        const next = exists ? bookmarks.filter(b => b !== id) : [...bookmarks, id];
         setBookmarks(next);
-        Storage.set('mcq_bookmarks_v1', next);
+        if (exists) {
+          await sb.from('bookmarks').delete().eq('user_id', uid).eq('question_id', id);
+        } else {
+          await sb.from('bookmarks').insert({ user_id: uid, question_id: id });
+        }
       };
 
-      const handleStudyComplete = (date, count) => {
-        const next = { ...studySessions, [date]: { completedAt: new Date().toISOString(), totalQuestions: count } };
-        setStudySessions(next);
-        Storage.set('mcq_study_sessions_v1', next);
+      const handleStudyComplete = async (date, count) => {
+        const sb = getSupabase();
+        const uid = session?.user?.id;
+        const completedAt = new Date().toISOString();
+        setStudySessions(prev => ({ ...prev, [date]: { completedAt, totalQuestions: count } }));
+        if (sb && uid) {
+          await sb.from('study_sessions').upsert({
+            user_id: uid,
+            section_date: date,
+            total_questions: count,
+            completed_at: completedAt
+          }, { onConflict: 'user_id,section_date' });
+        }
       };
 
-      const handleTestComplete = (testResult) => {
-        const next = [testResult, ...testHistory];
-        setTestHistory(next);
-        Storage.set('mcq_test_history_v1', next);
-        setActiveReviewTest(testResult);
+      const handleTestComplete = async (testResult) => {
+        const sb = getSupabase();
+        const uid = session?.user?.id;
+        let savedResult = testResult;
+        if (sb && uid) {
+          const { data } = await sb.from('test_attempts').insert({
+            user_id: uid,
+            date: testResult.date,
+            score: testResult.marksObtained,
+            total_marks: testResult.totalMarks,
+            percentage: testResult.percentage,
+            correct: testResult.correct,
+            wrong: testResult.wrong,
+            unanswered: testResult.unanswered,
+            time_taken: testResult.timeTakenSeconds,
+            details: {
+              totalQuestions: testResult.totalQuestions,
+              accuracy: testResult.accuracy,
+              answersReview: testResult.answersReview,
+              settings: testResult.settings
+            },
+            completed_at: testResult.timestamp
+          }).select().single();
+          if (data) {
+            savedResult = { ...testResult, id: data.id };
+          }
+        }
+        setTestHistory(prev => [savedResult, ...prev]);
+        setActiveReviewTest(savedResult);
         setActiveView('test_review');
         window.scrollTo({ top: 0, behavior: 'smooth' });
       };
@@ -3098,6 +3986,34 @@ body {
       const toggleTheme = () => {
         setThemeState(prev => prev === 'light' ? 'dark' : 'light');
       };
+
+      if (!supabaseConfigured) {
+        return <SupabaseSetupView onConnected={() => setSupabaseConfigured(true)} />;
+      }
+
+      if (authLoading) {
+        return (
+          <div style={{ minHeight: '100vh', display: 'flex', alignItems: 'center', justifyContent: 'center', background: 'var(--bg-main)', color: 'var(--text-main)' }}>
+            <div style={{ textAlign: 'center' }}>
+              <div className="brand-logo-badge" style={{ margin: '0 auto 12px', width: '48px', height: '48px' }}><Icons.Study /></div>
+              <div style={{ fontWeight: 600 }}>Loading your account...</div>
+            </div>
+          </div>
+        );
+      }
+
+      if (!session) {
+        return (
+          <AuthView
+            onAuthSuccess={(newSession) => setSession(newSession)}
+            onResetConfig={() => {
+              localStorage.removeItem(SUPABASE_CONFIG_KEY);
+              resetSupabaseClient();
+              setSupabaseConfigured(false);
+            }}
+          />
+        );
+      }
 
       return (
         <div className="app-container">
@@ -3167,25 +4083,54 @@ body {
                 <span className="nav-label">Bookmarks</span>
                 {bookmarks.length > 0 && <span className="nav-count-badge">{bookmarks.length}</span>}
               </button>
-              <button 
-                className={`nav-item ${activeView === 'manage' ? 'active' : ''}`}
-                onClick={() => handleNavigate('manage')}
-              >
-                <span className="nav-icon"><Icons.Manage /></span>
-                <span className="nav-label">Storage & JSON Import</span>
-              </button>
+              {isAdmin && (
+                <button 
+                  className={`nav-item ${activeView === 'manage' ? 'active' : ''}`}
+                  onClick={() => handleNavigate('manage')}
+                >
+                  <span className="nav-icon"><Icons.Manage /></span>
+                  <span className="nav-label">Storage & JSON Import</span>
+                </button>
+              )}
               <button 
                 className={`nav-item ${activeView === 'settings' ? 'active' : ''}`}
                 onClick={() => { setSettingsSectionDate(null); handleNavigate('settings'); }}
               >
                 <span className="nav-icon"><Icons.Settings /></span>
-                <span className="nav-label">Settings & Review</span>
+                <span className="nav-label">{isAdmin ? 'Settings & Review' : 'Test Settings'}</span>
               </button>
+              {isAdmin && (
+                <button 
+                  className={`nav-item ${activeView === 'admin' ? 'active' : ''}`}
+                  onClick={() => handleNavigate('admin')}
+                  style={{ marginTop: '8px', borderTop: '1px solid rgba(255,255,255,0.08)', paddingTop: '12px' }}
+                >
+                  <span className="nav-icon">🛡️</span>
+                  <span className="nav-label">Admin Control (#/admin)</span>
+                </button>
+              )}
             </nav>
 
             <div className="sidebar-footer">
-              <div style={{ fontWeight: 600, color: '#94A3B8' }}>Current Affairs v2.0</div>
-              <div style={{ marginTop: '2px', fontSize: '0.72rem', color: '#64748B' }}>100% Client-Side • LocalStorage</div>
+              <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', marginBottom: '6px' }}>
+                <div style={{ fontWeight: 600, color: '#E2E8F0', fontSize: '0.82rem', overflow: 'hidden', textOverflow: 'ellipsis', whiteSpace: 'nowrap' }}>
+                  {profile?.full_name || session.user.email}
+                </div>
+                <span className="brand-badge" style={{ fontSize: '0.65rem' }}>
+                  {isAdmin ? 'ADMIN' : 'USER'}
+                </span>
+              </div>
+              <div style={{ fontSize: '0.72rem', color: '#94A3B8', marginBottom: '8px', overflow: 'hidden', textOverflow: 'ellipsis', whiteSpace: 'nowrap' }}>
+                {session.user.email}
+              </div>
+              <button
+                type="button"
+                className="btn btn-outline btn-sm"
+                style={{ width: '100%', color: '#E2E8F0', borderColor: 'rgba(255,255,255,0.2)', fontSize: '0.78rem' }}
+                onClick={handleLogout}
+              >
+                Sign Out
+              </button>
             </div>
           </aside>
 
@@ -3216,6 +4161,7 @@ body {
                   {activeView === 'performance' && 'Performance Analytics'}
                   {activeView === 'bookmarks' && 'Bookmarked Questions'}
                   {activeView === 'manage' && 'Storage & JSON Import'}
+                  {activeView === 'admin' && 'Admin Control Center (#/admin)'}
                   {activeView === 'history' && 'Study History'}
                   {activeView === 'settings' && (settingsSectionDate ? (
                     <span>Section Review — <strong className="date-title-highlight" style={{ fontSize: '1.05rem', verticalAlign: 'middle' }}>{formatSectionDate(settingsSectionDate).main}</strong> <span className="date-year-small">({formatSectionDate(settingsSectionDate).year})</span></span>
@@ -3380,13 +4326,27 @@ body {
                 </div>
               )}
 
-              {/* MANAGE & JSON IMPORT/EXPORT */}
-              {activeView === 'manage' && (
+              {/* MANAGE & JSON IMPORT/EXPORT (ADMIN ONLY) */}
+              {activeView === 'manage' && isAdmin && (
                 <div className="view-enter">
                   <ManageQuestionsView 
                     questions={questions}
                     onUpdateQuestions={updateQuestions}
-                    onResetDefaults={() => updateQuestions(INITIAL_QUESTIONS)}
+                    onResetDefaults={handleSeedDefaults}
+                  />
+                </div>
+              )}
+
+              {/* SEPARATE ADMIN PORTAL (#/admin - ADMIN ONLY) */}
+              {activeView === 'admin' && isAdmin && (
+                <div className="view-enter">
+                  <AdminPortalView
+                    currentUser={session.user}
+                    questions={questions}
+                    onImportQuestions={updateQuestions}
+                    onDeleteQuestion={handleDeleteQuestion}
+                    onDeleteSection={handleDeleteSection}
+                    onSeedDefaults={handleSeedDefaults}
                   />
                 </div>
               )}
@@ -3408,6 +4368,7 @@ body {
               {activeView === 'settings' && (
                 <div className="view-enter">
                   <SettingsView 
+                    isAdmin={isAdmin}
                     settings={settings}
                     questions={questions}
                     dateSummaries={dateSummaries}
@@ -3422,10 +4383,21 @@ body {
                     }}
                     onDeleteQuestion={handleDeleteQuestion}
                     onDeleteSection={handleDeleteSection}
-                    onClearAllData={() => {
-                      if (confirm('Are you sure you want to completely reset all scores, test history, and bookmarks? This cannot be undone.')) {
-                        localStorage.clear();
-                        location.reload();
+                    onClearAllData={async () => {
+                      if (confirm('Are you sure you want to reset your personal test history, study sessions, and bookmarks?')) {
+                        const sb = getSupabase();
+                        const uid = session?.user?.id;
+                        if (sb && uid) {
+                          await Promise.all([
+                            sb.from('test_attempts').delete().eq('user_id', uid),
+                            sb.from('study_sessions').delete().eq('user_id', uid),
+                            sb.from('bookmarks').delete().eq('user_id', uid)
+                          ]);
+                        }
+                        setTestHistory([]);
+                        setStudySessions({});
+                        setBookmarks([]);
+                        alert('Your personal progress has been reset.');
                       }
                     }}
                   />
@@ -5518,6 +6490,7 @@ body {
     // 11. SETTINGS & SECTION REVIEW
     // ==========================================
     function SettingsView({ 
+      isAdmin = false,
       settings, 
       questions, 
       dateSummaries, 
@@ -5715,7 +6688,8 @@ body {
 
       return (
         <div style={{ maxWidth: '900px', margin: '0 auto' }}>
-          {/* Section Manager & Question Review Card */}
+          {/* Section Manager & Question Review Card (Admin Only) */}
+          {isAdmin && (
           <div className="card" style={{ marginBottom: '24px' }}>
             <div className="card-title">
               <span>Date Sections & Question Review</span>
@@ -5978,6 +6952,7 @@ body {
               </div>
             )}
           </div>
+          )}
 
           {/* Examination Default Settings Card */}
           <div className="card">
