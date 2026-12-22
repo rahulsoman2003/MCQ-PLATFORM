@@ -2371,6 +2371,19 @@ body {
       }
     };
 
+    // SIMPLE USER AUTH & PER-USER STORAGE SCOPING
+    const USERS_STORAGE_KEY = 'mcq_users_v1';
+    const CURRENT_USER_KEY = 'mcq_current_user_v1';
+    const DEFAULT_USER_SETTINGS = {
+      testDurationMinutes: 10,
+      randomizeQuestions: false,
+      enableNegativeMarking: true,
+      negativeMarkPenalty: 0.25,
+      marksPerQuestion: 1.0
+    };
+
+    const userKey = (username, baseKey) => (username ? `mcq_u_${username}_${baseKey}` : baseKey);
+
     // GITHUB REPO AUTO-PUSH HELPERS (writes to questions/ & questions/manifest.json)
     const GITHUB_SYNC_KEY = 'mcq_github_sync_v1';
     const DEFAULT_GITHUB_SYNC = {
@@ -3033,24 +3046,141 @@ body {
       );
     }
 
+    // ==========================================
+    // SIMPLE USERNAME-ONLY PROFILE PICKER / LOGIN
+    // ==========================================
+    function SimpleAuthView({ onLogin }) {
+      const [username, setUsername] = useState('');
+      const [error, setError] = useState('');
+
+      const enterAsUser = (rawName) => {
+        setError('');
+        const trimmed = rawName.trim();
+        const normalized = trimmed.toLowerCase();
+        if (!normalized || !/^[a-z0-9_.-]{2,30}$/.test(normalized)) {
+          setError('Username must be 2–30 characters (letters, numbers, _, ., -).');
+          return;
+        }
+        const users = Storage.get(USERS_STORAGE_KEY, {});
+        if (!users[normalized]) {
+          users[normalized] = {
+            username: trimmed,
+            createdAt: new Date().toISOString()
+          };
+          Storage.set(USERS_STORAGE_KEY, users);
+        }
+        Storage.set(CURRENT_USER_KEY, normalized);
+        onLogin(normalized);
+      };
+
+      const handleSubmit = (e) => {
+        e.preventDefault();
+        enterAsUser(username);
+      };
+
+      const savedUsers = Object.entries(Storage.get(USERS_STORAGE_KEY, {}));
+
+      return (
+        <div style={{ minHeight: '100vh', display: 'flex', alignItems: 'center', justifyContent: 'center', padding: '24px', background: 'var(--bg-main)' }}>
+          <div className="card" style={{ maxWidth: '420px', width: '100%', padding: '32px' }}>
+            <div style={{ textAlign: 'center', marginBottom: '22px' }}>
+              <div className="brand-logo-badge" style={{ margin: '0 auto 12px', width: '48px', height: '48px' }}>
+                <Icons.Study />
+              </div>
+              <h2 style={{ fontSize: '1.35rem', fontWeight: 700, marginBottom: '4px' }}>Current Affairs MCQ Platform</h2>
+              <p style={{ fontSize: '0.84rem', color: 'var(--text-muted)' }}>
+                Enter your username to keep your study &amp; test progress separate
+              </p>
+            </div>
+
+            <form onSubmit={handleSubmit}>
+              <div className="form-group">
+                <label className="form-label">Username</label>
+                <input
+                  type="text"
+                  className="form-input"
+                  placeholder="e.g., rahul"
+                  value={username}
+                  onChange={(e) => setUsername(e.target.value)}
+                  autoFocus
+                  required
+                />
+              </div>
+
+              {error && (
+                <div style={{ padding: '10px 14px', background: 'var(--danger-bg)', color: 'var(--danger)', borderRadius: 'var(--radius)', fontSize: '0.84rem', marginBottom: '14px' }}>
+                  {error}
+                </div>
+              )}
+
+              <button type="submit" className="btn btn-primary" style={{ width: '100%', padding: '11px' }}>
+                Continue
+              </button>
+            </form>
+
+            {savedUsers.length > 0 && (
+              <div style={{ marginTop: '20px', paddingTop: '14px', borderTop: '1px solid var(--border)' }}>
+                <div style={{ fontSize: '0.8rem', color: 'var(--text-muted)', marginBottom: '8px' }}>
+                  Or tap an existing profile on this browser:
+                </div>
+                <div style={{ display: 'flex', gap: '8px', flexWrap: 'wrap' }}>
+                  {savedUsers.map(([key, info]) => (
+                    <button
+                      key={key}
+                      type="button"
+                      className="btn btn-outline btn-sm"
+                      onClick={() => enterAsUser(info.username || key)}
+                    >
+                      👤 {info.username || key}
+                    </button>
+                  ))}
+                </div>
+              </div>
+            )}
+          </div>
+        </div>
+      );
+    }
+
     // MAIN APP COMPONENT
     function App() {
-      // Platform State
+      // Current Logged-in User (null -> show SimpleAuthView)
+      const [currentUser, setCurrentUser] = useState(() => Storage.get(CURRENT_USER_KEY, null));
+
+      // Shared Questions + Per-User Progress State
       const [questions, setQuestions] = useState(() => Storage.get('mcq_questions_v1', INITIAL_QUESTIONS));
-      const [studySessions, setStudySessions] = useState(() => Storage.get('mcq_study_sessions_v1', {}));
-      const [testHistory, setTestHistory] = useState(() => Storage.get('mcq_test_history_v1', []));
-      const [bookmarks, setBookmarks] = useState(() => Storage.get('mcq_bookmarks_v1', []));
+      const [studySessions, setStudySessions] = useState(() => Storage.get(userKey(Storage.get(CURRENT_USER_KEY, null), 'study_sessions_v1'), {}));
+      const [testHistory, setTestHistory] = useState(() => Storage.get(userKey(Storage.get(CURRENT_USER_KEY, null), 'test_history_v1'), []));
+      const [bookmarks, setBookmarks] = useState(() => Storage.get(userKey(Storage.get(CURRENT_USER_KEY, null), 'bookmarks_v1'), []));
       const [theme, setThemeState] = useState(() => localStorage.getItem('mcq_theme_v1') || 'light');
       const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
       const [showIntroVideo, setShowIntroVideo] = useState(true);
       
-      const [settings, setSettings] = useState(() => Storage.get('mcq_settings_v1', {
-        testDurationMinutes: 10,
-        randomizeQuestions: false,
-        enableNegativeMarking: true,
-        negativeMarkPenalty: 0.25,
-        marksPerQuestion: 1.0
-      }));
+      const [settings, setSettings] = useState(() => Storage.get(userKey(Storage.get(CURRENT_USER_KEY, null), 'settings_v1'), DEFAULT_USER_SETTINGS));
+
+      // Reload per-user progress whenever active user changes
+      useEffect(() => {
+        if (!currentUser) {
+          setStudySessions({});
+          setTestHistory([]);
+          setBookmarks([]);
+          setSettings(DEFAULT_USER_SETTINGS);
+          return;
+        }
+        setStudySessions(Storage.get(userKey(currentUser, 'study_sessions_v1'), {}));
+        setTestHistory(Storage.get(userKey(currentUser, 'test_history_v1'), []));
+        setBookmarks(Storage.get(userKey(currentUser, 'bookmarks_v1'), []));
+        setSettings(Storage.get(userKey(currentUser, 'settings_v1'), DEFAULT_USER_SETTINGS));
+        setActiveView('dashboard');
+        setSelectedDate(null);
+        setActiveReviewTest(null);
+        setResumeTestState(null);
+      }, [currentUser]);
+
+      const handleLogout = () => {
+        localStorage.removeItem(CURRENT_USER_KEY);
+        setCurrentUser(null);
+      };
 
       // Navigation State
       const [activeView, setActiveView] = useState('dashboard');
@@ -3181,25 +3311,25 @@ body {
         const nextSessions = { ...studySessions };
         delete nextSessions[dateToDelete];
         setStudySessions(nextSessions);
-        Storage.set('mcq_study_sessions_v1', nextSessions);
+        Storage.set(userKey(currentUser, 'study_sessions_v1'), nextSessions);
       };
 
       const toggleBookmark = (id) => {
         const next = bookmarks.includes(id) ? bookmarks.filter(b => b !== id) : [...bookmarks, id];
         setBookmarks(next);
-        Storage.set('mcq_bookmarks_v1', next);
+        Storage.set(userKey(currentUser, 'bookmarks_v1'), next);
       };
 
       const handleStudyComplete = (date, count) => {
         const next = { ...studySessions, [date]: { completedAt: new Date().toISOString(), totalQuestions: count } };
         setStudySessions(next);
-        Storage.set('mcq_study_sessions_v1', next);
+        Storage.set(userKey(currentUser, 'study_sessions_v1'), next);
       };
 
       const handleTestComplete = (testResult) => {
         const next = [testResult, ...testHistory];
         setTestHistory(next);
-        Storage.set('mcq_test_history_v1', next);
+        Storage.set(userKey(currentUser, 'test_history_v1'), next);
         setActiveReviewTest(testResult);
         setActiveView('test_review');
         window.scrollTo({ top: 0, behavior: 'smooth' });
@@ -3257,6 +3387,12 @@ body {
       const toggleTheme = () => {
         setThemeState(prev => prev === 'light' ? 'dark' : 'light');
       };
+
+      if (!currentUser) {
+        return <SimpleAuthView onLogin={(uname) => setCurrentUser(uname)} />;
+      }
+
+      const displayUsername = Storage.get(USERS_STORAGE_KEY, {})[currentUser]?.username || currentUser;
 
       return (
         <div className="app-container">
@@ -3343,8 +3479,20 @@ body {
             </nav>
 
             <div className="sidebar-footer">
-              <div style={{ fontWeight: 600, color: '#94A3B8' }}>Current Affairs v2.0</div>
-              <div style={{ marginTop: '2px', fontSize: '0.72rem', color: '#64748B' }}>100% Client-Side • LocalStorage</div>
+              <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', marginBottom: '8px' }}>
+                <div style={{ fontWeight: 600, color: '#E2E8F0', fontSize: '0.84rem', overflow: 'hidden', textOverflow: 'ellipsis', whiteSpace: 'nowrap' }}>
+                  👤 {displayUsername}
+                </div>
+                <span className="brand-badge" style={{ fontSize: '0.65rem' }}>ACTIVE</span>
+              </div>
+              <button
+                type="button"
+                className="btn btn-outline btn-sm"
+                style={{ width: '100%', color: '#E2E8F0', borderColor: 'rgba(255,255,255,0.2)', fontSize: '0.78rem' }}
+                onClick={handleLogout}
+              >
+                Switch User / Sign Out
+              </button>
             </div>
           </aside>
 
@@ -3459,6 +3607,7 @@ body {
                 <div className="view-enter">
                   <StudyModeView 
                     date={selectedDate}
+                    userPrefix={currentUser}
                     questions={questions.filter(q => q.date === selectedDate)}
                     bookmarks={bookmarks}
                     onToggleBookmark={toggleBookmark}
@@ -3474,17 +3623,19 @@ body {
                 <div className="view-enter">
                   <TestConfigView 
                     date={selectedDate}
+                    userPrefix={currentUser}
                     availableCount={questions.filter(q => q.date === selectedDate).length}
                     defaultSettings={settings}
                     onStartTest={(config) => {
-                      const allSaved = Storage.get('mcq_test_progress_v1', {});
+                      const testProgressKey = userKey(currentUser, 'test_progress_v1');
+                      const allSaved = Storage.get(testProgressKey, {});
                       if (allSaved[selectedDate]) {
                         delete allSaved[selectedDate];
-                        Storage.set('mcq_test_progress_v1', allSaved);
+                        Storage.set(testProgressKey, allSaved);
                       }
                       setResumeTestState(null);
                       setSettings(config);
-                      Storage.set('mcq_settings_v1', config);
+                      Storage.set(userKey(currentUser, 'settings_v1'), config);
                       setActiveView('test');
                     }}
                     onResumeTest={(saved) => {
@@ -3502,6 +3653,7 @@ body {
                 <div className="view-enter">
                   <TestModeView 
                     date={selectedDate}
+                    userPrefix={currentUser}
                     allQuestions={questions.filter(q => q.date === selectedDate)}
                     settings={settings}
                     resumeState={resumeTestState}
@@ -3585,7 +3737,7 @@ body {
                     initialSectionDate={settingsSectionDate}
                     onSaveSettings={(newSettings) => {
                       setSettings(newSettings);
-                      Storage.set('mcq_settings_v1', newSettings);
+                      Storage.set(userKey(currentUser, 'settings_v1'), newSettings);
                       alert('Preferences saved successfully!');
                     }}
                     onAddQuestions={(newQs) => {
@@ -3594,9 +3746,14 @@ body {
                     onDeleteQuestion={handleDeleteQuestion}
                     onDeleteSection={handleDeleteSection}
                     onClearAllData={() => {
-                      if (confirm('Are you sure you want to completely reset all scores, test history, and bookmarks? This cannot be undone.')) {
-                        localStorage.clear();
-                        location.reload();
+                      if (confirm(`Reset all scores, test history, and bookmarks for "${displayUsername}"?`)) {
+                        ['study_sessions_v1', 'test_history_v1', 'bookmarks_v1', 'study_progress_v1', 'test_progress_v1'].forEach(k => {
+                          localStorage.removeItem(userKey(currentUser, k));
+                        });
+                        setStudySessions({});
+                        setTestHistory([]);
+                        setBookmarks([]);
+                        alert('Your personal progress has been reset.');
                       }
                     }}
                   />
@@ -3918,9 +4075,10 @@ body {
     // ==========================================
     // 3. STUDY MODE (OPTION-FREE LEARNING)
     // ==========================================
-    function StudyModeView({ date, questions, bookmarks, onToggleBookmark, onFinishStudy, onBack, onTakeTest }) {
+    function StudyModeView({ date, userPrefix = null, questions, bookmarks, onToggleBookmark, onFinishStudy, onBack, onTakeTest }) {
+      const studyProgressKey = userKey(userPrefix, 'study_progress_v1');
       const [currentIndex, setCurrentIndex] = useState(() => {
-        const saved = Storage.get('mcq_study_progress_v1', {})[date];
+        const saved = Storage.get(studyProgressKey, {})[date];
         if (saved && typeof saved.currentIndex === 'number' && questions?.length > 0) {
           return Math.min(Math.max(0, saved.currentIndex), questions.length - 1);
         }
@@ -3931,20 +4089,20 @@ body {
 
       useEffect(() => {
         if (!date || !questions || questions.length === 0) return;
-        const allProgress = Storage.get('mcq_study_progress_v1', {});
+        const allProgress = Storage.get(studyProgressKey, {});
         if (isFinished) {
           if (allProgress[date]) {
             delete allProgress[date];
-            Storage.set('mcq_study_progress_v1', allProgress);
+            Storage.set(studyProgressKey, allProgress);
           }
         } else {
           allProgress[date] = {
             currentIndex: Math.min(Math.max(0, currentIndex), questions.length - 1),
             updatedAt: new Date().toISOString()
           };
-          Storage.set('mcq_study_progress_v1', allProgress);
+          Storage.set(studyProgressKey, allProgress);
         }
-      }, [date, currentIndex, isFinished, questions?.length]);
+      }, [date, currentIndex, isFinished, questions?.length, studyProgressKey]);
 
       if (!questions || questions.length === 0) {
         return (
@@ -4149,18 +4307,19 @@ body {
     // ==========================================
     // 4. TEST CONFIGURATION
     // ==========================================
-    function TestConfigView({ date, availableCount, defaultSettings, onStartTest, onResumeTest, onBack }) {
+    function TestConfigView({ date, userPrefix = null, availableCount, defaultSettings, onStartTest, onResumeTest, onBack }) {
+      const testProgressKey = userKey(userPrefix, 'test_progress_v1');
       const [duration, setDuration] = useState(defaultSettings.testDurationMinutes || 10);
       const [qCount, setQCount] = useState(availableCount);
       const [randomize, setRandomize] = useState(defaultSettings.randomizeQuestions || false);
       const [negMarking, setNegMarking] = useState(defaultSettings.enableNegativeMarking !== false);
-      const [savedTest, setSavedTest] = useState(() => Storage.get('mcq_test_progress_v1', {})[date] || null);
+      const [savedTest, setSavedTest] = useState(() => Storage.get(testProgressKey, {})[date] || null);
       const dInfo = formatSectionDate(date);
 
       const handleDiscardSaved = () => {
-        const allSaved = Storage.get('mcq_test_progress_v1', {});
+        const allSaved = Storage.get(testProgressKey, {});
         delete allSaved[date];
-        Storage.set('mcq_test_progress_v1', allSaved);
+        Storage.set(testProgressKey, allSaved);
         setSavedTest(null);
       };
 
@@ -4278,7 +4437,8 @@ body {
     // ==========================================
     // 5. TEST MODE (EXAMINATION SIMULATION)
     // ==========================================
-    function TestModeView({ date, allQuestions, settings, resumeState = null, onFinishTest, onCancel }) {
+    function TestModeView({ date, userPrefix = null, allQuestions, settings, resumeState = null, onFinishTest, onCancel }) {
+      const testProgressKey = userKey(userPrefix, 'test_progress_v1');
       const examQuestions = useMemo(() => {
         if (resumeState?.questionIds?.length) {
           const byId = new Map(allQuestions.map(q => [q.id, q]));
@@ -4317,7 +4477,7 @@ body {
       // Auto-save test progress so user can resume even after closing/refreshing
       useEffect(() => {
         if (!date || examQuestions.length === 0) return;
-        const allSaved = Storage.get('mcq_test_progress_v1', {});
+        const allSaved = Storage.get(testProgressKey, {});
         allSaved[date] = {
           questionIds: examQuestions.map(q => q.id),
           currentIndex,
@@ -4327,8 +4487,8 @@ body {
           settings,
           updatedAt: new Date().toISOString()
         };
-        Storage.set('mcq_test_progress_v1', allSaved);
-      }, [date, examQuestions, currentIndex, userAnswers, markedForReview, secondsLeft, settings]);
+        Storage.set(testProgressKey, allSaved);
+      }, [date, testProgressKey, examQuestions, currentIndex, userAnswers, markedForReview, secondsLeft, settings]);
 
       useEffect(() => {
         const timer = setInterval(() => {
@@ -4402,10 +4562,10 @@ body {
           settings: settings
         };
 
-        const allSaved = Storage.get('mcq_test_progress_v1', {});
+        const allSaved = Storage.get(testProgressKey, {});
         if (allSaved[date]) {
           delete allSaved[date];
-          Storage.set('mcq_test_progress_v1', allSaved);
+          Storage.set(testProgressKey, allSaved);
         }
         onFinishTest(result);
       };
