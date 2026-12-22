@@ -1,0 +1,702 @@
+[
+  {
+    "question": "Which Harappan site is famous for its dockyard?",
+    "options": [
+      "Rakhigarhi",
+      "Kalibangan",
+      "Lothal",
+      "Surkotada"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Lothal in Gujarat had a large brick basin that is generally identified as a dockyard. It also shows evidence of bead making and overseas trade.",
+    "date": "RRB GK 7",
+    "topic": "",
+    "subject": "General Knowledge"
+  },
+  {
+    "question": "Under whose patronage was the Third Buddhist Council, which compiled the Abhidhamma Pitaka, held at Pataliputra?",
+    "options": [
+      "Bimbisara",
+      "Ajatashatru",
+      "Ashoka",
+      "Kanishka"
+    ],
+    "correctAnswer": 2,
+    "explanation": "The council was presided over by Moggaliputta Tissa during Ashoka's reign. The Fourth Council under Kanishka took place in Kashmir.",
+    "date": "RRB GK 7",
+    "topic": "",
+    "subject": "General Knowledge"
+  },
+  {
+    "question": "Who is the traditional author of the Arthashastra, a treatise on statecraft?",
+    "options": [
+      "Kalidasa",
+      "Banabhatta",
+      "Kautilya",
+      "Vishakhadatta"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Kautilya, also known as Chanakya, was the minister of Chandragupta Maurya. The book discusses administration, taxation, spies and foreign policy.",
+    "date": "RRB GK 7",
+    "topic": "",
+    "subject": "General Knowledge"
+  },
+  {
+    "question": "The Uttaramerur inscriptions describe the working of village assemblies under which dynasty?",
+    "options": [
+      "Pandyas",
+      "Pallavas",
+      "Cheras",
+      "Cholas"
+    ],
+    "correctAnswer": 3,
+    "explanation": "They date to the time of Parantaka I and give rules for electing members to village committees by lot. They are a key source for local self-government in early South India.",
+    "date": "RRB GK 7",
+    "topic": "",
+    "subject": "General Knowledge"
+  },
+  {
+    "question": "Which Delhi Sultan was known as 'Lakh Baksh' because of his generosity?",
+    "options": [
+      "Balban",
+      "Iltutmish",
+      "Muhammad bin Tughlaq",
+      "Qutbuddin Aibak"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Aibak was the founder of the Mamluk or Slave dynasty. He started the Quwwat-ul-Islam mosque in Delhi.",
+    "date": "RRB GK 7",
+    "topic": "",
+    "subject": "General Knowledge"
+  },
+  {
+    "question": "Who founded the Khalsa Panth in 1699 at Anandpur Sahib?",
+    "options": [
+      "Guru Arjan Dev",
+      "Guru Tegh Bahadur",
+      "Guru Nanak",
+      "Guru Gobind Singh"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Guru Gobind Singh created the Khalsa and introduced the five Ks. He was the tenth Sikh Guru.",
+    "date": "RRB GK 7",
+    "topic": "",
+    "subject": "General Knowledge"
+  },
+  {
+    "question": "Who presided over the first session of the Indian National Congress in 1885?",
+    "options": [
+      "W. C. Bonnerjee",
+      "Surendranath Banerjee",
+      "Dadabhai Naoroji",
+      "A. O. Hume"
+    ],
+    "correctAnswer": 0,
+    "explanation": "The first session met in Bombay with 72 delegates. A. O. Hume helped found the Congress, but he served as its General Secretary.",
+    "date": "RRB GK 7",
+    "topic": "",
+    "subject": "General Knowledge"
+  },
+  {
+    "question": "Which Article of the Constitution abolishes titles, except military and academic distinctions?",
+    "options": [
+      "Article 18",
+      "Article 16",
+      "Article 19",
+      "Article 22"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Article 18 is part of the Right to Equality. A citizen cannot accept a title from a foreign state without the President's consent.",
+    "date": "RRB GK 7",
+    "topic": "",
+    "subject": "General Knowledge"
+  },
+  {
+    "question": "Who has the power to dissolve the Lok Sabha?",
+    "options": [
+      "The Speaker",
+      "The Chief Justice of India",
+      "The President",
+      "The Vice-President"
+    ],
+    "correctAnswer": 2,
+    "explanation": "The President can dissolve the Lok Sabha on the advice of the Prime Minister and Council of Ministers. The Rajya Sabha is a permanent House and cannot be dissolved.",
+    "date": "RRB GK 7",
+    "topic": "",
+    "subject": "General Knowledge"
+  },
+  {
+    "question": "What is the term of a member of the Rajya Sabha?",
+    "options": [
+      "Six years",
+      "Five years",
+      "Four years",
+      "Three years"
+    ],
+    "correctAnswer": 0,
+    "explanation": "One-third of the members retire every second year. This keeps the House continuous.",
+    "date": "RRB GK 7",
+    "topic": "",
+    "subject": "General Knowledge"
+  },
+  {
+    "question": "Which Article of the Constitution deals with the power of Parliament to amend the Constitution?",
+    "options": [
+      "Article 143",
+      "Article 32",
+      "Article 368",
+      "Article 356"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Article 368 lays down the procedure for amendment. The Kesavananda Bharati case of 1973 held that the basic structure cannot be changed.",
+    "date": "RRB GK 7",
+    "topic": "",
+    "subject": "General Knowledge"
+  },
+  {
+    "question": "The Attorney General of India is appointed by the President under which Article?",
+    "options": [
+      "Article 148",
+      "Article 76",
+      "Article 124",
+      "Article 165"
+    ],
+    "correctAnswer": 1,
+    "explanation": "The Attorney General is the first law officer of the Government of India. Article 165 provides for the Advocate General of a state.",
+    "date": "RRB GK 7",
+    "topic": "",
+    "subject": "General Knowledge"
+  },
+  {
+    "question": "The idea of Directive Principles of State Policy was borrowed from the Constitution of:",
+    "options": [
+      "South Africa",
+      "Ireland",
+      "Canada",
+      "Australia"
+    ],
+    "correctAnswer": 1,
+    "explanation": "The Irish Constitution gave the idea of directive principles. The Canadian Constitution is the source of a strong Centre with residuary powers in the Union.",
+    "date": "RRB GK 7",
+    "topic": "",
+    "subject": "General Knowledge"
+  },
+  {
+    "question": "The Sixth Schedule of the Constitution deals with the administration of tribal areas in which group of states?",
+    "options": [
+      "Arunachal Pradesh, Sikkim and Nagaland only",
+      "Assam, Meghalaya, Tripura and Mizoram",
+      "Odisha, Jharkhand and Chhattisgarh",
+      "Gujarat, Maharashtra and Rajasthan"
+    ],
+    "correctAnswer": 1,
+    "explanation": "It provides for Autonomous District Councils in these north-eastern states. The Fifth Schedule covers Scheduled Areas in other states.",
+    "date": "RRB GK 7",
+    "topic": "",
+    "subject": "General Knowledge"
+  },
+  {
+    "question": "What is the quorum to constitute a sitting of either House of Parliament?",
+    "options": [
+      "One-half of the total members",
+      "One-tenth of the total members",
+      "One-fourth of the total members",
+      "One-third of the total members"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Article 100 sets the quorum at one-tenth of the total strength of the House. The presiding officer cannot let the House meet without it.",
+    "date": "RRB GK 7",
+    "topic": "",
+    "subject": "General Knowledge"
+  },
+  {
+    "question": "Which is the longest river of India that flows mostly within the country?",
+    "options": [
+      "Ganga",
+      "Brahmaputra",
+      "Yamuna",
+      "Godavari"
+    ],
+    "correctAnswer": 0,
+    "explanation": "The Ganga is about 2,525 km long from Gangotri to the Bay of Bengal. The Indus and Brahmaputra are longer but flow partly outside India.",
+    "date": "RRB GK 7",
+    "topic": "",
+    "subject": "General Knowledge"
+  },
+  {
+    "question": "Which Indian state has the longest coastline?",
+    "options": [
+      "Maharashtra",
+      "Tamil Nadu",
+      "Andhra Pradesh",
+      "Gujarat"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Gujarat has a coastline of about 1,600 km. Andhra Pradesh is second on the mainland.",
+    "date": "RRB GK 7",
+    "topic": "",
+    "subject": "General Knowledge"
+  },
+  {
+    "question": "The Zoji La pass connects Srinagar with which place?",
+    "options": [
+      "Manali",
+      "Leh",
+      "Shimla",
+      "Dehradun"
+    ],
+    "correctAnswer": 1,
+    "explanation": "The pass lies on the Srinagar–Leh highway at a height of about 3,500 m. It is often closed by heavy snow in winter.",
+    "date": "RRB GK 7",
+    "topic": "",
+    "subject": "General Knowledge"
+  },
+  {
+    "question": "Which is the largest hot desert in India?",
+    "options": [
+      "Deccan Plateau",
+      "Rann of Kutch",
+      "Thar Desert",
+      "Spiti Desert"
+    ],
+    "correctAnswer": 2,
+    "explanation": "The Thar covers parts of Rajasthan, Gujarat, Punjab and Haryana. Spiti is a cold desert.",
+    "date": "RRB GK 7",
+    "topic": "",
+    "subject": "General Knowledge"
+  },
+  {
+    "question": "Which is India's first biosphere reserve, established in 1986?",
+    "options": [
+      "Nanda Devi",
+      "Sundarbans",
+      "Gulf of Mannar",
+      "Nilgiri Biosphere Reserve"
+    ],
+    "correctAnswer": 3,
+    "explanation": "It covers parts of Tamil Nadu, Kerala and Karnataka. It is rich in Nilgiri tahr and many endemic plants.",
+    "date": "RRB GK 7",
+    "topic": "",
+    "subject": "General Knowledge"
+  },
+  {
+    "question": "The 'Loo' is a:",
+    "options": [
+      "Hot dry wind of the north Indian plains in summer",
+      "Cyclonic storm of the Bay of Bengal",
+      "Cold wind of the Himalayas",
+      "Pre-monsoon shower in Kerala"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Loo blows during the afternoon in May and June. It can cause heat stroke.",
+    "date": "RRB GK 7",
+    "topic": "",
+    "subject": "General Knowledge"
+  },
+  {
+    "question": "The twinkling of stars is caused by:",
+    "options": [
+      "Scattering of sunlight",
+      "Dispersion",
+      "Reflection",
+      "Atmospheric refraction"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Starlight passes through layers of air of different density, so its path keeps changing slightly. Planets do not twinkle because they are closer and appear as extended sources.",
+    "date": "RRB GK 7",
+    "topic": "",
+    "subject": "General Knowledge"
+  },
+  {
+    "question": "A transformer works on the principle of:",
+    "options": [
+      "Photoelectric effect",
+      "Self induction",
+      "Electrolysis",
+      "Mutual induction"
+    ],
+    "correctAnswer": 3,
+    "explanation": "A changing current in the primary coil induces a voltage in the secondary coil. Transformers work only with alternating current.",
+    "date": "RRB GK 7",
+    "topic": "",
+    "subject": "General Knowledge"
+  },
+  {
+    "question": "Which instrument is used to measure atmospheric pressure?",
+    "options": [
+      "Anemometer",
+      "Thermometer",
+      "Hygrometer",
+      "Barometer"
+    ],
+    "correctAnswer": 3,
+    "explanation": "A barometer was invented by Torricelli. A hygrometer measures humidity and an anemometer wind speed.",
+    "date": "RRB GK 7",
+    "topic": "",
+    "subject": "General Knowledge"
+  },
+  {
+    "question": "Which gas is commonly known as laughing gas?",
+    "options": [
+      "Nitrous oxide",
+      "Carbon monoxide",
+      "Nitric oxide",
+      "Sulphur dioxide"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Nitrous oxide has the formula N₂O. It is used as a mild anaesthetic.",
+    "date": "RRB GK 7",
+    "topic": "",
+    "subject": "General Knowledge"
+  },
+  {
+    "question": "The chemical name of washing soda is:",
+    "options": [
+      "Sodium carbonate",
+      "Calcium oxide",
+      "Sodium chloride",
+      "Sodium bicarbonate"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Washing soda is hydrated sodium carbonate, Na₂CO₃·10H₂O. It is used to remove permanent hardness of water.",
+    "date": "RRB GK 7",
+    "topic": "",
+    "subject": "General Knowledge"
+  },
+  {
+    "question": "Which metal is used for making filaments of electric bulbs?",
+    "options": [
+      "Copper",
+      "Aluminium",
+      "Iron",
+      "Tungsten"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Tungsten has a very high melting point of about 3,400°C, so it can glow without melting. Copper melts at a much lower temperature.",
+    "date": "RRB GK 7",
+    "topic": "",
+    "subject": "General Knowledge"
+  },
+  {
+    "question": "Which is the longest bone in the human body?",
+    "options": [
+      "Tibia",
+      "Femur",
+      "Humerus",
+      "Fibula"
+    ],
+    "correctAnswer": 1,
+    "explanation": "The femur is the thigh bone. The stapes in the ear is the smallest bone.",
+    "date": "RRB GK 7",
+    "topic": "",
+    "subject": "General Knowledge"
+  },
+  {
+    "question": "Deficiency of which vitamin can lead to delayed blood clotting?",
+    "options": [
+      "Vitamin E",
+      "Vitamin A",
+      "Vitamin B12",
+      "Vitamin K"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Vitamin K helps the liver make clotting factors. Green leafy vegetables are a good source.",
+    "date": "RRB GK 7",
+    "topic": "",
+    "subject": "General Knowledge"
+  },
+  {
+    "question": "The scientific study of fungi is called:",
+    "options": [
+      "Mycology",
+      "Virology",
+      "Pomology",
+      "Ornithology"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Yeast, mushrooms and moulds are fungi. Virology is the study of viruses and pomology the study of fruits.",
+    "date": "RRB GK 7",
+    "topic": "",
+    "subject": "General Knowledge"
+  },
+  {
+    "question": "Which of these is a secondary storage device?",
+    "options": [
+      "Cache",
+      "Register",
+      "Hard disk",
+      "RAM"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Secondary storage keeps data permanently even when power is off. RAM, cache and registers are fast but temporary.",
+    "date": "RRB GK 7",
+    "topic": "",
+    "subject": "General Knowledge"
+  },
+  {
+    "question": "Which keyboard shortcut closes the active window in Windows?",
+    "options": [
+      "Windows + C",
+      "Ctrl + W only",
+      "Alt + F4",
+      "Ctrl + F4"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Alt + F4 closes the program in focus. Ctrl + W usually closes a tab or document.",
+    "date": "RRB GK 7",
+    "topic": "",
+    "subject": "General Knowledge"
+  },
+  {
+    "question": "Which function in MS Excel adds the numbers in a range of cells?",
+    "options": [
+      "MAX",
+      "COUNT",
+      "SUM",
+      "AVERAGE"
+    ],
+    "correctAnswer": 2,
+    "explanation": "=SUM(A1:A10) gives the total of those cells. COUNT only counts how many cells have numbers.",
+    "date": "RRB GK 7",
+    "topic": "",
+    "subject": "General Knowledge"
+  },
+  {
+    "question": "Which protocol is mainly used for sending emails?",
+    "options": [
+      "FTP",
+      "SMTP",
+      "POP3",
+      "HTTP"
+    ],
+    "correctAnswer": 1,
+    "explanation": "SMTP is Simple Mail Transfer Protocol. POP3 and IMAP are used to receive email.",
+    "date": "RRB GK 7",
+    "topic": "",
+    "subject": "General Knowledge"
+  },
+  {
+    "question": "What is the file extension of a Word 2007 or later document?",
+    "options": [
+      ".txt",
+      ".xlsx",
+      ".docx",
+      ".doc only"
+    ],
+    "correctAnswer": 2,
+    "explanation": "The .docx format is based on XML. The .xlsx extension belongs to Excel.",
+    "date": "RRB GK 7",
+    "topic": "",
+    "subject": "General Knowledge"
+  },
+  {
+    "question": "Who is known as the father of the Green Revolution in India?",
+    "options": [
+      "M. S. Swaminathan",
+      "Norman Borlaug",
+      "Homi Bhabha",
+      "Verghese Kurien"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Swaminathan led India's high-yielding variety wheat and rice programme. Verghese Kurien is known for the White Revolution.",
+    "date": "RRB GK 7",
+    "topic": "",
+    "subject": "General Knowledge"
+  },
+  {
+    "question": "Which institution is called the banker to banks in India?",
+    "options": [
+      "Reserve Bank of India",
+      "NABARD",
+      "State Bank of India",
+      "SIDBI"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Commercial banks keep their reserves with the RBI and can borrow from it. It also acts as banker to the Government.",
+    "date": "RRB GK 7",
+    "topic": "",
+    "subject": "General Knowledge"
+  },
+  {
+    "question": "Minimum Support Prices of crops are announced by the Government on the recommendation of:",
+    "options": [
+      "FCI",
+      "CACP",
+      "NITI Aayog",
+      "SEBI"
+    ],
+    "correctAnswer": 1,
+    "explanation": "The Commission for Agricultural Costs and Prices recommends the MSP. The FCI buys grain at these prices.",
+    "date": "RRB GK 7",
+    "topic": "",
+    "subject": "General Knowledge"
+  },
+  {
+    "question": "Which sector contributes the largest share to India's GDP?",
+    "options": [
+      "Services",
+      "Mining",
+      "Agriculture",
+      "Industry"
+    ],
+    "correctAnswer": 0,
+    "explanation": "The services sector accounts for more than half of India's gross value added. Agriculture employs many people but contributes a smaller share.",
+    "date": "RRB GK 7",
+    "topic": "",
+    "subject": "General Knowledge"
+  },
+  {
+    "question": "Who is the Chairperson of NITI Aayog?",
+    "options": [
+      "The Prime Minister",
+      "The RBI Governor",
+      "The President",
+      "The Finance Minister"
+    ],
+    "correctAnswer": 0,
+    "explanation": "NITI Aayog replaced the Planning Commission in 2015. The Vice-Chairperson is appointed by the Prime Minister.",
+    "date": "RRB GK 7",
+    "topic": "",
+    "subject": "General Knowledge"
+  },
+  {
+    "question": "Odissi, a classical dance, belongs to which state?",
+    "options": [
+      "West Bengal",
+      "Chhattisgarh",
+      "Odisha",
+      "Assam"
+    ],
+    "correctAnswer": 2,
+    "explanation": "It is known for the tribhanga posture. It developed in temples such as Jagannath at Puri.",
+    "date": "RRB GK 7",
+    "topic": "",
+    "subject": "General Knowledge"
+  },
+  {
+    "question": "The Sun Temple at Konark was built by which ruler?",
+    "options": [
+      "Chandragupta II",
+      "Narasimhadeva I",
+      "Anangabhima III",
+      "Rajaraja I"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Narasimhadeva I of the Eastern Ganga dynasty built it in the 13th century. It is shaped like a chariot with 24 wheels and is a UNESCO site.",
+    "date": "RRB GK 7",
+    "topic": "",
+    "subject": "General Knowledge"
+  },
+  {
+    "question": "The 2026 Nobel Prize in Physics was awarded to Francis Halzen for work connected with which observatory?",
+    "options": [
+      "IceCube Neutrino Observatory",
+      "CERN LHC",
+      "Hubble",
+      "LIGO"
+    ],
+    "correctAnswer": 0,
+    "explanation": "IceCube is buried in the ice at the South Pole and detects high-energy neutrinos from space. The prize was linked to opening a neutrino window on the universe.",
+    "date": "RRB GK 7",
+    "topic": "",
+    "subject": "General Knowledge"
+  },
+  {
+    "question": "The 2026 Nobel Prize in Physiology or Medicine was awarded for discoveries concerning:",
+    "options": [
+      "mRNA vaccines",
+      "CRISPR gene editing",
+      "Immune checkpoint therapy",
+      "Optogenetics"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Karl Deisseroth, Peter Hegemann and Georg Nagel were honoured for light-gated ion channels. Optogenetics lets scientists switch neurons on and off with light.",
+    "date": "RRB GK 7",
+    "topic": "",
+    "subject": "General Knowledge"
+  },
+  {
+    "question": "Which Indian city will host the 2030 Commonwealth Games, the centenary edition?",
+    "options": [
+      "Hyderabad",
+      "Bengaluru",
+      "Chennai",
+      "Ahmedabad"
+    ],
+    "correctAnswer": 3,
+    "explanation": "The host baton was handed to India at the close of the Glasgow 2026 Games on 2 August 2026. India finished fourth there with 39 medals.",
+    "date": "RRB GK 7",
+    "topic": "",
+    "subject": "General Knowledge"
+  },
+  {
+    "question": "Which film won the Best Picture award at the 98th Academy Awards in March 2026?",
+    "options": [
+      "Frankenstein",
+      "One Battle After Another",
+      "Sinners",
+      "Hamnet"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Paul Thomas Anderson also won Best Director for it. The ceremony was hosted by Conan O'Brien.",
+    "date": "RRB GK 7",
+    "topic": "",
+    "subject": "General Knowledge"
+  },
+  {
+    "question": "The Union Budget 2026-27 announced the Biopharma SHAKTI programme with an outlay of:",
+    "options": [
+      "₹25,000 crore over three years",
+      "₹10,000 crore over five years",
+      "₹1,000 crore over one year",
+      "₹50,000 crore over ten years"
+    ],
+    "correctAnswer": 1,
+    "explanation": "The programme supports India's biopharma sector. It is among the new initiatives of the Budget presented on 1 February 2026.",
+    "date": "RRB GK 7",
+    "topic": "",
+    "subject": "General Knowledge"
+  },
+  {
+    "question": "Who was named Player of the Tournament at the ICC Men's T20 World Cup 2026?",
+    "options": [
+      "Abhishek Sharma",
+      "Sanju Samson",
+      "Suryakumar Yadav",
+      "Jasprit Bumrah"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Samson scored 321 runs in five matches, the most by an Indian in a single T20 World Cup edition. Bumrah was Player of the Match in the final.",
+    "date": "RRB GK 7",
+    "topic": "",
+    "subject": "General Knowledge"
+  },
+  {
+    "question": "The ICC Men's T20 World Cup 2026 was co-hosted by India and which other country?",
+    "options": [
+      "Bangladesh",
+      "United Arab Emirates",
+      "Sri Lanka",
+      "Nepal"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Matches were played in both countries, and the final was in Ahmedabad. The next edition in 2028 will be held in Australia and New Zealand.",
+    "date": "RRB GK 7",
+    "topic": "",
+    "subject": "General Knowledge"
+  },
+  {
+    "question": "Census 2027 will be which census in India's history, counted since 1872?",
+    "options": [
+      "17th",
+      "16th",
+      "14th",
+      "15th"
+    ],
+    "correctAnswer": 1,
+    "explanation": "It is the first fully digital census and the eighth since Independence. It will also count caste, for the first time since 1931.",
+    "date": "RRB GK 7",
+    "topic": "",
+    "subject": "General Knowledge"
+  }
+]
