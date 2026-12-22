@@ -3422,7 +3422,7 @@ body {
       const [currentUser, setCurrentUser] = useState(() => Storage.get(CURRENT_USER_KEY, null));
 
       // Shared Questions + Per-User Progress State
-      const [questions, setQuestions] = useState(() => Storage.get('mcq_questions_v1', INITIAL_QUESTIONS));
+      const [questions, setQuestions] = useState(() => Storage.get('mcq_questions_v1', []));
       const [studySessions, setStudySessions] = useState(() => Storage.get(userKey(Storage.get(CURRENT_USER_KEY, null), 'study_sessions_v1'), {}));
       const [testHistory, setTestHistory] = useState(() => Storage.get(userKey(Storage.get(CURRENT_USER_KEY, null), 'test_history_v1'), []));
       const [bookmarks, setBookmarks] = useState(() => Storage.get(userKey(Storage.get(CURRENT_USER_KEY, null), 'bookmarks_v1'), []));
@@ -3507,13 +3507,25 @@ body {
 
             const repoQuestions = loadedSets.flat();
             if (!cancelled && repoQuestions.length > 0) {
+              const repoKeySet = new Set(
+                repoQuestions.map(q => `${q.date}::${(q.question || '').trim().toLowerCase()}`)
+              );
               setQuestions((prev) => {
-                const localOnly = prev.filter((q) => !String(q.id).startsWith('repo_'));
+                const localOnly = prev.filter((q) => {
+                  if (String(q.id).startsWith('repo_')) return false;
+                  const k = `${q.date}::${(q.question || '').trim().toLowerCase()}`;
+                  return !repoKeySet.has(k);
+                });
+                // Clean any duplicated repo questions out of localStorage
+                Storage.set('mcq_questions_v1', localOnly);
                 return [...repoQuestions, ...localOnly];
               });
+            } else if (!cancelled) {
+              setQuestions((prev) => (prev.length > 0 ? prev : INITIAL_QUESTIONS));
             }
           } catch {
-            // Silently ignore when opened directly via file:// without a server
+            // Fallback to built-in sample questions only when opened via file:// with no saved questions
+            setQuestions((prev) => (prev.length > 0 ? prev : INITIAL_QUESTIONS));
           }
         };
         loadRepoQuestions();
