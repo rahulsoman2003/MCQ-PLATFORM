@@ -2385,8 +2385,9 @@ body {
 
     const githubGetFile = async (cfg, path) => {
       const res = await fetch(
-        `https://api.github.com/repos/${cfg.owner}/${cfg.repo}/contents/${path}?ref=${cfg.branch}`,
+        `https://api.github.com/repos/${cfg.owner}/${cfg.repo}/contents/${path}?ref=${cfg.branch}&_t=${Date.now()}`,
         {
+          cache: 'no-store',
           headers: {
             Authorization: `Bearer ${cfg.token}`,
             Accept: 'application/vnd.github+json'
