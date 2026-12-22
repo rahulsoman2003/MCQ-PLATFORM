@@ -2041,6 +2041,224 @@ body {
   font-variant-numeric: tabular-nums;
   animation: pulse 1.2s infinite;
 }
+
+/* ==========================================================================
+   STYLISH SIGN IN / PROFILE GATEWAY
+   ========================================================================== */
+.auth-page {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 24px;
+  position: relative;
+  overflow: hidden;
+  background: radial-gradient(circle at 15% 20%, rgba(15, 118, 110, 0.22), transparent 45%),
+              radial-gradient(circle at 85% 80%, rgba(45, 212, 191, 0.16), transparent 45%),
+              linear-gradient(135deg, #0B1324 0%, #0F172A 55%, #112438 100%);
+}
+
+.auth-orb {
+  position: absolute;
+  border-radius: 50%;
+  filter: blur(70px);
+  opacity: 0.45;
+  pointer-events: none;
+  animation: authOrbFloat 10s ease-in-out infinite alternate;
+}
+
+.auth-orb-1 {
+  width: 340px;
+  height: 340px;
+  background: #0F766E;
+  top: -80px;
+  left: -80px;
+}
+
+.auth-orb-2 {
+  width: 300px;
+  height: 300px;
+  background: #2DD4BF;
+  bottom: -90px;
+  right: -60px;
+  animation-delay: -5s;
+}
+
+@keyframes authOrbFloat {
+  0% { transform: translate(0, 0) scale(1); }
+  100% { transform: translate(28px, -22px) scale(1.08); }
+}
+
+.auth-card {
+  position: relative;
+  z-index: 2;
+  width: 100%;
+  max-width: 440px;
+  background: rgba(255, 255, 255, 0.96);
+  backdrop-filter: blur(18px);
+  -webkit-backdrop-filter: blur(18px);
+  border-radius: 20px;
+  padding: 36px 34px 30px;
+  border: 1px solid rgba(255, 255, 255, 0.65);
+  box-shadow: 0 24px 60px -15px rgba(0, 0, 0, 0.5), 0 0 0 1px rgba(15, 118, 110, 0.12);
+  animation: authCardIn 0.45s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+[data-theme="dark"] .auth-card {
+  background: rgba(15, 23, 42, 0.9);
+  border-color: rgba(45, 212, 191, 0.22);
+  color: #F8FAFC;
+}
+
+@keyframes authCardIn {
+  from { opacity: 0; transform: translateY(18px) scale(0.97); }
+  to { opacity: 1; transform: translateY(0) scale(1); }
+}
+
+.auth-slide-in {
+  animation: authSlideIn 0.28s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+@keyframes authSlideIn {
+  from { opacity: 0; transform: translateY(8px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+.auth-logo-ring {
+  width: 58px;
+  height: 58px;
+  margin: 0 auto 14px;
+  border-radius: 16px;
+  background: linear-gradient(135deg, #0F766E 0%, #14B8A6 100%);
+  color: #FFFFFF;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 10px 24px -6px rgba(15, 118, 110, 0.55);
+  transition: transform 0.25s ease;
+}
+
+.auth-logo-ring:hover {
+  transform: translateY(-2px) scale(1.03);
+}
+
+.auth-input-wrap {
+  position: relative;
+  display: flex;
+  align-items: center;
+}
+
+.auth-input-icon {
+  position: absolute;
+  left: 14px;
+  color: var(--text-light);
+  pointer-events: none;
+  font-size: 1rem;
+}
+
+.auth-input {
+  width: 100%;
+  padding: 12px 14px 12px 42px;
+  border-radius: 12px;
+  border: 1.5px solid var(--border);
+  background: var(--bg-main);
+  color: var(--text-main);
+  font-size: 0.95rem;
+  font-weight: 500;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease, background 0.2s ease;
+}
+
+.auth-input:focus {
+  outline: none;
+  border-color: #0F766E;
+  box-shadow: 0 0 0 4px rgba(15, 118, 110, 0.14);
+  background: var(--bg-card);
+}
+
+.auth-submit-btn {
+  width: 100%;
+  padding: 12px 18px;
+  border: none;
+  border-radius: 12px;
+  font-size: 0.96rem;
+  font-weight: 700;
+  color: #FFFFFF;
+  background: linear-gradient(135deg, #0F766E 0%, #0D9488 100%);
+  box-shadow: 0 10px 22px -8px rgba(15, 118, 110, 0.6);
+  cursor: pointer;
+  transition: transform 0.2s ease, box-shadow 0.2s ease, filter 0.2s ease;
+}
+
+.auth-submit-btn:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 14px 28px -8px rgba(15, 118, 110, 0.72);
+  filter: brightness(1.04);
+}
+
+.auth-submit-btn:active {
+  transform: translateY(0);
+}
+
+.auth-toggle-row {
+  margin-top: 16px;
+  text-align: center;
+  font-size: 0.86rem;
+  color: var(--text-muted);
+}
+
+.auth-link-btn {
+  background: none;
+  border: none;
+  padding: 0;
+  margin-left: 5px;
+  color: #0F766E;
+  font-weight: 700;
+  cursor: pointer;
+  text-decoration: none;
+  transition: color 0.18s ease, text-decoration 0.18s ease;
+}
+
+[data-theme="dark"] .auth-link-btn {
+  color: #2DD4BF;
+}
+
+.auth-link-btn:hover {
+  text-decoration: underline;
+}
+
+.auth-profile-chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  padding: 6px 12px 6px 7px;
+  border-radius: 999px;
+  border: 1px solid var(--border);
+  background: var(--bg-main);
+  color: var(--text-main);
+  font-size: 0.82rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: transform 0.18s ease, border-color 0.18s ease, box-shadow 0.18s ease;
+}
+
+.auth-profile-chip:hover {
+  transform: translateY(-1px);
+  border-color: #0F766E;
+  box-shadow: 0 4px 12px rgba(15, 118, 110, 0.15);
+}
+
+.auth-avatar-dot {
+  width: 22px;
+  height: 22px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, #0F766E, #2DD4BF);
+  color: #FFFFFF;
+  font-size: 0.72rem;
+  font-weight: 700;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
   </style>
 </head>
 <body>
@@ -3050,90 +3268,146 @@ body {
     // SIMPLE USERNAME-ONLY PROFILE PICKER / LOGIN
     // ==========================================
     function SimpleAuthView({ onLogin }) {
+      const [mode, setMode] = useState('login'); // 'login' | 'create'
       const [username, setUsername] = useState('');
       const [error, setError] = useState('');
 
-      const enterAsUser = (rawName) => {
+      const switchMode = (nextMode) => {
+        setMode(nextMode);
         setError('');
-        const trimmed = rawName.trim();
+      };
+
+      const handleSubmit = (e) => {
+        e.preventDefault();
+        setError('');
+        const trimmed = username.trim();
         const normalized = trimmed.toLowerCase();
         if (!normalized || !/^[a-z0-9_.-]{2,30}$/.test(normalized)) {
           setError('Username must be 2–30 characters (letters, numbers, _, ., -).');
           return;
         }
+
         const users = Storage.get(USERS_STORAGE_KEY, {});
-        if (!users[normalized]) {
+        if (mode === 'login') {
+          if (!users[normalized]) {
+            setError(`Username "${trimmed}" not found. Click "Create one" below to register it.`);
+            return;
+          }
+          Storage.set(CURRENT_USER_KEY, normalized);
+          onLogin(normalized);
+        } else {
+          if (users[normalized]) {
+            setError(`Username "${trimmed}" already exists. Sign in instead.`);
+            return;
+          }
           users[normalized] = {
             username: trimmed,
             createdAt: new Date().toISOString()
           };
           Storage.set(USERS_STORAGE_KEY, users);
+          Storage.set(CURRENT_USER_KEY, normalized);
+          onLogin(normalized);
         }
-        Storage.set(CURRENT_USER_KEY, normalized);
-        onLogin(normalized);
       };
 
-      const handleSubmit = (e) => {
-        e.preventDefault();
-        enterAsUser(username);
+      const handleQuickLogin = (key) => {
+        Storage.set(CURRENT_USER_KEY, key);
+        onLogin(key);
       };
 
       const savedUsers = Object.entries(Storage.get(USERS_STORAGE_KEY, {}));
 
       return (
-        <div style={{ minHeight: '100vh', display: 'flex', alignItems: 'center', justifyContent: 'center', padding: '24px', background: 'var(--bg-main)' }}>
-          <div className="card" style={{ maxWidth: '420px', width: '100%', padding: '32px' }}>
-            <div style={{ textAlign: 'center', marginBottom: '22px' }}>
-              <div className="brand-logo-badge" style={{ margin: '0 auto 12px', width: '48px', height: '48px' }}>
+        <div className="auth-page">
+          <div className="auth-orb auth-orb-1"></div>
+          <div className="auth-orb auth-orb-2"></div>
+
+          <div className="auth-card">
+            <div style={{ textAlign: 'center', marginBottom: '24px' }}>
+              <div className="auth-logo-ring">
                 <Icons.Study />
               </div>
-              <h2 style={{ fontSize: '1.35rem', fontWeight: 700, marginBottom: '4px' }}>Current Affairs MCQ Platform</h2>
-              <p style={{ fontSize: '0.84rem', color: 'var(--text-muted)' }}>
-                Enter your username to keep your study &amp; test progress separate
+              <div style={{ fontSize: '0.72rem', fontWeight: 700, letterSpacing: '1.6px', textTransform: 'uppercase', color: '#0F766E', marginBottom: '6px' }}>
+                Current Affairs PRO
+              </div>
+              <h2 key={mode} className="auth-slide-in" style={{ fontSize: '1.45rem', fontWeight: 800, marginBottom: '6px', letterSpacing: '-0.02em' }}>
+                {mode === 'login' ? 'Welcome Back' : 'Create Your Username'}
+              </h2>
+              <p style={{ fontSize: '0.86rem', color: 'var(--text-muted)', lineHeight: 1.45 }}>
+                {mode === 'login'
+                  ? 'Sign in with your username to resume your study & test progress.'
+                  : 'Pick a unique username so your scores and progress stay separate.'}
               </p>
             </div>
 
-            <form onSubmit={handleSubmit}>
-              <div className="form-group">
-                <label className="form-label">Username</label>
-                <input
-                  type="text"
-                  className="form-input"
-                  placeholder="e.g., rahul"
-                  value={username}
-                  onChange={(e) => setUsername(e.target.value)}
-                  autoFocus
-                  required
-                />
+            <form key={`form_${mode}`} className="auth-slide-in" onSubmit={handleSubmit}>
+              <div className="form-group" style={{ marginBottom: '16px' }}>
+                <label className="form-label" style={{ fontWeight: 700, fontSize: '0.84rem' }}>
+                  Username
+                </label>
+                <div className="auth-input-wrap">
+                  <span className="auth-input-icon">@</span>
+                  <input
+                    type="text"
+                    className="auth-input"
+                    placeholder={mode === 'login' ? 'Enter your username' : 'Choose a username (e.g., rahul)'}
+                    value={username}
+                    onChange={(e) => { setUsername(e.target.value); if (error) setError(''); }}
+                    autoFocus
+                    required
+                  />
+                </div>
               </div>
 
               {error && (
-                <div style={{ padding: '10px 14px', background: 'var(--danger-bg)', color: 'var(--danger)', borderRadius: 'var(--radius)', fontSize: '0.84rem', marginBottom: '14px' }}>
+                <div className="auth-slide-in" style={{ padding: '10px 14px', background: 'var(--danger-bg)', color: 'var(--danger)', borderRadius: '10px', fontSize: '0.84rem', marginBottom: '14px', fontWeight: 500 }}>
                   {error}
                 </div>
               )}
 
-              <button type="submit" className="btn btn-primary" style={{ width: '100%', padding: '11px' }}>
-                Continue
+              <button type="submit" className="auth-submit-btn">
+                {mode === 'login' ? 'Sign In →' : 'Create Username & Start →'}
               </button>
             </form>
 
+            <div className="auth-toggle-row">
+              {mode === 'login' ? (
+                <span>
+                  Don&apos;t have a username?
+                  <button type="button" className="auth-link-btn" onClick={() => switchMode('create')}>
+                    Create one
+                  </button>
+                </span>
+              ) : (
+                <span>
+                  Already have a username?
+                  <button type="button" className="auth-link-btn" onClick={() => switchMode('login')}>
+                    Sign in
+                  </button>
+                </span>
+              )}
+            </div>
+
             {savedUsers.length > 0 && (
-              <div style={{ marginTop: '20px', paddingTop: '14px', borderTop: '1px solid var(--border)' }}>
-                <div style={{ fontSize: '0.8rem', color: 'var(--text-muted)', marginBottom: '8px' }}>
-                  Or tap an existing profile on this browser:
+              <div style={{ marginTop: '22px', paddingTop: '16px', borderTop: '1px solid var(--border)' }}>
+                <div style={{ fontSize: '0.78rem', fontWeight: 600, color: 'var(--text-muted)', marginBottom: '10px' }}>
+                  Quick Sign In on this browser:
                 </div>
                 <div style={{ display: 'flex', gap: '8px', flexWrap: 'wrap' }}>
-                  {savedUsers.map(([key, info]) => (
-                    <button
-                      key={key}
-                      type="button"
-                      className="btn btn-outline btn-sm"
-                      onClick={() => enterAsUser(info.username || key)}
-                    >
-                      👤 {info.username || key}
-                    </button>
-                  ))}
+                  {savedUsers.map(([key, info]) => {
+                    const name = info.username || key;
+                    return (
+                      <button
+                        key={key}
+                        type="button"
+                        className="auth-profile-chip"
+                        onClick={() => handleQuickLogin(key)}
+                      >
+                        <span className="auth-avatar-dot">{name.charAt(0).toUpperCase()}</span>
+                        <span>{name}</span>
+                      </button>
+                    );
+                  })}
                 </div>
               </div>
             )}
