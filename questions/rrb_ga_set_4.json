@@ -1,0 +1,702 @@
+[
+  {
+    "question": "Which crops were the staple food of the Harappans?",
+    "options": [
+      "Tea and coffee",
+      "Wheat and barley",
+      "Rice and maize",
+      "Millet and cotton only"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Granaries and remains show wheat and barley were the main crops. Rice is found only at a few sites such as Lothal and Rangpur.",
+    "date": "RRB GK 5",
+    "topic": "",
+    "subject": "General Knowledge"
+  },
+  {
+    "question": "Saint Kabir is traditionally believed to have been a disciple of:",
+    "options": [
+      "Ramananda",
+      "Namdev",
+      "Vallabhacharya",
+      "Chaitanya"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Ramananda was a Vaishnava teacher of Varanasi who taught in the common language. Kabir preached against idol worship and caste.",
+    "date": "RRB GK 5",
+    "topic": "",
+    "subject": "General Knowledge"
+  },
+  {
+    "question": "Who founded the Satavahana dynasty?",
+    "options": [
+      "Yajna Satakarni",
+      "Simuka",
+      "Pulumavi",
+      "Gautamiputra Satakarni"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Simuka is regarded as the founder, and Gautamiputra Satakarni was the greatest ruler. The dynasty ruled the Deccan after the Mauryas.",
+    "date": "RRB GK 5",
+    "topic": "",
+    "subject": "General Knowledge"
+  },
+  {
+    "question": "Which Mughal emperor built the Red Fort at Delhi?",
+    "options": [
+      "Aurangzeb",
+      "Shah Jahan",
+      "Akbar",
+      "Jahangir"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Shah Jahan built it as part of Shahjahanabad, and it was completed in 1648. It was the Mughal capital's main palace.",
+    "date": "RRB GK 5",
+    "topic": "",
+    "subject": "General Knowledge"
+  },
+  {
+    "question": "The Treaty of Bassein in 1802 was signed between the British and which Maratha leader?",
+    "options": [
+      "Malhar Rao Holkar",
+      "Peshwa Baji Rao II",
+      "Daulat Rao Scindia",
+      "Raghuji Bhonsle"
+    ],
+    "correctAnswer": 1,
+    "explanation": "The Peshwa accepted the Subsidiary Alliance, which paved the way for the Second Anglo-Maratha War. The other Maratha chiefs saw it as a loss of independence.",
+    "date": "RRB GK 5",
+    "topic": "",
+    "subject": "General Knowledge"
+  },
+  {
+    "question": "The Swaraj Party was formed in 1923 by:",
+    "options": [
+      "C. R. Das and Motilal Nehru",
+      "Lajpat Rai and Bipin Pal",
+      "Tilak and Gokhale",
+      "Gandhi and Patel"
+    ],
+    "correctAnswer": 0,
+    "explanation": "They wanted to enter the legislative councils and obstruct British policies from within after the suspension of non-cooperation.",
+    "date": "RRB GK 5",
+    "topic": "",
+    "subject": "General Knowledge"
+  },
+  {
+    "question": "Who gave the call 'Delhi Chalo' to the Indian National Army?",
+    "options": [
+      "Rash Behari Bose",
+      "Jawaharlal Nehru",
+      "Mohan Singh",
+      "Subhas Chandra Bose"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Bose gave the call in 1943 to march to Delhi to free India. He also raised the slogan 'Give me blood, I will give you freedom'.",
+    "date": "RRB GK 5",
+    "topic": "",
+    "subject": "General Knowledge"
+  },
+  {
+    "question": "Which Article of the Constitution describes India as a 'Union of States'?",
+    "options": [
+      "Article 5",
+      "Article 12",
+      "Article 1",
+      "Article 3"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Article 1 says India, that is Bharat, shall be a Union of States. Article 3 deals with formation of new states.",
+    "date": "RRB GK 5",
+    "topic": "",
+    "subject": "General Knowledge"
+  },
+  {
+    "question": "Which writ is issued by a higher court to quash the order of a lower court or tribunal?",
+    "options": [
+      "Prohibition",
+      "Mandamus",
+      "Certiorari",
+      "Quo Warranto"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Certiorari is issued after a decision has been made. Prohibition is issued while proceedings are going on.",
+    "date": "RRB GK 5",
+    "topic": "",
+    "subject": "General Knowledge"
+  },
+  {
+    "question": "A proclamation of President's Rule under Article 356 must be approved by Parliament within:",
+    "options": [
+      "Three months",
+      "Two months",
+      "One month",
+      "Six months"
+    ],
+    "correctAnswer": 1,
+    "explanation": "If approved, it continues for six months and can be extended up to three years with approval every six months.",
+    "date": "RRB GK 5",
+    "topic": "",
+    "subject": "General Knowledge"
+  },
+  {
+    "question": "Which Article empowers the Governor to promulgate ordinances when the Legislature is not in session?",
+    "options": [
+      "Article 213",
+      "Article 123",
+      "Article 161",
+      "Article 200"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Article 123 gives the President the same power at the Union level. Article 161 deals with pardoning power of the Governor.",
+    "date": "RRB GK 5",
+    "topic": "",
+    "subject": "General Knowledge"
+  },
+  {
+    "question": "How many members can the President nominate to the Rajya Sabha?",
+    "options": [
+      "15",
+      "2",
+      "10",
+      "12"
+    ],
+    "correctAnswer": 3,
+    "explanation": "The 12 are persons with special knowledge in literature, science, art and social service. The Lok Sabha earlier had two Anglo-Indian nominees, removed by the 104th Amendment.",
+    "date": "RRB GK 5",
+    "topic": "",
+    "subject": "General Knowledge"
+  },
+  {
+    "question": "What is the maximum strength of the Lok Sabha according to Article 81?",
+    "options": [
+      "552",
+      "550",
+      "530",
+      "545"
+    ],
+    "correctAnswer": 1,
+    "explanation": "It allows up to 530 members from states and 20 from Union Territories. The present House has 543 members.",
+    "date": "RRB GK 5",
+    "topic": "",
+    "subject": "General Knowledge"
+  },
+  {
+    "question": "Article 24 of the Constitution prohibits:",
+    "options": [
+      "Employment of children below 14 in hazardous work",
+      "Forced labour",
+      "Untouchability",
+      "Traffic in human beings"
+    ],
+    "correctAnswer": 0,
+    "explanation": "It is part of the Right against Exploitation. Article 23 prohibits trafficking and forced labour.",
+    "date": "RRB GK 5",
+    "topic": "",
+    "subject": "General Knowledge"
+  },
+  {
+    "question": "How is the Speaker of the Lok Sabha chosen?",
+    "options": [
+      "Nominated by the Prime Minister",
+      "Appointed by the President",
+      "Elected by members of the Lok Sabha",
+      "Elected by both Houses"
+    ],
+    "correctAnswer": 2,
+    "explanation": "The members elect the Speaker from among themselves soon after a new House meets. The Speaker can be removed by a resolution with an effective majority.",
+    "date": "RRB GK 5",
+    "topic": "",
+    "subject": "General Knowledge"
+  },
+  {
+    "question": "Which is the largest Indian state by area?",
+    "options": [
+      "Maharashtra",
+      "Rajasthan",
+      "Madhya Pradesh",
+      "Uttar Pradesh"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Rajasthan covers about 3.42 lakh sq km. Madhya Pradesh is second.",
+    "date": "RRB GK 5",
+    "topic": "",
+    "subject": "General Knowledge"
+  },
+  {
+    "question": "Loktak Lake, the largest freshwater lake in the north-east, is in which state?",
+    "options": [
+      "Assam",
+      "Manipur",
+      "Nagaland",
+      "Meghalaya"
+    ],
+    "correctAnswer": 1,
+    "explanation": "It is famous for floating islands called phumdis and Keibul Lamjao National Park, home of the sangai deer.",
+    "date": "RRB GK 5",
+    "topic": "",
+    "subject": "General Knowledge"
+  },
+  {
+    "question": "The river Narmada ends by falling into which water body?",
+    "options": [
+      "Arabian Sea",
+      "Indian Ocean directly at Kanyakumari",
+      "Gulf of Mannar",
+      "Bay of Bengal"
+    ],
+    "correctAnswer": 0,
+    "explanation": "It flows west through a rift valley and enters the Arabian Sea through the Gulf of Khambhat. It is one of the few west-flowing peninsular rivers.",
+    "date": "RRB GK 5",
+    "topic": "",
+    "subject": "General Knowledge"
+  },
+  {
+    "question": "The Standard Meridian of India, 82°30′ E, passes near which city?",
+    "options": [
+      "Mirzapur",
+      "Kolkata",
+      "Nagpur",
+      "Ujjain"
+    ],
+    "correctAnswer": 0,
+    "explanation": "It is five and a half hours ahead of Greenwich Mean Time. Ujjain was an old prime meridian site.",
+    "date": "RRB GK 5",
+    "topic": "",
+    "subject": "General Knowledge"
+  },
+  {
+    "question": "Black soil of the Deccan is formed by the weathering of:",
+    "options": [
+      "Sandstone",
+      "Basalt rock",
+      "Limestone",
+      "Granite"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Black soil forms from the lava of the Deccan Trap and holds moisture well. It suits cotton.",
+    "date": "RRB GK 5",
+    "topic": "",
+    "subject": "General Knowledge"
+  },
+  {
+    "question": "The Palghat Gap connects which two states?",
+    "options": [
+      "Maharashtra and Gujarat",
+      "Kerala and Tamil Nadu",
+      "Karnataka and Goa",
+      "Odisha and Andhra Pradesh"
+    ],
+    "correctAnswer": 1,
+    "explanation": "It is a break in the Western Ghats and a route for roads, rail and monsoon winds.",
+    "date": "RRB GK 5",
+    "topic": "",
+    "subject": "General Knowledge"
+  },
+  {
+    "question": "Which law states that current through a conductor is proportional to the voltage across it?",
+    "options": [
+      "Boyle's law",
+      "Faraday's law",
+      "Newton's law",
+      "Ohm's law"
+    ],
+    "correctAnswer": 3,
+    "explanation": "V = IR holds at a constant temperature for ohmic conductors. The constant of proportionality is resistance.",
+    "date": "RRB GK 5",
+    "topic": "",
+    "subject": "General Knowledge"
+  },
+  {
+    "question": "What is the approximate speed of light in a vacuum?",
+    "options": [
+      "3 × 10¹⁰ m/s",
+      "3 × 10⁸ m/s",
+      "3 × 10⁶ m/s",
+      "3 × 10⁵ m/s"
+    ],
+    "correctAnswer": 1,
+    "explanation": "It is about 299,792 km per second. Sound is much slower at about 343 m/s in air.",
+    "date": "RRB GK 5",
+    "topic": "",
+    "subject": "General Knowledge"
+  },
+  {
+    "question": "Which type of mirror is used in vehicle headlights?",
+    "options": [
+      "Concave mirror",
+      "Plane mirror",
+      "Convex mirror",
+      "Cylindrical mirror"
+    ],
+    "correctAnswer": 0,
+    "explanation": "A bulb at the focus of a concave mirror gives a strong parallel beam. A convex mirror spreads light out.",
+    "date": "RRB GK 5",
+    "topic": "",
+    "subject": "General Knowledge"
+  },
+  {
+    "question": "Which metal is liquid at room temperature?",
+    "options": [
+      "Zinc",
+      "Sodium",
+      "Lead",
+      "Mercury"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Mercury is used in thermometers. Gallium and caesium also melt near room temperature.",
+    "date": "RRB GK 5",
+    "topic": "",
+    "subject": "General Knowledge"
+  },
+  {
+    "question": "What is the atomic number of sodium?",
+    "options": [
+      "12",
+      "11",
+      "9",
+      "23"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Sodium has 11 protons and a mass number of 23. It is stored under kerosene because it is very reactive.",
+    "date": "RRB GK 5",
+    "topic": "",
+    "subject": "General Knowledge"
+  },
+  {
+    "question": "Which acid is present in vinegar?",
+    "options": [
+      "Acetic acid",
+      "Citric acid",
+      "Formic acid",
+      "Lactic acid"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Vinegar contains 5 to 8 per cent acetic acid. Citric acid is found in lemons.",
+    "date": "RRB GK 5",
+    "topic": "",
+    "subject": "General Knowledge"
+  },
+  {
+    "question": "Who proposed the double-helix model of DNA?",
+    "options": [
+      "Mendel and Morgan",
+      "Darwin and Wallace",
+      "Watson and Crick",
+      "Hershey and Chase"
+    ],
+    "correctAnswer": 2,
+    "explanation": "They published the model in 1953, helped by X-ray images by Rosalind Franklin and Maurice Wilkins.",
+    "date": "RRB GK 5",
+    "topic": "",
+    "subject": "General Knowledge"
+  },
+  {
+    "question": "Adrenaline is secreted by which gland?",
+    "options": [
+      "Thyroid gland",
+      "Pancreas",
+      "Adrenal gland",
+      "Pituitary gland"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Adrenaline prepares the body for fight or flight. The adrenal glands sit above the kidneys.",
+    "date": "RRB GK 5",
+    "topic": "",
+    "subject": "General Knowledge"
+  },
+  {
+    "question": "Which part of the human brain mainly controls balance and posture?",
+    "options": [
+      "Cerebrum",
+      "Hypothalamus",
+      "Medulla",
+      "Cerebellum"
+    ],
+    "correctAnswer": 3,
+    "explanation": "The cerebellum coordinates voluntary movements. The medulla controls involuntary actions such as breathing.",
+    "date": "RRB GK 5",
+    "topic": "",
+    "subject": "General Knowledge"
+  },
+  {
+    "question": "Which language is used to create the structure of web pages?",
+    "options": [
+      "C++",
+      "SQL",
+      "Python",
+      "HTML"
+    ],
+    "correctAnswer": 3,
+    "explanation": "HyperText Markup Language defines headings, paragraphs and links. CSS handles styling.",
+    "date": "RRB GK 5",
+    "topic": "",
+    "subject": "General Knowledge"
+  },
+  {
+    "question": "Which shortcut minimises all windows to show the desktop in Windows?",
+    "options": [
+      "Windows key + D",
+      "Ctrl + Shift + N",
+      "Windows key + L",
+      "Alt + Tab"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Pressing it again restores the windows. Windows + L locks the PC.",
+    "date": "RRB GK 5",
+    "topic": "",
+    "subject": "General Knowledge"
+  },
+  {
+    "question": "Windows 11 is an example of which type of software?",
+    "options": [
+      "Operating system",
+      "Compiler",
+      "Application software only",
+      "Utility only"
+    ],
+    "correctAnswer": 0,
+    "explanation": "It is system software that manages hardware and lets applications run.",
+    "date": "RRB GK 5",
+    "topic": "",
+    "subject": "General Knowledge"
+  },
+  {
+    "question": "A group of eight bits is called a:",
+    "options": [
+      "Kilobyte",
+      "Nibble",
+      "Byte",
+      "Word"
+    ],
+    "correctAnswer": 2,
+    "explanation": "One byte can store one character in ASCII. A nibble is four bits.",
+    "date": "RRB GK 5",
+    "topic": "",
+    "subject": "General Knowledge"
+  },
+  {
+    "question": "The first page that opens when a website is visited is called the:",
+    "options": [
+      "Index card",
+      "Landing database",
+      "Cover sheet",
+      "Home page"
+    ],
+    "correctAnswer": 3,
+    "explanation": "The home page is the main entry page of a website and links to other pages.",
+    "date": "RRB GK 5",
+    "topic": "",
+    "subject": "General Knowledge"
+  },
+  {
+    "question": "Which of the following is an indirect tax?",
+    "options": [
+      "Income tax",
+      "Wealth tax",
+      "GST",
+      "Corporation tax"
+    ],
+    "correctAnswer": 2,
+    "explanation": "GST is collected from consumers through sellers. Income tax and corporation tax are direct taxes.",
+    "date": "RRB GK 5",
+    "topic": "",
+    "subject": "General Knowledge"
+  },
+  {
+    "question": "The fiscal deficit of the government is:",
+    "options": [
+      "Tax revenue minus non-tax revenue",
+      "Revenue expenditure minus revenue receipts",
+      "Imports minus exports",
+      "Total expenditure minus total receipts excluding borrowings"
+    ],
+    "correctAnswer": 3,
+    "explanation": "It shows how much the government must borrow in a year. It is stated as a percentage of GDP.",
+    "date": "RRB GK 5",
+    "topic": "",
+    "subject": "General Knowledge"
+  },
+  {
+    "question": "The Pradhan Mantri Jan Dhan Yojana for universal bank accounts was launched in:",
+    "options": [
+      "2010",
+      "2019",
+      "2014",
+      "2016"
+    ],
+    "correctAnswer": 2,
+    "explanation": "It was announced from the Red Fort on 15 August 2014 and launched on 28 August 2014. It offered zero-balance accounts and RuPay cards.",
+    "date": "RRB GK 5",
+    "topic": "",
+    "subject": "General Knowledge"
+  },
+  {
+    "question": "Under which Article is the Annual Financial Statement, or Union Budget, laid before Parliament?",
+    "options": [
+      "Article 265",
+      "Article 112",
+      "Article 280",
+      "Article 110"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Article 112 requires the President to lay it each year. Article 110 defines a Money Bill.",
+    "date": "RRB GK 5",
+    "topic": "",
+    "subject": "General Knowledge"
+  },
+  {
+    "question": "How many members does the RBI's Monetary Policy Committee have?",
+    "options": [
+      "Five",
+      "Four",
+      "Six",
+      "Nine"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Three are from the RBI, including the Governor, and three are external members appointed by the Government. The Governor has a casting vote in a tie.",
+    "date": "RRB GK 5",
+    "topic": "",
+    "subject": "General Knowledge"
+  },
+  {
+    "question": "Sattriya, recognised as a classical dance in 2000, comes from which state?",
+    "options": [
+      "Manipur",
+      "Tripura",
+      "Assam",
+      "Odisha"
+    ],
+    "correctAnswer": 2,
+    "explanation": "It was created by Srimanta Sankardeva in Vaishnavite monasteries called Sattras.",
+    "date": "RRB GK 5",
+    "topic": "",
+    "subject": "General Knowledge"
+  },
+  {
+    "question": "Warli paintings are traditional to which state?",
+    "options": [
+      "Maharashtra",
+      "Rajasthan",
+      "Bihar",
+      "Odisha"
+    ],
+    "correctAnswer": 0,
+    "explanation": "The Warli tribe of Maharashtra paints geometric figures with white pigment on mud walls.",
+    "date": "RRB GK 5",
+    "topic": "",
+    "subject": "General Knowledge"
+  },
+  {
+    "question": "The India AI Impact Summit 2026, held at Bharat Mandapam in February 2026, was the first global AI summit hosted in:",
+    "options": [
+      "The European Union",
+      "East Asia",
+      "North America",
+      "The Global South"
+    ],
+    "correctAnswer": 3,
+    "explanation": "India announced the summit at the France AI Action Summit. It ended with the New Delhi Declaration on AI.",
+    "date": "RRB GK 5",
+    "topic": "",
+    "subject": "General Knowledge"
+  },
+  {
+    "question": "At the 2026 Asian Games in Aichi-Nagoya, India finished in which position with 85 medals?",
+    "options": [
+      "Second",
+      "Third",
+      "Sixth",
+      "Fourth"
+    ],
+    "correctAnswer": 3,
+    "explanation": "India won 21 gold, 27 silver and 37 bronze medals. China topped the table, followed by Japan and South Korea.",
+    "date": "RRB GK 5",
+    "topic": "",
+    "subject": "General Knowledge"
+  },
+  {
+    "question": "The 2026 Nobel Prize in Literature winner Anne Carson belongs to which country?",
+    "options": [
+      "Canada",
+      "France",
+      "South Korea",
+      "Hungary"
+    ],
+    "correctAnswer": 0,
+    "explanation": "The Nobel committee praised her inventive writing in playful dialogue with the classical tradition. Her works include Autobiography of Red.",
+    "date": "RRB GK 5",
+    "topic": "",
+    "subject": "General Knowledge"
+  },
+  {
+    "question": "What was the total expenditure estimated in the Union Budget 2026-27?",
+    "options": [
+      "₹50.7 lakh crore",
+      "₹56.9 lakh crore",
+      "₹53.5 lakh crore",
+      "₹48.2 lakh crore"
+    ],
+    "correctAnswer": 2,
+    "explanation": "It was about ₹53.47 lakh crore, a rise of 7.7 per cent over the revised estimate of 2025-26. Capital expenditure was ₹12.2 lakh crore.",
+    "date": "RRB GK 5",
+    "topic": "",
+    "subject": "General Knowledge"
+  },
+  {
+    "question": "Vikram-I, launched on 18 July 2026, was the first private orbital launch from Indian soil. Which company built it?",
+    "options": [
+      "Skyroot Aerospace",
+      "Dhruva Space",
+      "Agnikul Cosmos",
+      "Pixxel"
+    ],
+    "correctAnswer": 0,
+    "explanation": "The launch placed the SCOPE and Grahaa satellites in low Earth orbit with support from ISRO and IN-SPACe.",
+    "date": "RRB GK 5",
+    "topic": "",
+    "subject": "General Knowledge"
+  },
+  {
+    "question": "In February 2026, Prime Minister Narendra Modi was given the Speaker of the Knesset Medal by the Parliament of which country?",
+    "options": [
+      "Greece",
+      "Cyprus",
+      "Israel",
+      "Jordan"
+    ],
+    "correctAnswer": 2,
+    "explanation": "The medal is a high honour given by the Israeli Parliament. It is awarded by the Speaker of the Israeli Parliament.",
+    "date": "RRB GK 5",
+    "topic": "",
+    "subject": "General Knowledge"
+  },
+  {
+    "question": "On which date were the results of the 2026 Assembly elections in West Bengal, Tamil Nadu, Kerala, Assam and Puducherry declared?",
+    "options": [
+      "15 May 2026",
+      "26 March 2026",
+      "1 April 2026",
+      "4 May 2026"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Counting took place on 4 May 2026. Assam's Chief Minister was sworn in on 12 May 2026.",
+    "date": "RRB GK 5",
+    "topic": "",
+    "subject": "General Knowledge"
+  },
+  {
+    "question": "In October 2026 the RBI's Monetary Policy Committee raised the repo rate by 25 basis points to:",
+    "options": [
+      "5.75%",
+      "6.00%",
+      "5.25%",
+      "5.50%"
+    ],
+    "correctAnswer": 3,
+    "explanation": "The hike was a response to rising inflation, and the RBI later moved to a 6.00 per cent repo rate in December 2026.",
+    "date": "RRB GK 5",
+    "topic": "",
+    "subject": "General Knowledge"
+  }
+]
