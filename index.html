@@ -3061,6 +3061,7 @@ body {
       // Safe Navigation Guard for active exam
       const [showExitExamModal, setShowExitExamModal] = useState(false);
       const [pendingNavigation, setPendingNavigation] = useState(null);
+      const [resumeTestState, setResumeTestState] = useState(null);
 
       // Apply theme
       useEffect(() => {
@@ -3476,8 +3477,19 @@ body {
                     availableCount={questions.filter(q => q.date === selectedDate).length}
                     defaultSettings={settings}
                     onStartTest={(config) => {
+                      const allSaved = Storage.get('mcq_test_progress_v1', {});
+                      if (allSaved[selectedDate]) {
+                        delete allSaved[selectedDate];
+                        Storage.set('mcq_test_progress_v1', allSaved);
+                      }
+                      setResumeTestState(null);
                       setSettings(config);
                       Storage.set('mcq_settings_v1', config);
+                      setActiveView('test');
+                    }}
+                    onResumeTest={(saved) => {
+                      setResumeTestState(saved);
+                      if (saved.settings) setSettings(saved.settings);
                       setActiveView('test');
                     }}
                     onBack={() => handleNavigate('dates')}
@@ -3492,6 +3504,7 @@ body {
                     date={selectedDate}
                     allQuestions={questions.filter(q => q.date === selectedDate)}
                     settings={settings}
+                    resumeState={resumeTestState}
                     onFinishTest={handleTestComplete}
                     onCancel={() => handleNavigate('dates')}
                   />
@@ -3906,9 +3919,32 @@ body {
     // 3. STUDY MODE (OPTION-FREE LEARNING)
     // ==========================================
     function StudyModeView({ date, questions, bookmarks, onToggleBookmark, onFinishStudy, onBack, onTakeTest }) {
-      const [currentIndex, setCurrentIndex] = useState(0);
+      const [currentIndex, setCurrentIndex] = useState(() => {
+        const saved = Storage.get('mcq_study_progress_v1', {})[date];
+        if (saved && typeof saved.currentIndex === 'number' && questions?.length > 0) {
+          return Math.min(Math.max(0, saved.currentIndex), questions.length - 1);
+        }
+        return 0;
+      });
       const [slideDirection, setSlideDirection] = useState('next');
       const [isFinished, setIsFinished] = useState(false);
+
+      useEffect(() => {
+        if (!date || !questions || questions.length === 0) return;
+        const allProgress = Storage.get('mcq_study_progress_v1', {});
+        if (isFinished) {
+          if (allProgress[date]) {
+            delete allProgress[date];
+            Storage.set('mcq_study_progress_v1', allProgress);
+          }
+        } else {
+          allProgress[date] = {
+            currentIndex: Math.min(Math.max(0, currentIndex), questions.length - 1),
+            updatedAt: new Date().toISOString()
+          };
+          Storage.set('mcq_study_progress_v1', allProgress);
+        }
+      }, [date, currentIndex, isFinished, questions?.length]);
 
       if (!questions || questions.length === 0) {
         return (
@@ -4000,8 +4036,23 @@ body {
                 <span className="date-year-small">({dInfo.year})</span>
                 <span className="question-tag" style={{ marginLeft: '6px' }}>Study Mode</span>
               </div>
-              <div style={{ fontWeight: 600, fontSize: '0.88rem', color: 'var(--text-muted)' }}>
-                Question {currentIndex + 1} of {questions.length} ({progressPercent}%)
+              <div style={{ display: 'flex', alignItems: 'center', gap: '10px', flexWrap: 'wrap' }}>
+                {safeIndex > 0 && (
+                  <button
+                    type="button"
+                    className="btn btn-outline btn-sm"
+                    onClick={() => {
+                      setSlideDirection('prev');
+                      setCurrentIndex(0);
+                    }}
+                    title="Restart study session from Question 1"
+                  >
+                    <Icons.Refresh /> Restart Q1
+                  </button>
+                )}
+                <div style={{ fontWeight: 600, fontSize: '0.88rem', color: 'var(--text-muted)' }}>
+                  Question {currentIndex + 1} of {questions.length} ({progressPercent}%)
+                </div>
               </div>
             </div>
             <div className="progress-bar-container">
@@ -4098,15 +4149,51 @@ body {
     // ==========================================
     // 4. TEST CONFIGURATION
     // ==========================================
-    function TestConfigView({ date, availableCount, defaultSettings, onStartTest, onBack }) {
+    function TestConfigView({ date, availableCount, defaultSettings, onStartTest, onResumeTest, onBack }) {
       const [duration, setDuration] = useState(defaultSettings.testDurationMinutes || 10);
       const [qCount, setQCount] = useState(availableCount);
       const [randomize, setRandomize] = useState(defaultSettings.randomizeQuestions || false);
       const [negMarking, setNegMarking] = useState(defaultSettings.enableNegativeMarking !== false);
+      const [savedTest, setSavedTest] = useState(() => Storage.get('mcq_test_progress_v1', {})[date] || null);
       const dInfo = formatSectionDate(date);
+
+      const handleDiscardSaved = () => {
+        const allSaved = Storage.get('mcq_test_progress_v1', {});
+        delete allSaved[date];
+        Storage.set('mcq_test_progress_v1', allSaved);
+        setSavedTest(null);
+      };
+
+      const savedAnsweredCount = savedTest?.userAnswers ? Object.keys(savedTest.userAnswers).length : 0;
+      const savedTotalQ = savedTest?.questionIds?.length || availableCount;
+      const savedMins = savedTest ? Math.floor((savedTest.secondsLeft || 0) / 60) : 0;
+      const savedSecs = savedTest ? (savedTest.secondsLeft || 0) % 60 : 0;
 
       return (
         <div style={{ maxWidth: '680px', margin: '0 auto' }}>
+          {savedTest && (
+            <div className="card" style={{ marginBottom: '18px', background: 'var(--primary-light)', border: '1px solid var(--primary)' }}>
+              <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', flexWrap: 'wrap', gap: '12px' }}>
+                <div>
+                  <div style={{ fontWeight: 700, fontSize: '1.02rem', marginBottom: '4px' }}>
+                    ⏸️ Unfinished Test Found
+                  </div>
+                  <div style={{ fontSize: '0.85rem', color: 'var(--text-muted)' }}>
+                    Question {(savedTest.currentIndex || 0) + 1} of {savedTotalQ} • Answered: <strong>{savedAnsweredCount}</strong> • Time Left: <strong>{String(savedMins).padStart(2, '0')}:{String(savedSecs).padStart(2, '0')}</strong>
+                  </div>
+                </div>
+                <div style={{ display: 'flex', gap: '8px', flexWrap: 'wrap' }}>
+                  <button className="btn btn-primary btn-sm" onClick={() => onResumeTest(savedTest)}>
+                    ▶ Resume Test
+                  </button>
+                  <button className="btn btn-outline btn-sm" onClick={handleDiscardSaved}>
+                    Discard
+                  </button>
+                </div>
+              </div>
+            </div>
+          )}
+
           <div className="card">
             <div style={{ marginBottom: '16px' }}>
               <div style={{ fontSize: '0.82rem', fontWeight: 700, textTransform: 'uppercase', color: 'var(--text-muted)' }}>Configure Mock Examination</div>
@@ -4191,8 +4278,13 @@ body {
     // ==========================================
     // 5. TEST MODE (EXAMINATION SIMULATION)
     // ==========================================
-    function TestModeView({ date, allQuestions, settings, onFinishTest, onCancel }) {
+    function TestModeView({ date, allQuestions, settings, resumeState = null, onFinishTest, onCancel }) {
       const examQuestions = useMemo(() => {
+        if (resumeState?.questionIds?.length) {
+          const byId = new Map(allQuestions.map(q => [q.id, q]));
+          const restored = resumeState.questionIds.map(id => byId.get(id)).filter(Boolean);
+          if (restored.length > 0) return restored;
+        }
         let list = [...allQuestions];
         if (settings.randomizeQuestions) {
           list = list.sort(() => Math.random() - 0.5);
@@ -4201,17 +4293,42 @@ body {
           list = list.slice(0, settings.questionCount);
         }
         return list;
-      }, [allQuestions, settings]);
+      }, [allQuestions, settings, resumeState]);
 
-      const [currentIndex, setCurrentIndex] = useState(0);
-      const [userAnswers, setUserAnswers] = useState({});
-      const [markedForReview, setMarkedForReview] = useState(new Set());
+      const [currentIndex, setCurrentIndex] = useState(() => {
+        if (resumeState && typeof resumeState.currentIndex === 'number') {
+          return Math.min(Math.max(0, resumeState.currentIndex), Math.max(0, examQuestions.length - 1));
+        }
+        return 0;
+      });
+      const [userAnswers, setUserAnswers] = useState(() => resumeState?.userAnswers || {});
+      const [markedForReview, setMarkedForReview] = useState(() => new Set(resumeState?.markedForReview || []));
       const totalSeconds = (settings.testDurationMinutes || 10) * 60;
-      const [secondsLeft, setSecondsLeft] = useState(totalSeconds);
+      const [secondsLeft, setSecondsLeft] = useState(() =>
+        resumeState && typeof resumeState.secondsLeft === 'number' && resumeState.secondsLeft > 0
+          ? resumeState.secondsLeft
+          : totalSeconds
+      );
       const [showSubmitModal, setShowSubmitModal] = useState(false);
       const [slideDirection, setSlideDirection] = useState('next');
 
       const currentQ = examQuestions[currentIndex];
+
+      // Auto-save test progress so user can resume even after closing/refreshing
+      useEffect(() => {
+        if (!date || examQuestions.length === 0) return;
+        const allSaved = Storage.get('mcq_test_progress_v1', {});
+        allSaved[date] = {
+          questionIds: examQuestions.map(q => q.id),
+          currentIndex,
+          userAnswers,
+          markedForReview: Array.from(markedForReview),
+          secondsLeft,
+          settings,
+          updatedAt: new Date().toISOString()
+        };
+        Storage.set('mcq_test_progress_v1', allSaved);
+      }, [date, examQuestions, currentIndex, userAnswers, markedForReview, secondsLeft, settings]);
 
       useEffect(() => {
         const timer = setInterval(() => {
@@ -4285,6 +4402,11 @@ body {
           settings: settings
         };
 
+        const allSaved = Storage.get('mcq_test_progress_v1', {});
+        if (allSaved[date]) {
+          delete allSaved[date];
+          Storage.set('mcq_test_progress_v1', allSaved);
+        }
         onFinishTest(result);
       };
 
