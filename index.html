@@ -3441,6 +3441,16 @@ body {
           setSettings(DEFAULT_USER_SETTINGS);
           return;
         }
+        // One-time migration of any pre-login progress into "rahul" profile
+        if (currentUser === 'rahul') {
+          ['study_sessions_v1', 'test_history_v1', 'bookmarks_v1', 'settings_v1', 'study_progress_v1', 'test_progress_v1'].forEach((baseKey) => {
+            const targetKey = userKey('rahul', baseKey);
+            const legacyKey = `mcq_${baseKey}`;
+            if (!localStorage.getItem(targetKey) && localStorage.getItem(legacyKey)) {
+              localStorage.setItem(targetKey, localStorage.getItem(legacyKey));
+            }
+          });
+        }
         setStudySessions(Storage.get(userKey(currentUser, 'study_sessions_v1'), {}));
         setTestHistory(Storage.get(userKey(currentUser, 'test_history_v1'), []));
         setBookmarks(Storage.get(userKey(currentUser, 'bookmarks_v1'), []));
