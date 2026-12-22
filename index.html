@@ -3591,13 +3591,38 @@ body {
         updateQuestions(updated);
       };
 
-      const handleDeleteSection = (dateToDelete) => {
+      const handleDeleteSection = async (dateToDelete) => {
         const updatedQuestions = questions.filter(q => q.date !== dateToDelete);
         updateQuestions(updatedQuestions);
         const nextSessions = { ...studySessions };
         delete nextSessions[dateToDelete];
         setStudySessions(nextSessions);
         Storage.set(userKey(currentUser, 'study_sessions_v1'), nextSessions);
+
+        // Also remove section from GitHub questions/manifest.json if token is connected
+        const ghCfg = Storage.get(GITHUB_SYNC_KEY, DEFAULT_GITHUB_SYNC);
+        if (ghCfg?.token) {
+          try {
+            const manifestFile = await githubGetFile(ghCfg, 'questions/manifest.json');
+            if (manifestFile?.content) {
+              const manifest = JSON.parse(fromBase64Utf8(manifestFile.content));
+              if (Array.isArray(manifest)) {
+                const filtered = manifest.filter(m => m.section !== dateToDelete);
+                if (filtered.length !== manifest.length) {
+                  await githubPutFile(
+                    ghCfg,
+                    'questions/manifest.json',
+                    JSON.stringify(filtered, null, 2) + '\n',
+                    `Remove section "${dateToDelete}" from questions/manifest.json`,
+                    manifestFile.sha
+                  );
+                }
+              }
+            }
+          } catch (err) {
+            console.error('Failed to remove section from GitHub manifest:', err);
+          }
+        }
       };
 
       const toggleBookmark = (id) => {
