@@ -4005,6 +4005,7 @@ body {
               {activeView === 'settings' && (
                 <div className="view-enter">
                   <SettingsView 
+                    currentUser={currentUser}
                     settings={settings}
                     questions={questions}
                     dateSummaries={dateSummaries}
@@ -6363,6 +6364,7 @@ body {
     // 11. SETTINGS & SECTION REVIEW
     // ==========================================
     function SettingsView({ 
+      currentUser = null,
       settings, 
       questions, 
       dateSummaries, 
@@ -6373,6 +6375,20 @@ body {
       onDeleteSection, 
       onClearAllData 
     }) {
+      const isRahul = currentUser === 'rahul';
+      const [registeredUsers, setRegisteredUsers] = useState(() => Storage.get(USERS_STORAGE_KEY, {}));
+
+      const handleDeleteUserAccount = (targetKey, targetLabel) => {
+        if (!isRahul || targetKey === 'rahul') return;
+        if (!confirm(`Delete user "${targetLabel}" and all of their saved progress? This cannot be undone.`)) return;
+        const users = { ...Storage.get(USERS_STORAGE_KEY, {}) };
+        delete users[targetKey];
+        Storage.set(USERS_STORAGE_KEY, users);
+        ['study_sessions_v1', 'test_history_v1', 'bookmarks_v1', 'settings_v1', 'study_progress_v1', 'test_progress_v1'].forEach(k => {
+          localStorage.removeItem(userKey(targetKey, k));
+        });
+        setRegisteredUsers(users);
+      };
       const [form, setForm] = useState(settings);
       const [selectedSectionDate, setSelectedSectionDate] = useState(initialSectionDate || null);
 
@@ -6560,6 +6576,59 @@ body {
 
       return (
         <div style={{ maxWidth: '900px', margin: '0 auto' }}>
+          {/* User Management Card (Exclusive to username "rahul") */}
+          {isRahul && (
+            <div className="card" style={{ marginBottom: '24px', borderLeft: '4px solid var(--primary)' }}>
+              <div className="card-title">
+                <span>👤 Registered Users Manager</span>
+                <span className="brand-badge">RAHUL ONLY</span>
+              </div>
+              <p style={{ fontSize: '0.86rem', color: 'var(--text-muted)', marginBottom: '14px' }}>
+                You are signed in as <strong>rahul</strong>. Only you can delete user profiles and their stored progress on this browser.
+              </p>
+              <div style={{ overflowX: 'auto' }}>
+                <table className="data-table">
+                  <thead>
+                    <tr>
+                      <th>Username</th>
+                      <th>Created</th>
+                      <th>Action</th>
+                    </tr>
+                  </thead>
+                  <tbody>
+                    {Object.entries(registeredUsers).map(([key, info]) => {
+                      const label = info?.username || key;
+                      const isSelf = key === 'rahul';
+                      return (
+                        <tr key={key}>
+                          <td style={{ fontWeight: 600 }}>
+                            {label} {isSelf && <span className="status-tag status-completed" style={{ marginLeft: '6px' }}>Owner</span>}
+                          </td>
+                          <td style={{ color: 'var(--text-muted)', fontSize: '0.84rem' }}>
+                            {info?.createdAt ? new Date(info.createdAt).toLocaleString() : '—'}
+                          </td>
+                          <td>
+                            {isSelf ? (
+                              <span style={{ fontSize: '0.82rem', color: 'var(--text-muted)' }}>Protected</span>
+                            ) : (
+                              <button
+                                type="button"
+                                className="btn btn-danger btn-sm"
+                                onClick={() => handleDeleteUserAccount(key, label)}
+                              >
+                                <Icons.Trash /> Delete User
+                              </button>
+                            )}
+                          </td>
+                        </tr>
+                      );
+                    })}
+                  </tbody>
+                </table>
+              </div>
+            </div>
+          )}
+
           {/* Section Manager & Question Review Card */}
           <div className="card" style={{ marginBottom: '24px' }}>
             <div className="card-title">
