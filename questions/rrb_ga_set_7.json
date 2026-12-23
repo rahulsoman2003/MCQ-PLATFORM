@@ -1,0 +1,702 @@
+[
+  {
+    "question": "Who is regarded as the founder of the Maratha kingdom?",
+    "options": [
+      "Baji Rao I",
+      "Shivaji",
+      "Sambhaji",
+      "Balaji Vishwanath"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Shivaji was crowned Chhatrapati at Raigad in 1674. The Peshwas later became the real rulers.",
+    "date": "RRB GK 9",
+    "topic": "",
+    "subject": "General Knowledge"
+  },
+  {
+    "question": "Which hormone is commonly called the stress hormone?",
+    "options": [
+      "Cortisol",
+      "Oestrogen",
+      "Thyroxine",
+      "Insulin"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Cortisol is released by the adrenal glands. It helps the body respond to stress.",
+    "date": "RRB GK 9",
+    "topic": "",
+    "subject": "General Knowledge"
+  },
+  {
+    "question": "Bluetooth technology is mainly used for:",
+    "options": [
+      "Wired networking",
+      "Short-range wireless communication",
+      "Increasing hard disk space",
+      "Long-distance satellite links"
+    ],
+    "correctAnswer": 1,
+    "explanation": "It connects devices such as earphones and phones within a few metres. It uses radio waves.",
+    "date": "RRB GK 9",
+    "topic": "",
+    "subject": "General Knowledge"
+  },
+  {
+    "question": "How many of the 131 Padma Awards for 2026 were conferred posthumously?",
+    "options": [
+      "16",
+      "9",
+      "5",
+      "24"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Those honoured posthumously included Dharmendra and V. S. Achuthanandan. Of all the awardees 19 were women.",
+    "date": "RRB GK 9",
+    "topic": "",
+    "subject": "General Knowledge"
+  },
+  {
+    "question": "The final of the FIFA World Cup 2026 was played at which stadium?",
+    "options": [
+      "SoFi Stadium",
+      "BMO Field",
+      "Estadio Azteca",
+      "MetLife Stadium"
+    ],
+    "correctAnswer": 3,
+    "explanation": "The stadium is in East Rutherford, New Jersey, near New York. Spain beat Argentina 1-0 after extra time on 19 July 2026.",
+    "date": "RRB GK 9",
+    "topic": "",
+    "subject": "General Knowledge"
+  },
+  {
+    "question": "Which keyboard shortcut is used to paste copied content?",
+    "options": [
+      "Ctrl + C",
+      "Ctrl + V",
+      "Ctrl + X",
+      "Ctrl + Z"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Ctrl + C copies and Ctrl + X cuts. Pasting places the content from the clipboard.",
+    "date": "RRB GK 9",
+    "topic": "",
+    "subject": "General Knowledge"
+  },
+  {
+    "question": "India's best-ever tally at the Asian Games, 107 medals, came at which edition?",
+    "options": [
+      "Guangzhou",
+      "Incheon",
+      "Hangzhou",
+      "Jakarta-Palembang"
+    ],
+    "correctAnswer": 2,
+    "explanation": "India's 85 medals in Aichi-Nagoya in 2026 were fewer than the Hangzhou haul. The 2026 tally still put India fourth.",
+    "date": "RRB GK 9",
+    "topic": "",
+    "subject": "General Knowledge"
+  },
+  {
+    "question": "Who led the Indian contingent as flag-bearer at the closing ceremony of the Commonwealth Games 2026 in Glasgow?",
+    "options": [
+      "Jaismine Lamboria",
+      "Lovlina Borgohain",
+      "Nikhat Zareen",
+      "Mirabai Chanu"
+    ],
+    "correctAnswer": 0,
+    "explanation": "The boxer carried the flag as the baton passed to Ahmedabad, the host of the 2030 Games. India finished fourth with 39 medals.",
+    "date": "RRB GK 9",
+    "topic": "",
+    "subject": "General Knowledge"
+  },
+  {
+    "question": "N. Rangasamy took oath in May 2026 as Chief Minister of Puducherry for which time?",
+    "options": [
+      "Third time",
+      "First time",
+      "Fifth time",
+      "Second time"
+    ],
+    "correctAnswer": 2,
+    "explanation": "He is the founder of the All India N.R. Congress. The NDA alliance retained power in the Union Territory.",
+    "date": "RRB GK 9",
+    "topic": "",
+    "subject": "General Knowledge"
+  },
+  {
+    "question": "Who took oath as Chief Minister of Tamil Nadu on 10 May 2026 as founder of the TVK?",
+    "options": [
+      "Udhayanidhi Stalin",
+      "C. Joseph Vijay",
+      "M. K. Stalin",
+      "Edappadi K. Palaniswami"
+    ],
+    "correctAnswer": 1,
+    "explanation": "TVK is Tamilaga Vettri Kazhagam. It formed the government with outside support from parties including the Congress.",
+    "date": "RRB GK 9",
+    "topic": "",
+    "subject": "General Knowledge"
+  },
+  {
+    "question": "At which place does the river Ganga enter the plains?",
+    "options": [
+      "Rishikesh",
+      "Gangotri",
+      "Haridwar",
+      "Devprayag"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Haridwar is where the river leaves the Shiwalik hills. Devprayag is the confluence of the Bhagirathi and Alaknanda.",
+    "date": "RRB GK 9",
+    "topic": "",
+    "subject": "General Knowledge"
+  },
+  {
+    "question": "Who took oath as the first BJP Chief Minister of West Bengal on 9 May 2026?",
+    "options": [
+      "Samik Bhattacharya",
+      "Sukanta Majumdar",
+      "Dilip Ghosh",
+      "Suvendu Adhikari"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Governor R. N. Ravi administered the oath at Brigade Parade Ground in Kolkata. The BJP's win ended 15 years of Trinamool Congress rule.",
+    "date": "RRB GK 9",
+    "topic": "",
+    "subject": "General Knowledge"
+  },
+  {
+    "question": "Onam is the harvest festival of which state?",
+    "options": [
+      "Tamil Nadu",
+      "Goa",
+      "Kerala",
+      "Karnataka"
+    ],
+    "correctAnswer": 2,
+    "explanation": "It is celebrated with flower carpets called pookalam and boat races. The festival marks the return of King Mahabali.",
+    "date": "RRB GK 9",
+    "topic": "",
+    "subject": "General Knowledge"
+  },
+  {
+    "question": "Which Indian state shares the longest border with Bangladesh?",
+    "options": [
+      "Meghalaya",
+      "Tripura",
+      "West Bengal",
+      "Assam"
+    ],
+    "correctAnswer": 2,
+    "explanation": "West Bengal shares a border of more than 2,200 km with Bangladesh. The border passes through rivers, fields and villages.",
+    "date": "RRB GK 9",
+    "topic": "",
+    "subject": "General Knowledge"
+  },
+  {
+    "question": "Which part of the human eye controls the amount of light entering it?",
+    "options": [
+      "Retina",
+      "Cornea",
+      "Optic nerve",
+      "Iris"
+    ],
+    "correctAnswer": 3,
+    "explanation": "The iris changes the size of the pupil. The retina forms the image.",
+    "date": "RRB GK 9",
+    "topic": "",
+    "subject": "General Knowledge"
+  },
+  {
+    "question": "Who is known as the architect of India's economic reforms of 1991?",
+    "options": [
+      "Morarji Desai",
+      "C. D. Deshmukh",
+      "T. T. Krishnamachari",
+      "Manmohan Singh"
+    ],
+    "correctAnswer": 3,
+    "explanation": "He was Finance Minister under Prime Minister P. V. Narasimha Rao. He later became Prime Minister.",
+    "date": "RRB GK 9",
+    "topic": "",
+    "subject": "General Knowledge"
+  },
+  {
+    "question": "What share of the divisible pool of central taxes did the 16th Finance Commission recommend for the States for 2026-31?",
+    "options": [
+      "41%",
+      "50%",
+      "42%",
+      "35%"
+    ],
+    "correctAnswer": 0,
+    "explanation": "The share is the same as that recommended by the 15th Finance Commission after Ladakh and Jammu and Kashmir became Union Territories. It is the States' vertical devolution.",
+    "date": "RRB GK 9",
+    "topic": "",
+    "subject": "General Knowledge"
+  },
+  {
+    "question": "Which acid is mainly present in lemon juice?",
+    "options": [
+      "Acetic acid",
+      "Citric acid",
+      "Tartaric acid",
+      "Lactic acid"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Citric acid gives lemon its sour taste. Tartaric acid is found in tamarind and grapes.",
+    "date": "RRB GK 9",
+    "topic": "",
+    "subject": "General Knowledge"
+  },
+  {
+    "question": "Which Article did Dr. B. R. Ambedkar call the 'heart and soul' of the Constitution?",
+    "options": [
+      "Article 14",
+      "Article 32",
+      "Article 226",
+      "Article 21"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Article 32 gives the right to approach the Supreme Court for enforcement of Fundamental Rights. It is itself a Fundamental Right.",
+    "date": "RRB GK 9",
+    "topic": "",
+    "subject": "General Knowledge"
+  },
+  {
+    "question": "The 2026 Nobel Prize in Economic Sciences was awarded for work related to:",
+    "options": [
+      "Auction theory",
+      "Game theory",
+      "Behavioural finance",
+      "Macroeconomic stabilisation"
+    ],
+    "correctAnswer": 3,
+    "explanation": "The prize recognised the microeconomic foundations of how economies are stabilised. It was announced in October 2026 along with the other Nobel Prizes.",
+    "date": "RRB GK 9",
+    "topic": "",
+    "subject": "General Knowledge"
+  },
+  {
+    "question": "Who wrote the Harshacharita, a biography of Emperor Harshavardhana?",
+    "options": [
+      "Banabhatta",
+      "Bilhana",
+      "Vishakhadatta",
+      "Kalhana"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Banabhatta was the court poet of Harsha. Kalhana wrote the Rajatarangini on the history of Kashmir.",
+    "date": "RRB GK 9",
+    "topic": "",
+    "subject": "General Knowledge"
+  },
+  {
+    "question": "Which Mughal emperor introduced the Mansabdari system?",
+    "options": [
+      "Akbar",
+      "Babur",
+      "Humayun",
+      "Shah Jahan"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Under this system every officer was given a rank, or mansab, which fixed his salary and the number of soldiers he maintained. It was the backbone of Mughal administration.",
+    "date": "RRB GK 9",
+    "topic": "",
+    "subject": "General Knowledge"
+  },
+  {
+    "question": "What is the SI unit of work?",
+    "options": [
+      "Watt",
+      "Pascal",
+      "Joule",
+      "Newton"
+    ],
+    "correctAnswer": 2,
+    "explanation": "One joule is the work done when a force of one newton moves an object by one metre. Newton is the unit of force.",
+    "date": "RRB GK 9",
+    "topic": "",
+    "subject": "General Knowledge"
+  },
+  {
+    "question": "By whom is the Vice-President of India elected?",
+    "options": [
+      "Members of Parliament and State Legislatures",
+      "Directly by the people",
+      "Members of Rajya Sabha only",
+      "Members of both Houses of Parliament"
+    ],
+    "correctAnswer": 3,
+    "explanation": "The election uses proportional representation by single transferable vote. Nominated members of Parliament also vote.",
+    "date": "RRB GK 9",
+    "topic": "",
+    "subject": "General Knowledge"
+  },
+  {
+    "question": "The Champaran Satyagraha of 1917, Gandhi's first in India, was against exploitation of farmers in which crop?",
+    "options": [
+      "Tea",
+      "Indigo",
+      "Jute",
+      "Cotton"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Farmers were forced to grow indigo on part of their land under the tinkathia system. Gandhi was helped by Rajendra Prasad and others.",
+    "date": "RRB GK 9",
+    "topic": "",
+    "subject": "General Knowledge"
+  },
+  {
+    "question": "Who won the Wimbledon 2026 men's singles title, becoming only the tenth man in the Open Era to retain it?",
+    "options": [
+      "Jannik Sinner",
+      "Alexander Zverev",
+      "Carlos Alcaraz",
+      "Novak Djokovic"
+    ],
+    "correctAnswer": 0,
+    "explanation": "He beat Alexander Zverev in a four-set final. It was his first Grand Slam title of 2026.",
+    "date": "RRB GK 9",
+    "topic": "",
+    "subject": "General Knowledge"
+  },
+  {
+    "question": "Currency notes of ₹2 and above in India carry the signature of:",
+    "options": [
+      "RBI Governor",
+      "Finance Minister",
+      "Finance Secretary",
+      "Prime Minister"
+    ],
+    "correctAnswer": 0,
+    "explanation": "The one rupee note is signed by the Finance Secretary. All other notes are signed by the Governor of RBI.",
+    "date": "RRB GK 9",
+    "topic": "",
+    "subject": "General Knowledge"
+  },
+  {
+    "question": "Spain's victory at the FIFA World Cup 2026 was its second world title. In which year did it win the first?",
+    "options": [
+      "2014",
+      "2006",
+      "2018",
+      "2010"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Spain won in South Africa in 2010, beating the Netherlands. In 2026 it beat Argentina in the final.",
+    "date": "RRB GK 9",
+    "topic": "",
+    "subject": "General Knowledge"
+  },
+  {
+    "question": "Article 21 of the Constitution guarantees:",
+    "options": [
+      "Protection of life and personal liberty",
+      "Equality before law",
+      "Freedom of religion",
+      "Right to constitutional remedies"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Article 21 has been widely interpreted by the Supreme Court to include privacy, clean environment and livelihood. It cannot be suspended even during an Emergency.",
+    "date": "RRB GK 9",
+    "topic": "",
+    "subject": "General Knowledge"
+  },
+  {
+    "question": "Which type of printer uses toner powder?",
+    "options": [
+      "Laser printer",
+      "Daisy wheel printer",
+      "Inkjet printer",
+      "Dot matrix printer"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Laser printers use a drum and heat to fix the toner on paper. Inkjets spray liquid ink.",
+    "date": "RRB GK 9",
+    "topic": "",
+    "subject": "General Knowledge"
+  },
+  {
+    "question": "In MS Excel, the intersection of a row and a column is called a:",
+    "options": [
+      "Range",
+      "Table",
+      "Sheet",
+      "Cell"
+    ],
+    "correctAnswer": 3,
+    "explanation": "A cell is named by its column letter and row number, such as B3. A group of cells is a range.",
+    "date": "RRB GK 9",
+    "topic": "",
+    "subject": "General Knowledge"
+  },
+  {
+    "question": "Who was the first Speaker of the Lok Sabha?",
+    "options": [
+      "M. A. Ayyangar",
+      "G. V. Mavalankar",
+      "Balram Jakhar",
+      "Hukam Singh"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Mavalankar was Speaker from 1952 to 1956. He is called the father of the Lok Sabha.",
+    "date": "RRB GK 9",
+    "topic": "",
+    "subject": "General Knowledge"
+  },
+  {
+    "question": "Where is the headquarters of the World Bank located?",
+    "options": [
+      "Paris",
+      "New York",
+      "Washington, D.C.",
+      "Geneva"
+    ],
+    "correctAnswer": 2,
+    "explanation": "The World Bank and the IMF were created at the Bretton Woods conference of 1944. Both have headquarters in Washington, D.C.",
+    "date": "RRB GK 9",
+    "topic": "",
+    "subject": "General Knowledge"
+  },
+  {
+    "question": "Sangam literature, an important source for early history, belongs to which region?",
+    "options": [
+      "Kashmir",
+      "Gujarat",
+      "South India",
+      "Bengal"
+    ],
+    "correctAnswer": 2,
+    "explanation": "The Sangam works were composed in Tamil in the Madurai region. They describe the Chera, Chola and Pandya kingdoms.",
+    "date": "RRB GK 9",
+    "topic": "",
+    "subject": "General Knowledge"
+  },
+  {
+    "question": "A rainbow is formed due to:",
+    "options": [
+      "Polarisation of light",
+      "Diffraction by dust",
+      "Reflection from clouds only",
+      "Dispersion of sunlight by raindrops"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Sunlight is refracted, reflected inside the drop and refracted again, which separates it into colours. Red appears on the outer side.",
+    "date": "RRB GK 9",
+    "topic": "",
+    "subject": "General Knowledge"
+  },
+  {
+    "question": "Who was the last ruler of the Mauryan dynasty?",
+    "options": [
+      "Bindusara",
+      "Dasharatha",
+      "Brihadratha",
+      "Samprati"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Brihadratha was killed by his commander Pushyamitra Shunga around 185 BCE. This ended Mauryan rule and began the Shunga dynasty.",
+    "date": "RRB GK 9",
+    "topic": "",
+    "subject": "General Knowledge"
+  },
+  {
+    "question": "Ustad Bismillah Khan was a legendary maestro of which instrument?",
+    "options": [
+      "Sitar",
+      "Shehnai",
+      "Sarangi",
+      "Santoor"
+    ],
+    "correctAnswer": 1,
+    "explanation": "He played the shehnai at India's first Independence Day in 1947. He was awarded the Bharat Ratna in 2001.",
+    "date": "RRB GK 9",
+    "topic": "",
+    "subject": "General Knowledge"
+  },
+  {
+    "question": "What is the approximate outlay approved for conducting Census 2027?",
+    "options": [
+      "₹3,500 crore",
+      "₹25,000 crore",
+      "₹8,754 crore",
+      "₹11,718 crore"
+    ],
+    "correctAnswer": 3,
+    "explanation": "It is the first census to use mobile applications and self-enumeration. Houselisting began on 1 April 2026.",
+    "date": "RRB GK 9",
+    "topic": "",
+    "subject": "General Knowledge"
+  },
+  {
+    "question": "What is the minimum age to contest the election for President of India?",
+    "options": [
+      "25 years",
+      "35 years",
+      "30 years",
+      "40 years"
+    ],
+    "correctAnswer": 1,
+    "explanation": "The candidate must also be eligible for election to the Lok Sabha. The age is the same as for a Vice-President.",
+    "date": "RRB GK 9",
+    "topic": "",
+    "subject": "General Knowledge"
+  },
+  {
+    "question": "Who won the women's singles title at the Australian Open 2026 by beating Aryna Sabalenka?",
+    "options": [
+      "Iga Świątek",
+      "Coco Gauff",
+      "Elena Rybakina",
+      "Madison Keys"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Rybakina, who represents Kazakhstan, won 6-4, 4-6, 6-4. She also won the US Open in 2026.",
+    "date": "RRB GK 9",
+    "topic": "",
+    "subject": "General Knowledge"
+  },
+  {
+    "question": "The 16th Finance Commission, whose recommendations apply from 2026-27, is chaired by:",
+    "options": [
+      "N. K. Singh",
+      "Vijay Kelkar",
+      "Y. V. Reddy",
+      "Arvind Panagariya"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Panagariya is an economist and a former Vice-Chairman of NITI Aayog. The Commission recommends how taxes are shared between the Centre and the States.",
+    "date": "RRB GK 9",
+    "topic": "",
+    "subject": "General Knowledge"
+  },
+  {
+    "question": "How many gold medals did Italy win at its home Milan Cortina 2026 Winter Olympics, a national record?",
+    "options": [
+      "6",
+      "14",
+      "8",
+      "10"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Italy also won 30 medals in total, its best ever. The Games were co-hosted by Milan and Cortina d'Ampezzo.",
+    "date": "RRB GK 9",
+    "topic": "",
+    "subject": "General Knowledge"
+  },
+  {
+    "question": "The World Economic Outlook report is published by:",
+    "options": [
+      "IMF",
+      "UNDP",
+      "WTO",
+      "World Bank"
+    ],
+    "correctAnswer": 0,
+    "explanation": "The IMF publishes it twice a year. It gives forecasts of growth and inflation for countries.",
+    "date": "RRB GK 9",
+    "topic": "",
+    "subject": "General Knowledge"
+  },
+  {
+    "question": "Which particle in an atom carries a negative charge?",
+    "options": [
+      "Electron",
+      "Neutron",
+      "Proton",
+      "Positron"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Electrons orbit the nucleus. Protons carry a positive charge and neutrons are neutral.",
+    "date": "RRB GK 9",
+    "topic": "",
+    "subject": "General Knowledge"
+  },
+  {
+    "question": "Who was the temporary President of the Constituent Assembly at its first meeting in December 1946?",
+    "options": [
+      "B. R. Ambedkar",
+      "Sachchidananda Sinha",
+      "H. C. Mookerjee",
+      "Rajendra Prasad"
+    ],
+    "correctAnswer": 1,
+    "explanation": "He was the oldest member. Rajendra Prasad was elected the permanent President two days later.",
+    "date": "RRB GK 9",
+    "topic": "",
+    "subject": "General Knowledge"
+  },
+  {
+    "question": "Who hosted the 98th Academy Awards ceremony in March 2026?",
+    "options": [
+      "Hugh Jackman",
+      "Jimmy Kimmel",
+      "Conan O'Brien",
+      "Trevor Noah"
+    ],
+    "correctAnswer": 2,
+    "explanation": "It was his first time hosting the Oscars. One Battle After Another won Best Picture.",
+    "date": "RRB GK 9",
+    "topic": "",
+    "subject": "General Knowledge"
+  },
+  {
+    "question": "Indira Point, the southernmost point of India, is located in:",
+    "options": [
+      "Lakshadweep",
+      "Rameswaram",
+      "Great Nicobar Island",
+      "Kanyakumari"
+    ],
+    "correctAnswer": 2,
+    "explanation": "The point lies at the southern tip of Great Nicobar. It was affected by the 2004 tsunami.",
+    "date": "RRB GK 9",
+    "topic": "",
+    "subject": "General Knowledge"
+  },
+  {
+    "question": "Fundamental Rights are contained in which Part of the Constitution?",
+    "options": [
+      "Part II",
+      "Part III",
+      "Part IV",
+      "Part V"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Part III covers Articles 12 to 35. Part IV contains the Directive Principles.",
+    "date": "RRB GK 9",
+    "topic": "",
+    "subject": "General Knowledge"
+  },
+  {
+    "question": "Which gas is released by plants during photosynthesis?",
+    "options": [
+      "Nitrogen",
+      "Oxygen",
+      "Carbon dioxide",
+      "Hydrogen"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Plants take in carbon dioxide and release oxygen in sunlight. The oxygen comes from the splitting of water.",
+    "date": "RRB GK 9",
+    "topic": "",
+    "subject": "General Knowledge"
+  },
+  {
+    "question": "Which crop is known as the 'golden fibre'?",
+    "options": [
+      "Jute",
+      "Hemp",
+      "Cotton",
+      "Coir"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Jute grows well in the humid delta of the Ganga and Brahmaputra, mainly in West Bengal. It is used to make gunny bags.",
+    "date": "RRB GK 9",
+    "topic": "",
+    "subject": "General Knowledge"
+  }
+]
