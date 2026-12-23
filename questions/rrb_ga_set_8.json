@@ -1,0 +1,702 @@
+[
+  {
+    "question": "Where were the Padma Awards 2026 presented by the President at the first civil investiture ceremony?",
+    "options": [
+      "Bharat Mandapam",
+      "Parliament House",
+      "Red Fort",
+      "Ganatantra Mandap, Rashtrapati Bhavan"
+    ],
+    "correctAnswer": 3,
+    "explanation": "The ceremony honoured 66 recipients. President Droupadi Murmu presented the awards.",
+    "date": "RRB GK 10",
+    "topic": "",
+    "subject": "General Knowledge"
+  },
+  {
+    "question": "Vidushi N. Rajam, honoured with the Padma Vibhushan in 2026, is a renowned exponent of which instrument?",
+    "options": [
+      "Sitar",
+      "Violin",
+      "Veena",
+      "Flute"
+    ],
+    "correctAnswer": 1,
+    "explanation": "She is a Hindustani classical musician and a distinguished violinist. The Padma Vibhushan is India's second-highest civilian award.",
+    "date": "RRB GK 10",
+    "topic": "",
+    "subject": "General Knowledge"
+  },
+  {
+    "question": "Madhubani painting is a traditional art form of which state?",
+    "options": [
+      "Gujarat",
+      "Bihar",
+      "Rajasthan",
+      "Odisha"
+    ],
+    "correctAnswer": 1,
+    "explanation": "It is also called Mithila painting. It uses bright natural colours and themes from mythology.",
+    "date": "RRB GK 10",
+    "topic": "",
+    "subject": "General Knowledge"
+  },
+  {
+    "question": "Which Indian state is the leading exporter of IT services?",
+    "options": [
+      "Karnataka",
+      "Gujarat",
+      "Punjab",
+      "Bihar"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Bengaluru is a major centre of software exports. Telangana and Tamil Nadu are other large IT exporters.",
+    "date": "RRB GK 10",
+    "topic": "",
+    "subject": "General Knowledge"
+  },
+  {
+    "question": "Which of the following diseases is caused by a virus?",
+    "options": [
+      "Measles",
+      "Tuberculosis",
+      "Typhoid",
+      "Cholera"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Measles is caused by a virus and is prevented by vaccination. Tuberculosis, cholera and typhoid are bacterial.",
+    "date": "RRB GK 10",
+    "topic": "",
+    "subject": "General Knowledge"
+  },
+  {
+    "question": "SIDBI is an apex institution mainly for the development of:",
+    "options": [
+      "Exports",
+      "Housing",
+      "Small industries",
+      "Agriculture"
+    ],
+    "correctAnswer": 2,
+    "explanation": "The Small Industries Development Bank of India was set up in 1990. NABARD focuses on agriculture and rural development.",
+    "date": "RRB GK 10",
+    "topic": "",
+    "subject": "General Knowledge"
+  },
+  {
+    "question": "Which writ is issued to direct a public official to perform a duty?",
+    "options": [
+      "Certiorari",
+      "Quo Warranto",
+      "Mandamus",
+      "Habeas Corpus"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Mandamus means 'we command'. It cannot be issued against the President or a Governor.",
+    "date": "RRB GK 10",
+    "topic": "",
+    "subject": "General Knowledge"
+  },
+  {
+    "question": "The Union, State and Concurrent Lists are given in which Schedule?",
+    "options": [
+      "Fifth Schedule",
+      "Seventh Schedule",
+      "Ninth Schedule",
+      "Twelfth Schedule"
+    ],
+    "correctAnswer": 1,
+    "explanation": "The Seventh Schedule divides legislative powers between the Centre and the States. Education is on the Concurrent List.",
+    "date": "RRB GK 10",
+    "topic": "",
+    "subject": "General Knowledge"
+  },
+  {
+    "question": "Article 19 of the Constitution guarantees how many freedoms to citizens?",
+    "options": [
+      "Four",
+      "Seven",
+      "Six",
+      "Eight"
+    ],
+    "correctAnswer": 2,
+    "explanation": "They include freedom of speech and expression, assembly, association, movement, residence and profession. The right to property was removed from this list in 1978.",
+    "date": "RRB GK 10",
+    "topic": "",
+    "subject": "General Knowledge"
+  },
+  {
+    "question": "Which hills are known as the 'Blue Mountains'?",
+    "options": [
+      "Satpura Range",
+      "Aravalli Hills",
+      "Nilgiri Hills",
+      "Anaimalai Hills"
+    ],
+    "correctAnswer": 2,
+    "explanation": "The name comes from the bluish haze of kurinji flowers and eucalyptus. Ooty is the main hill station.",
+    "date": "RRB GK 10",
+    "topic": "",
+    "subject": "General Knowledge"
+  },
+  {
+    "question": "With its 2026 win, how many ICC Men's T20 World Cup titles does India now have?",
+    "options": [
+      "Two",
+      "Three",
+      "One",
+      "Four"
+    ],
+    "correctAnswer": 1,
+    "explanation": "India won in 2007, 2024 and 2026. It was also the first team to win the title at home.",
+    "date": "RRB GK 10",
+    "topic": "",
+    "subject": "General Knowledge"
+  },
+  {
+    "question": "Which is the most electronegative element?",
+    "options": [
+      "Oxygen",
+      "Chlorine",
+      "Fluorine",
+      "Nitrogen"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Fluorine has the highest tendency to attract electrons. Francium is among the least.",
+    "date": "RRB GK 10",
+    "topic": "",
+    "subject": "General Knowledge"
+  },
+  {
+    "question": "What kind of energy is stored in a stretched spring?",
+    "options": [
+      "Thermal energy",
+      "Kinetic energy",
+      "Sound energy",
+      "Potential energy"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Elastic potential energy is released when the spring returns to its original shape. A moving object has kinetic energy.",
+    "date": "RRB GK 10",
+    "topic": "",
+    "subject": "General Knowledge"
+  },
+  {
+    "question": "Who won the women's singles title at the US Open 2026, beating Aryna Sabalenka in the final?",
+    "options": [
+      "Linda Nosková",
+      "Mirra Andreeva",
+      "Elena Rybakina",
+      "Iga Świątek"
+    ],
+    "correctAnswer": 2,
+    "explanation": "She won 6-4, 5-7, 6-2 and also won the Australian Open in 2026. It was her second major of the year.",
+    "date": "RRB GK 10",
+    "topic": "",
+    "subject": "General Knowledge"
+  },
+  {
+    "question": "Which gulf separates the Kutch peninsula from the Kathiawar peninsula?",
+    "options": [
+      "Gulf of Kutch",
+      "Gulf of Khambhat",
+      "Gulf of Aden",
+      "Gulf of Mannar"
+    ],
+    "correctAnswer": 0,
+    "explanation": "The Gulf of Kutch lies on the Gujarat coast. The Gulf of Khambhat is on its southeast.",
+    "date": "RRB GK 10",
+    "topic": "",
+    "subject": "General Knowledge"
+  },
+  {
+    "question": "How many nations won at least one medal at the Milan Cortina 2026 Winter Olympics?",
+    "options": [
+      "18",
+      "29",
+      "12",
+      "45"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Twenty of them won a gold medal. Norway topped the table with 18 golds and 41 medals.",
+    "date": "RRB GK 10",
+    "topic": "",
+    "subject": "General Knowledge"
+  },
+  {
+    "question": "Which of the following is an example of an optical storage device?",
+    "options": [
+      "Pen drive",
+      "Hard disk",
+      "RAM",
+      "DVD"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Optical discs are read by a laser. Pen drives use flash memory.",
+    "date": "RRB GK 10",
+    "topic": "",
+    "subject": "General Knowledge"
+  },
+  {
+    "question": "The Council of Ministers is collectively responsible to which body?",
+    "options": [
+      "Rajya Sabha",
+      "Lok Sabha",
+      "Supreme Court",
+      "President"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Article 75 states this. If the Lok Sabha passes a no-confidence motion, the government must resign.",
+    "date": "RRB GK 10",
+    "topic": "",
+    "subject": "General Knowledge"
+  },
+  {
+    "question": "Who took oath as Chief Minister of Bihar in April 2026 after being elected leader of the NDA legislature party?",
+    "options": [
+      "Vijay Kumar Sinha",
+      "Samrat Choudhary",
+      "Nityanand Rai",
+      "Tejashwi Yadav"
+    ],
+    "correctAnswer": 1,
+    "explanation": "He had earlier served as Deputy Chief Minister. The NDA had won the Bihar Assembly election in November 2025.",
+    "date": "RRB GK 10",
+    "topic": "",
+    "subject": "General Knowledge"
+  },
+  {
+    "question": "The Lucknow Pact of 1916 was an agreement between the Indian National Congress and:",
+    "options": [
+      "All India Muslim League",
+      "Swaraj Party",
+      "Hindu Mahasabha",
+      "Justice Party"
+    ],
+    "correctAnswer": 0,
+    "explanation": "It was possible because of the efforts of Tilak and Jinnah. The Congress accepted separate electorates for Muslims.",
+    "date": "RRB GK 10",
+    "topic": "",
+    "subject": "General Knowledge"
+  },
+  {
+    "question": "The India AI Impact Summit 2026 in New Delhi ended with the adoption of which document?",
+    "options": [
+      "Delhi Accord on Data",
+      "Bletchley Statement",
+      "Paris Declaration",
+      "New Delhi Declaration"
+    ],
+    "correctAnswer": 3,
+    "explanation": "The Summit was held from 16 to 20 February 2026. It was the first global AI summit hosted in the Global South.",
+    "date": "RRB GK 10",
+    "topic": "",
+    "subject": "General Knowledge"
+  },
+  {
+    "question": "Nalanda University flourished mainly under the patronage of which dynasty?",
+    "options": [
+      "Mauryas",
+      "Guptas",
+      "Satavahanas",
+      "Kushanas"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Kumaragupta I is credited with founding the institution. It drew students from across Asia.",
+    "date": "RRB GK 10",
+    "topic": "",
+    "subject": "General Knowledge"
+  },
+  {
+    "question": "Veer Baal Diwas is observed every year on which date to honour the Sahibzades of Guru Gobind Singh?",
+    "options": [
+      "23 December",
+      "9 January",
+      "25 December",
+      "26 December"
+    ],
+    "correctAnswer": 3,
+    "explanation": "It was first observed in 2022. It honours the courage of Sahibzada Zorawar Singh and Sahibzada Fateh Singh.",
+    "date": "RRB GK 10",
+    "topic": "",
+    "subject": "General Knowledge"
+  },
+  {
+    "question": "Who took oath as Chief Minister of Assam on 12 May 2026, becoming the first non-Congress leader to serve two consecutive terms there?",
+    "options": [
+      "Himanta Biswa Sarma",
+      "Pijush Hazarika",
+      "Gaurav Gogoi",
+      "Sarbananda Sonowal"
+    ],
+    "correctAnswer": 0,
+    "explanation": "He was sworn in at Khanapara, Guwahati. He first became Chief Minister in 2021.",
+    "date": "RRB GK 10",
+    "topic": "",
+    "subject": "General Knowledge"
+  },
+  {
+    "question": "Which Indian state has the largest forest cover in area according to the India State of Forest Report?",
+    "options": [
+      "Madhya Pradesh",
+      "Chhattisgarh",
+      "Odisha",
+      "Arunachal Pradesh"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Madhya Pradesh has the largest forest area. Mizoram has the highest percentage of forest cover.",
+    "date": "RRB GK 10",
+    "topic": "",
+    "subject": "General Knowledge"
+  },
+  {
+    "question": "The Battle of Khanwa in 1527 was fought between Babur and:",
+    "options": [
+      "Ibrahim Lodi",
+      "Rana Sanga",
+      "Rana Pratap",
+      "Hemu"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Babur's victory established Mughal power in north India. Babur defeated Ibrahim Lodi earlier at Panipat in 1526.",
+    "date": "RRB GK 10",
+    "topic": "",
+    "subject": "General Knowledge"
+  },
+  {
+    "question": "Which function key is commonly used to refresh a web page?",
+    "options": [
+      "F7",
+      "F5",
+      "F1",
+      "F12"
+    ],
+    "correctAnswer": 1,
+    "explanation": "F1 usually opens help. Ctrl + R also refreshes a page.",
+    "date": "RRB GK 10",
+    "topic": "",
+    "subject": "General Knowledge"
+  },
+  {
+    "question": "What was India's total in the final of the ICC Men's T20 World Cup 2026, the highest in any T20 World Cup final?",
+    "options": [
+      "232 for 3",
+      "219 for 4",
+      "255 for 5",
+      "198 for 6"
+    ],
+    "correctAnswer": 2,
+    "explanation": "India beat New Zealand by 96 runs. New Zealand were bowled out for 159.",
+    "date": "RRB GK 10",
+    "topic": "",
+    "subject": "General Knowledge"
+  },
+  {
+    "question": "Which of the following is a cloud storage service?",
+    "options": [
+      "Notepad",
+      "Paint",
+      "Calculator",
+      "Google Drive"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Cloud storage keeps files on remote servers that can be accessed through the internet.",
+    "date": "RRB GK 10",
+    "topic": "",
+    "subject": "General Knowledge"
+  },
+  {
+    "question": "Who was the first Chief Election Commissioner of India?",
+    "options": [
+      "Sukumar Sen",
+      "S. Y. Quraishi",
+      "K. V. K. Sundaram",
+      "T. N. Seshan"
+    ],
+    "correctAnswer": 0,
+    "explanation": "He conducted the first general election in 1951–52. T. N. Seshan is known for strict enforcement of the Model Code of Conduct.",
+    "date": "RRB GK 10",
+    "topic": "",
+    "subject": "General Knowledge"
+  },
+  {
+    "question": "Majuli, the world's largest river island, is in which river?",
+    "options": [
+      "Brahmaputra",
+      "Godavari",
+      "Ganga",
+      "Mahanadi"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Majuli is in Assam. Erosion has reduced its area over the years.",
+    "date": "RRB GK 10",
+    "topic": "",
+    "subject": "General Knowledge"
+  },
+  {
+    "question": "The idea of Fundamental Duties in the Indian Constitution was taken from the Constitution of:",
+    "options": [
+      "France",
+      "USA",
+      "Germany",
+      "USSR"
+    ],
+    "correctAnswer": 3,
+    "explanation": "They were added by the 42nd Amendment on the recommendation of the Swaran Singh Committee. There are now eleven duties.",
+    "date": "RRB GK 10",
+    "topic": "",
+    "subject": "General Knowledge"
+  },
+  {
+    "question": "Who was the first Governor of the Reserve Bank of India?",
+    "options": [
+      "C. D. Deshmukh",
+      "Benegal Rama Rau",
+      "I. G. Patel",
+      "Osborne Smith"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Sir Osborne Smith took charge in 1935. C. D. Deshmukh was the first Indian Governor.",
+    "date": "RRB GK 10",
+    "topic": "",
+    "subject": "General Knowledge"
+  },
+  {
+    "question": "Freestyle skier Eileen Gu won gold in the halfpipe at Milan Cortina 2026 while representing which country?",
+    "options": [
+      "Canada",
+      "Japan",
+      "China",
+      "United States"
+    ],
+    "correctAnswer": 2,
+    "explanation": "She also won two silver medals at the Games. She was born in the United States.",
+    "date": "RRB GK 10",
+    "topic": "",
+    "subject": "General Knowledge"
+  },
+  {
+    "question": "Who founded the Pala dynasty of Bengal and Bihar?",
+    "options": [
+      "Devapala",
+      "Gopala",
+      "Mahipala",
+      "Dharmapala"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Gopala was elected to end anarchy in Bengal in the 8th century. Dharmapala founded the Vikramshila monastery.",
+    "date": "RRB GK 10",
+    "topic": "",
+    "subject": "General Knowledge"
+  },
+  {
+    "question": "Per capita income is calculated by dividing national income by:",
+    "options": [
+      "Total workers",
+      "Total area",
+      "Total households",
+      "Total population"
+    ],
+    "correctAnswer": 3,
+    "explanation": "It is an average indicator of income and does not show inequality.",
+    "date": "RRB GK 10",
+    "topic": "",
+    "subject": "General Knowledge"
+  },
+  {
+    "question": "Which blood vessels carry blood away from the heart?",
+    "options": [
+      "Veins",
+      "Arteries",
+      "Lymph vessels",
+      "Capillaries"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Arteries usually carry oxygen-rich blood, except the pulmonary artery. Veins return blood to the heart.",
+    "date": "RRB GK 10",
+    "topic": "",
+    "subject": "General Knowledge"
+  },
+  {
+    "question": "Indian Navy Day is observed every year on which date?",
+    "options": [
+      "15 January",
+      "21 November",
+      "4 December",
+      "8 October"
+    ],
+    "correctAnswer": 2,
+    "explanation": "It commemorates Operation Trident of 1971 during the war with Pakistan. The 2025 theme stressed a combat-ready, cohesive and self-reliant force.",
+    "date": "RRB GK 10",
+    "topic": "",
+    "subject": "General Knowledge"
+  },
+  {
+    "question": "Which gas turns lime water milky?",
+    "options": [
+      "Hydrogen",
+      "Carbon dioxide",
+      "Oxygen",
+      "Nitrogen"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Calcium hydroxide reacts with carbon dioxide to form insoluble calcium carbonate. This is the standard test for the gas.",
+    "date": "RRB GK 10",
+    "topic": "",
+    "subject": "General Knowledge"
+  },
+  {
+    "question": "The Poona Pact of 1932 was signed between Gandhi and:",
+    "options": [
+      "C. Rajagopalachari",
+      "Muhammad Ali Jinnah",
+      "B. R. Ambedkar",
+      "Jawaharlal Nehru"
+    ],
+    "correctAnswer": 2,
+    "explanation": "It replaced separate electorates for the depressed classes with reserved seats in the legislatures. Gandhi had been fasting in Yerwada Jail.",
+    "date": "RRB GK 10",
+    "topic": "",
+    "subject": "General Knowledge"
+  },
+  {
+    "question": "The speed of a CPU is usually measured in:",
+    "options": [
+      "Pixels",
+      "Gigabytes",
+      "Decibels",
+      "Gigahertz"
+    ],
+    "correctAnswer": 3,
+    "explanation": "One GHz means a billion clock cycles per second. Gigabytes measure storage.",
+    "date": "RRB GK 10",
+    "topic": "",
+    "subject": "General Knowledge"
+  },
+  {
+    "question": "Which song from KPop Demon Hunters won Best Original Song at the 98th Academy Awards?",
+    "options": [
+      "Golden",
+      "Takedown",
+      "Soda Pop",
+      "Your Idol"
+    ],
+    "correctAnswer": 0,
+    "explanation": "The film also won Best Animated Feature. The Oscar ceremony took place in March 2026.",
+    "date": "RRB GK 10",
+    "topic": "",
+    "subject": "General Knowledge"
+  },
+  {
+    "question": "Justice K. T. Thomas, honoured with the Padma Vibhushan in 2026, is a retired judge of which court?",
+    "options": [
+      "Supreme Court of India",
+      "Delhi High Court",
+      "Kerala High Court only",
+      "Federal Court of India"
+    ],
+    "correctAnswer": 0,
+    "explanation": "He is from Kerala and also served as Chief Justice of the Kerala High Court. Three of the five Padma Vibhushan awardees in 2026 were from Kerala.",
+    "date": "RRB GK 10",
+    "topic": "",
+    "subject": "General Knowledge"
+  },
+  {
+    "question": "Pongal is a harvest festival mainly celebrated in which state?",
+    "options": [
+      "Odisha",
+      "Maharashtra",
+      "Punjab",
+      "Tamil Nadu"
+    ],
+    "correctAnswer": 3,
+    "explanation": "It is celebrated in January over four days. Rice is boiled until it overflows to symbolise prosperity.",
+    "date": "RRB GK 10",
+    "topic": "",
+    "subject": "General Knowledge"
+  },
+  {
+    "question": "Who was appointed Chairman of the Central Board of Indirect Taxes and Customs (CBIC) in December 2025?",
+    "options": [
+      "Vivek Chaturvedi",
+      "Sanjay Malhotra",
+      "Ajay Seth",
+      "Tuhin Kanta Pandey"
+    ],
+    "correctAnswer": 0,
+    "explanation": "CBIC is under the Department of Revenue in the Ministry of Finance. It handles GST, customs and central excise policy.",
+    "date": "RRB GK 10",
+    "topic": "",
+    "subject": "General Knowledge"
+  },
+  {
+    "question": "Who was the Governor-General of India during the Revolt of 1857?",
+    "options": [
+      "Lord Ripon",
+      "Lord Dalhousie",
+      "Lord Curzon",
+      "Lord Canning"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Lord Canning was the last Governor-General and the first Viceroy of India. The rule passed to the Crown in 1858.",
+    "date": "RRB GK 10",
+    "topic": "",
+    "subject": "General Knowledge"
+  },
+  {
+    "question": "What is the chemical symbol of gold?",
+    "options": [
+      "Au",
+      "Gd",
+      "Ag",
+      "Go"
+    ],
+    "correctAnswer": 0,
+    "explanation": "The symbol comes from the Latin name aurum. Ag is silver, from argentum.",
+    "date": "RRB GK 10",
+    "topic": "",
+    "subject": "General Knowledge"
+  },
+  {
+    "question": "The Securities Markets Code Bill, 2025, sent to a parliamentary committee in December 2025, seeks to consolidate laws including:",
+    "options": [
+      "Banking Regulation Act 1949 and RBI Act 1934",
+      "Companies Act 2013 and LLP Act 2008",
+      "SEBI Act 1992, Securities Contracts Act 1956 and Depositories Act 1996",
+      "IBC 2016 and FEMA 1999"
+    ],
+    "correctAnswer": 2,
+    "explanation": "It aims to simplify the laws that govern the securities market. SEBI is the market regulator.",
+    "date": "RRB GK 10",
+    "topic": "",
+    "subject": "General Knowledge"
+  },
+  {
+    "question": "What is the normal term of the Lok Sabha?",
+    "options": [
+      "Four years",
+      "Seven years",
+      "Five years",
+      "Six years"
+    ],
+    "correctAnswer": 2,
+    "explanation": "It can be extended by Parliament for one year at a time during a National Emergency. The first Lok Sabha met in 1952.",
+    "date": "RRB GK 10",
+    "topic": "",
+    "subject": "General Knowledge"
+  },
+  {
+    "question": "Which instrument records the intensity of earthquakes?",
+    "options": [
+      "Seismograph",
+      "Barograph",
+      "Hygrograph",
+      "Anemograph"
+    ],
+    "correctAnswer": 0,
+    "explanation": "A seismograph records ground motion. The Richter scale is used for magnitude.",
+    "date": "RRB GK 10",
+    "topic": "",
+    "subject": "General Knowledge"
+  }
+]
