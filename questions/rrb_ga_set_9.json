@@ -1,0 +1,702 @@
+[
+  {
+    "question": "Which private mission carried Group Captain Shubhanshu Shukla to the International Space Station in June 2025?",
+    "options": [
+      "Starliner-1",
+      "Axiom-4",
+      "Crew-9",
+      "Inspiration-4"
+    ],
+    "correctAnswer": 1,
+    "explanation": "He became the first Indian to visit the ISS and the second Indian in space after Rakesh Sharma. The mission was launched on 25 June 2025.",
+    "date": "RRB GK 9",
+    "topic": "",
+    "subject": "General Knowledge"
+  },
+  {
+    "question": "World Environment Day 2026 was hosted by which country at Baku?",
+    "options": [
+      "Brazil",
+      "Azerbaijan",
+      "Kenya",
+      "Republic of Korea"
+    ],
+    "correctAnswer": 1,
+    "explanation": "The Republic of Korea hosted it in 2025 with a plastic pollution theme. The 2026 theme focused on climate action.",
+    "date": "RRB GK 9",
+    "topic": "",
+    "subject": "General Knowledge"
+  },
+  {
+    "question": "The Kailasa temple at Ellora, carved out of a single rock, was built under which dynasty?",
+    "options": [
+      "Pallava",
+      "Chola",
+      "Rashtrakuta",
+      "Chalukya"
+    ],
+    "correctAnswer": 2,
+    "explanation": "It was begun by the Rashtrakuta king Krishna I in the 8th century. It is cut from the top down out of one basalt hill.",
+    "date": "RRB GK 9",
+    "topic": "",
+    "subject": "General Knowledge"
+  },
+  {
+    "question": "Article 48A of the Constitution directs the State to protect and improve:",
+    "options": [
+      "Public health",
+      "Village panchayats",
+      "Cottage industries",
+      "The environment, forests and wildlife"
+    ],
+    "correctAnswer": 3,
+    "explanation": "It was inserted by the 42nd Amendment. It is a Directive Principle and is not enforceable in court.",
+    "date": "RRB GK 9",
+    "topic": "",
+    "subject": "General Knowledge"
+  },
+  {
+    "question": "Quick Heal is a well-known example of:",
+    "options": [
+      "Antivirus software",
+      "Operating system",
+      "Web browser",
+      "Spreadsheet software"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Antivirus programs detect and remove malicious software. Quick Heal is an Indian company.",
+    "date": "RRB GK 9",
+    "topic": "",
+    "subject": "General Knowledge"
+  },
+  {
+    "question": "An IPv4 address is made up of how many bits?",
+    "options": [
+      "32",
+      "64",
+      "128",
+      "16"
+    ],
+    "correctAnswer": 0,
+    "explanation": "It is written as four numbers separated by dots, such as 192.168.1.1. IPv6 addresses have 128 bits.",
+    "date": "RRB GK 9",
+    "topic": "",
+    "subject": "General Knowledge"
+  },
+  {
+    "question": "Steel is an alloy of iron with a small amount of:",
+    "options": [
+      "Zinc",
+      "Tin",
+      "Carbon",
+      "Copper"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Carbon makes iron harder and stronger. Stainless steel also contains chromium.",
+    "date": "RRB GK 9",
+    "topic": "",
+    "subject": "General Knowledge"
+  },
+  {
+    "question": "In MS Excel, every formula must begin with which symbol?",
+    "options": [
+      "= (equal sign)",
+      "? (question mark)",
+      "# (hash)",
+      "@ (at the rate)"
+    ],
+    "correctAnswer": 0,
+    "explanation": "A formula such as =A1+B1 adds two cells. Without the equal sign it is treated as text.",
+    "date": "RRB GK 9",
+    "topic": "",
+    "subject": "General Knowledge"
+  },
+  {
+    "question": "Bhangra is a popular folk dance of which state?",
+    "options": [
+      "Assam",
+      "Rajasthan",
+      "Gujarat",
+      "Punjab"
+    ],
+    "correctAnswer": 3,
+    "explanation": "It is performed at harvest time and weddings. It is accompanied by the dhol.",
+    "date": "RRB GK 9",
+    "topic": "",
+    "subject": "General Knowledge"
+  },
+  {
+    "question": "A National Emergency under Article 352 can be declared on which ground?",
+    "options": [
+      "War, external aggression or armed rebellion",
+      "Failure of constitutional machinery in a state",
+      "Financial instability",
+      "Natural disaster"
+    ],
+    "correctAnswer": 0,
+    "explanation": "The 44th Amendment replaced 'internal disturbance' with 'armed rebellion'. The proclamation needs approval of Parliament within one month.",
+    "date": "RRB GK 9",
+    "topic": "",
+    "subject": "General Knowledge"
+  },
+  {
+    "question": "The COP31 climate conference of November 2026 was held in which city?",
+    "options": [
+      "Dubai",
+      "Antalya",
+      "Belém",
+      "Baku"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Türkiye hosted it, while Australia led the negotiations. It ran from 9 to 22 November 2026 and failed to adopt the 'Antalya Pact'.",
+    "date": "RRB GK 9",
+    "topic": "",
+    "subject": "General Knowledge"
+  },
+  {
+    "question": "Who wrote the Kitab-ul-Hind, an account of India in the early 11th century?",
+    "options": [
+      "Fa-Hien",
+      "Abdur Razzaq",
+      "Ibn Battuta",
+      "Al-Biruni"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Al-Biruni came to India with Mahmud of Ghazni and studied Sanskrit. Ibn Battuta visited later, during the reign of Muhammad bin Tughlaq.",
+    "date": "RRB GK 9",
+    "topic": "",
+    "subject": "General Knowledge"
+  },
+  {
+    "question": "What GDP growth rate for FY 2025-26 was estimated in the Economic Survey tabled on 29 January 2026?",
+    "options": [
+      "5.9%",
+      "6.5%",
+      "8.2%",
+      "7.4%"
+    ],
+    "correctAnswer": 3,
+    "explanation": "The Survey projected real GDP growth for 2026-27 in the range of 6.8% to 7.2%. Retail inflation was low during the year.",
+    "date": "RRB GK 9",
+    "topic": "",
+    "subject": "General Knowledge"
+  },
+  {
+    "question": "The 2025 G20 Leaders' Summit in Johannesburg was the first G20 summit to be held on which continent?",
+    "options": [
+      "Oceania",
+      "South America",
+      "Africa",
+      "Asia"
+    ],
+    "correctAnswer": 2,
+    "explanation": "It took place on 22–23 November 2025 under South Africa's presidency. The United States will host the G20 in 2026.",
+    "date": "RRB GK 9",
+    "topic": "",
+    "subject": "General Knowledge"
+  },
+  {
+    "question": "Banu Mushtaq's Heart Lamp, which won the International Booker Prize 2025, was translated from which language?",
+    "options": [
+      "Kannada",
+      "Malayalam",
+      "Tamil",
+      "Urdu"
+    ],
+    "correctAnswer": 0,
+    "explanation": "It is the first Kannada work to win the prize. Deepa Bhasthi translated the short story collection into English.",
+    "date": "RRB GK 9",
+    "topic": "",
+    "subject": "General Knowledge"
+  },
+  {
+    "question": "Who became the first woman President of the International Olympic Committee in 2025?",
+    "options": [
+      "Anita DeFrantz",
+      "Kirsty Coventry",
+      "Sebastian Coe",
+      "Nawal El Moutawakel"
+    ],
+    "correctAnswer": 1,
+    "explanation": "She is from Zimbabwe and is also the first African to head the IOC. She took over from Thomas Bach in June 2025.",
+    "date": "RRB GK 9",
+    "topic": "",
+    "subject": "General Knowledge"
+  },
+  {
+    "question": "After the GST rate rationalisation effective from 22 September 2025, the main GST slabs are:",
+    "options": [
+      "3% and 18%",
+      "5% and 18%",
+      "12% and 28%",
+      "5% and 12%"
+    ],
+    "correctAnswer": 1,
+    "explanation": "The 12% and 28% slabs were removed, and a special 40% rate applies to a few luxury and sin goods. The reform was called GST 2.0.",
+    "date": "RRB GK 9",
+    "topic": "",
+    "subject": "General Knowledge"
+  },
+  {
+    "question": "Who wrote the book 'The Wealth of Nations'?",
+    "options": [
+      "David Ricardo",
+      "Karl Marx",
+      "John Maynard Keynes",
+      "Adam Smith"
+    ],
+    "correctAnswer": 3,
+    "explanation": "It was published in 1776 and is considered the foundation of classical economics. Keynes wrote the General Theory.",
+    "date": "RRB GK 9",
+    "topic": "",
+    "subject": "General Knowledge"
+  },
+  {
+    "question": "Which veteran actor was announced as the recipient of the Dadasaheb Phalke Award for 2023 in September 2025?",
+    "options": [
+      "Mohanlal",
+      "Rajinikanth",
+      "Mammootty",
+      "Amitabh Bachchan"
+    ],
+    "correctAnswer": 0,
+    "explanation": "The award is India's highest honour in cinema. It was presented at the 71st National Film Awards ceremony.",
+    "date": "RRB GK 9",
+    "topic": "",
+    "subject": "General Knowledge"
+  },
+  {
+    "question": "Which ministry is the nodal ministry for the National Critical Mineral Mission, approved in January 2025?",
+    "options": [
+      "Ministry of Power",
+      "Ministry of Mines",
+      "Ministry of Heavy Industries",
+      "Ministry of Commerce"
+    ],
+    "correctAnswer": 1,
+    "explanation": "The mission has an outlay of ₹16,300 crore. It aims to make India self-reliant in minerals such as lithium and cobalt.",
+    "date": "RRB GK 9",
+    "topic": "",
+    "subject": "General Knowledge"
+  },
+  {
+    "question": "Which gas is commonly used to ripen fruits artificially?",
+    "options": [
+      "Acetylene only",
+      "Ethylene",
+      "Methane",
+      "Nitrogen"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Ethylene is a plant hormone that triggers ripening. Excess can cause fruits to rot faster.",
+    "date": "RRB GK 9",
+    "topic": "",
+    "subject": "General Knowledge"
+  },
+  {
+    "question": "Which Article provides for the Union Public Service Commission?",
+    "options": [
+      "Article 280",
+      "Article 324",
+      "Article 148",
+      "Article 315"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Article 315 provides for Public Service Commissions for the Union and States. Members are appointed by the President or the Governor.",
+    "date": "RRB GK 9",
+    "topic": "",
+    "subject": "General Knowledge"
+  },
+  {
+    "question": "The Zero Hour in Parliament begins at about:",
+    "options": [
+      "10 am",
+      "4 pm",
+      "12 noon",
+      "2 pm"
+    ],
+    "correctAnswer": 2,
+    "explanation": "It follows Question Hour and lasts until the agenda of the day starts. The term is not mentioned in the rules and developed after 1962.",
+    "date": "RRB GK 9",
+    "topic": "",
+    "subject": "General Knowledge"
+  },
+  {
+    "question": "The 'Terai' region lies at the foothills of which mountain range?",
+    "options": [
+      "Shiwaliks of the Himalayas",
+      "Western Ghats",
+      "Aravallis",
+      "Vindhyas"
+    ],
+    "correctAnswer": 0,
+    "explanation": "It is a marshy and fertile belt south of the Bhabar. It is rich in wildlife, such as at Dudhwa.",
+    "date": "RRB GK 9",
+    "topic": "",
+    "subject": "General Knowledge"
+  },
+  {
+    "question": "Which Article of the Constitution declares Hindi in Devanagari script to be the official language of the Union?",
+    "options": [
+      "Article 343",
+      "Article 351",
+      "Article 348",
+      "Article 345"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Article 343 also provided for English to continue for fifteen years. The Official Languages Act of 1963 allowed its continued use.",
+    "date": "RRB GK 9",
+    "topic": "",
+    "subject": "General Knowledge"
+  },
+  {
+    "question": "The reports of the Comptroller and Auditor General are examined by which parliamentary committee?",
+    "options": [
+      "Business Advisory Committee",
+      "Estimates Committee",
+      "Public Accounts Committee",
+      "Committee on Public Undertakings"
+    ],
+    "correctAnswer": 2,
+    "explanation": "The Public Accounts Committee is headed by a member of the opposition. It checks how public money is spent.",
+    "date": "RRB GK 9",
+    "topic": "",
+    "subject": "General Knowledge"
+  },
+  {
+    "question": "What is the SI unit of magnetic field strength (magnetic flux density)?",
+    "options": [
+      "Gauss",
+      "Tesla",
+      "Henry",
+      "Weber"
+    ],
+    "correctAnswer": 1,
+    "explanation": "One tesla is one weber per square metre. The gauss is a smaller unit in the CGS system.",
+    "date": "RRB GK 9",
+    "topic": "",
+    "subject": "General Knowledge"
+  },
+  {
+    "question": "What does PDF stand for?",
+    "options": [
+      "Portable Document Format",
+      "Printed Data File",
+      "Public Display Format",
+      "Programmed Document Form"
+    ],
+    "correctAnswer": 0,
+    "explanation": "The format keeps the layout of a document the same on all devices. It was developed by Adobe.",
+    "date": "RRB GK 9",
+    "topic": "",
+    "subject": "General Knowledge"
+  },
+  {
+    "question": "The Men's Hockey Asia Cup 2025, which India won, was hosted at which place?",
+    "options": [
+      "Rajgir, Bihar",
+      "Chennai",
+      "Ranchi",
+      "Bhubaneswar"
+    ],
+    "correctAnswer": 0,
+    "explanation": "India beat South Korea in the final and qualified for the 2026 World Cup. It was India's fourth Asia Cup title.",
+    "date": "RRB GK 9",
+    "topic": "",
+    "subject": "General Knowledge"
+  },
+  {
+    "question": "Which Delhi Sultan shifted his capital from Delhi to Daulatabad?",
+    "options": [
+      "Muhammad bin Tughlaq",
+      "Balban",
+      "Alauddin Khalji",
+      "Firoz Shah Tughlaq"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Daulatabad was earlier called Devagiri. The shift in 1327 was given up after a few years.",
+    "date": "RRB GK 9",
+    "topic": "",
+    "subject": "General Knowledge"
+  },
+  {
+    "question": "Which Act introduced the system of diarchy in the provinces?",
+    "options": [
+      "Indian Councils Act, 1909",
+      "Government of India Act, 1935",
+      "Pitt's India Act, 1784",
+      "Government of India Act, 1919"
+    ],
+    "correctAnswer": 3,
+    "explanation": "It is also called the Montagu–Chelmsford Reforms. Subjects were divided into reserved and transferred lists.",
+    "date": "RRB GK 9",
+    "topic": "",
+    "subject": "General Knowledge"
+  },
+  {
+    "question": "The Employment Linked Incentive scheme launched in 2025 under the Ministry of Labour and Employment gives first-time employees up to how much?",
+    "options": [
+      "₹25,000",
+      "₹15,000",
+      "₹5,000",
+      "₹50,000"
+    ],
+    "correctAnswer": 1,
+    "explanation": "The incentive is paid in two instalments to employees registered with the EPFO. It aims to create jobs in the formal sector.",
+    "date": "RRB GK 9",
+    "topic": "",
+    "subject": "General Knowledge"
+  },
+  {
+    "question": "Which state is the largest producer of wheat in India?",
+    "options": [
+      "Haryana",
+      "Rajasthan",
+      "Punjab",
+      "Uttar Pradesh"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Uttar Pradesh grows the most wheat in terms of total output. Punjab and Haryana have higher yields per hectare.",
+    "date": "RRB GK 9",
+    "topic": "",
+    "subject": "General Knowledge"
+  },
+  {
+    "question": "Who led the revolt of 1857 at Kanpur?",
+    "options": [
+      "Bahadur Shah Zafar",
+      "Kunwar Singh",
+      "Maulvi Ahmadullah Shah",
+      "Nana Sahib"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Nana Sahib was the adopted son of the last Peshwa, Baji Rao II. Tatya Tope was his able commander.",
+    "date": "RRB GK 9",
+    "topic": "",
+    "subject": "General Knowledge"
+  },
+  {
+    "question": "Which of the following belongs to the tertiary sector?",
+    "options": [
+      "Fishing",
+      "Farming",
+      "Banking",
+      "Mining"
+    ],
+    "correctAnswer": 2,
+    "explanation": "The tertiary sector provides services such as banking, transport and education. Mining and farming are primary activities.",
+    "date": "RRB GK 9",
+    "topic": "",
+    "subject": "General Knowledge"
+  },
+  {
+    "question": "Which cell organelle contains digestive enzymes and is called the 'suicide bag'?",
+    "options": [
+      "Vacuole",
+      "Lysosome",
+      "Ribosome",
+      "Golgi body"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Lysosomes break down waste and worn-out cell parts. When the cell is damaged they may burst and digest it.",
+    "date": "RRB GK 9",
+    "topic": "",
+    "subject": "General Knowledge"
+  },
+  {
+    "question": "Pope Leo XIV, elected in May 2025, is the first pope from which country?",
+    "options": [
+      "United States",
+      "Philippines",
+      "Italy",
+      "Brazil"
+    ],
+    "correctAnswer": 0,
+    "explanation": "His name before election was Robert Francis Prevost. He succeeded Pope Francis, who died on 21 April 2025.",
+    "date": "RRB GK 9",
+    "topic": "",
+    "subject": "General Knowledge"
+  },
+  {
+    "question": "The Sun Temple of Modhera is located in which state?",
+    "options": [
+      "Rajasthan",
+      "Odisha",
+      "Gujarat",
+      "Karnataka"
+    ],
+    "correctAnswer": 2,
+    "explanation": "It was built in the 11th century during the Solanki dynasty. It is in Mehsana district.",
+    "date": "RRB GK 9",
+    "topic": "",
+    "subject": "General Knowledge"
+  },
+  {
+    "question": "The sky appears blue because of the scattering of sunlight by air molecules. This is explained by:",
+    "options": [
+      "Total internal reflection",
+      "Diffraction",
+      "Polarisation",
+      "Rayleigh scattering"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Shorter wavelengths such as blue are scattered much more than red. This also makes the sunset appear red.",
+    "date": "RRB GK 9",
+    "topic": "",
+    "subject": "General Knowledge"
+  },
+  {
+    "question": "Dal Lake is located in which city?",
+    "options": [
+      "Jammu",
+      "Leh",
+      "Shimla",
+      "Srinagar"
+    ],
+    "correctAnswer": 3,
+    "explanation": "It is known for its houseboats and floating gardens. Srinagar is the summer capital of Jammu and Kashmir.",
+    "date": "RRB GK 9",
+    "topic": "",
+    "subject": "General Knowledge"
+  },
+  {
+    "question": "Who became India's 88th Grandmaster after winning the FIDE Women's World Cup 2025?",
+    "options": [
+      "Harika Dronavalli",
+      "Divya Deshmukh",
+      "R. Vaishali",
+      "Koneru Humpy"
+    ],
+    "correctAnswer": 1,
+    "explanation": "She beat Koneru Humpy in an all-Indian final held in Batumi, Georgia. She was just 19 years old.",
+    "date": "RRB GK 9",
+    "topic": "",
+    "subject": "General Knowledge"
+  },
+  {
+    "question": "The Bhakra Nangal Dam is built across which river?",
+    "options": [
+      "Beas",
+      "Ravi",
+      "Sutlej",
+      "Chenab"
+    ],
+    "correctAnswer": 2,
+    "explanation": "It is in Himachal Pradesh, and its reservoir is called Gobind Sagar. The dam is among the highest gravity dams in the world.",
+    "date": "RRB GK 9",
+    "topic": "",
+    "subject": "General Knowledge"
+  },
+  {
+    "question": "The India–UK Comprehensive Economic and Trade Agreement, signed in July 2025, aims to double bilateral trade to about which target by 2030?",
+    "options": [
+      "$50 billion",
+      "$75 billion",
+      "$120 billion",
+      "$300 billion"
+    ],
+    "correctAnswer": 2,
+    "explanation": "The agreement was signed during PM Modi's visit to the UK on 24 July 2025. It cuts tariffs on many Indian exports such as textiles and leather.",
+    "date": "RRB GK 9",
+    "topic": "",
+    "subject": "General Knowledge"
+  },
+  {
+    "question": "NISAR, launched by ISRO's GSLV-F16 on 30 July 2025, is a joint Earth observation satellite of ISRO and which agency?",
+    "options": [
+      "ESA",
+      "JAXA",
+      "NASA",
+      "Roscosmos"
+    ],
+    "correctAnswer": 2,
+    "explanation": "The mission carries L-band and S-band synthetic aperture radars. It maps changes in the Earth's surface every 12 days.",
+    "date": "RRB GK 9",
+    "topic": "",
+    "subject": "General Knowledge"
+  },
+  {
+    "question": "The Third Battle of Panipat in 1761 was fought between the Marathas and:",
+    "options": [
+      "Mahmud of Ghazni",
+      "Ahmad Shah Abdali",
+      "Babur",
+      "Nadir Shah"
+    ],
+    "correctAnswer": 1,
+    "explanation": "The Maratha defeat ended their hope of an all-India empire. Sadashivrao Bhau led the Maratha army.",
+    "date": "RRB GK 9",
+    "topic": "",
+    "subject": "General Knowledge"
+  },
+  {
+    "question": "Currency notes in India are issued by the RBI under which Act?",
+    "options": [
+      "Companies Act, 2013",
+      "Reserve Bank of India Act, 1934",
+      "FEMA, 1999",
+      "Banking Regulation Act, 1949"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Section 22 gives the RBI the sole right to issue notes. The one rupee note and coins are issued by the Government.",
+    "date": "RRB GK 9",
+    "topic": "",
+    "subject": "General Knowledge"
+  },
+  {
+    "question": "Deficiency of vitamin B12 mainly causes:",
+    "options": [
+      "Pernicious anaemia",
+      "Night blindness",
+      "Scurvy",
+      "Rickets"
+    ],
+    "correctAnswer": 0,
+    "explanation": "It is found in animal foods such as meat, milk and eggs. Lack of it affects red blood cell formation.",
+    "date": "RRB GK 9",
+    "topic": "",
+    "subject": "General Knowledge"
+  },
+  {
+    "question": "Who won the Best Actress award at the 71st National Film Awards for Mrs Chatterjee vs Norway?",
+    "options": [
+      "Kangana Ranaut",
+      "Vidya Balan",
+      "Rani Mukerji",
+      "Alia Bhatt"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Shah Rukh Khan and Vikrant Massey shared Best Actor. The award for Best Feature Film went to 12th Fail.",
+    "date": "RRB GK 9",
+    "topic": "",
+    "subject": "General Knowledge"
+  },
+  {
+    "question": "After the 44th Amendment, the right to property is a legal right under which Article?",
+    "options": [
+      "Article 19(1)(f)",
+      "Article 31",
+      "Article 300A",
+      "Article 21A"
+    ],
+    "correctAnswer": 2,
+    "explanation": "The Article 19(1)(f) and Article 31 were deleted. Property can be taken only by authority of law.",
+    "date": "RRB GK 9",
+    "topic": "",
+    "subject": "General Knowledge"
+  },
+  {
+    "question": "Which team won the Indian Premier League 2025, its maiden title?",
+    "options": [
+      "Punjab Kings",
+      "Mumbai Indians",
+      "Gujarat Titans",
+      "Royal Challengers Bengaluru"
+    ],
+    "correctAnswer": 3,
+    "explanation": "They beat Punjab Kings by six runs in the final at Ahmedabad on 3 June 2025. It ended an 18-year wait for the franchise.",
+    "date": "RRB GK 9",
+    "topic": "",
+    "subject": "General Knowledge"
+  }
+]
