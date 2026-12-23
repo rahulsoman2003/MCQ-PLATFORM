@@ -1,0 +1,702 @@
+[
+  {
+    "question": "Dry ice is the solid form of which compound?",
+    "options": [
+      "Sulphur dioxide",
+      "Carbon dioxide",
+      "Water",
+      "Nitrogen"
+    ],
+    "correctAnswer": 1,
+    "explanation": "It turns directly into a gas, which is called sublimation. It is used to keep food cold.",
+    "date": "RRB GK 10",
+    "topic": "",
+    "subject": "General Knowledge"
+  },
+  {
+    "question": "Which port is commonly used to connect a pen drive to a computer?",
+    "options": [
+      "Ethernet",
+      "USB",
+      "HDMI",
+      "VGA"
+    ],
+    "correctAnswer": 1,
+    "explanation": "USB stands for Universal Serial Bus. HDMI carries audio and video to a display.",
+    "date": "RRB GK 10",
+    "topic": "",
+    "subject": "General Knowledge"
+  },
+  {
+    "question": "What is the sanctioned strength of the Supreme Court of India, including the Chief Justice?",
+    "options": [
+      "28",
+      "30",
+      "31",
+      "34"
+    ],
+    "correctAnswer": 3,
+    "explanation": "The number was raised to 34 by a law passed in 2019. It was earlier 31.",
+    "date": "RRB GK 10",
+    "topic": "",
+    "subject": "General Knowledge"
+  },
+  {
+    "question": "In February 2025, the RBI Monetary Policy Committee cut the repo rate by 25 basis points to:",
+    "options": [
+      "6.00%",
+      "5.75%",
+      "6.50%",
+      "6.25%"
+    ],
+    "correctAnswer": 3,
+    "explanation": "It was the first cut in nearly five years. Governor Sanjay Malhotra chaired his first policy meeting.",
+    "date": "RRB GK 10",
+    "topic": "",
+    "subject": "General Knowledge"
+  },
+  {
+    "question": "Article 15 of the Constitution prohibits discrimination on grounds of:",
+    "options": [
+      "Property only",
+      "Religion, race, caste, sex or place of birth",
+      "Age and income",
+      "Language only"
+    ],
+    "correctAnswer": 1,
+    "explanation": "It applies to the State and to access to public places. Special provisions are allowed for women, children and backward classes.",
+    "date": "RRB GK 10",
+    "topic": "",
+    "subject": "General Knowledge"
+  },
+  {
+    "question": "Who succeeded S. Somanath as Chairman of ISRO in January 2025?",
+    "options": [
+      "S. Unnikrishnan Nair",
+      "V. Narayanan",
+      "K. Sivan",
+      "A. S. Kiran Kumar"
+    ],
+    "correctAnswer": 1,
+    "explanation": "He was earlier the director of the Liquid Propulsion Systems Centre. He is also Secretary of the Department of Space.",
+    "date": "RRB GK 10",
+    "topic": "",
+    "subject": "General Knowledge"
+  },
+  {
+    "question": "Which device is used to convert alternating current into direct current?",
+    "options": [
+      "Rectifier",
+      "Generator",
+      "Transformer",
+      "Inverter"
+    ],
+    "correctAnswer": 0,
+    "explanation": "A diode-based circuit allows current to flow in one direction only. An inverter does the opposite.",
+    "date": "RRB GK 10",
+    "topic": "",
+    "subject": "General Knowledge"
+  },
+  {
+    "question": "The Lokpal and Lokayuktas Act was enacted in which year?",
+    "options": [
+      "2019",
+      "2011",
+      "2005",
+      "2013"
+    ],
+    "correctAnswer": 3,
+    "explanation": "It provides for a Lokpal at the Centre and Lokayuktas in the States. It came into force in January 2014.",
+    "date": "RRB GK 10",
+    "topic": "",
+    "subject": "General Knowledge"
+  },
+  {
+    "question": "Article 1 and Article 3 are related to:",
+    "options": [
+      "Fundamental duties",
+      "Emergency provisions",
+      "Name and territory of the Union and formation of new states",
+      "Citizenship"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Article 3 allows Parliament to form new states or alter boundaries by law. The President must refer the Bill to the State Legislature.",
+    "date": "RRB GK 10",
+    "topic": "",
+    "subject": "General Knowledge"
+  },
+  {
+    "question": "Which Chalukya ruler defeated Harshavardhana on the banks of the Narmada?",
+    "options": [
+      "Vikramaditya I",
+      "Jayasimha",
+      "Kirtivarman I",
+      "Pulakeshin II"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Pulakeshin II ruled from Badami and was the greatest Chalukya king. His court poet Ravikirti wrote the Aihole inscription.",
+    "date": "RRB GK 10",
+    "topic": "",
+    "subject": "General Knowledge"
+  },
+  {
+    "question": "Cash Reserve Ratio is the percentage of a bank's deposits that must be kept with:",
+    "options": [
+      "Other commercial banks",
+      "SEBI",
+      "Reserve Bank of India",
+      "Central Government"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Banks do not earn interest on this money. A higher CRR reduces the funds available for lending.",
+    "date": "RRB GK 10",
+    "topic": "",
+    "subject": "General Knowledge"
+  },
+  {
+    "question": "In 'HTTPS', the letter 'S' stands for:",
+    "options": [
+      "Secure",
+      "Simple",
+      "System",
+      "Server"
+    ],
+    "correctAnswer": 0,
+    "explanation": "HTTPS encrypts the data exchanged between a browser and a website. A padlock symbol appears in the address bar.",
+    "date": "RRB GK 10",
+    "topic": "",
+    "subject": "General Knowledge"
+  },
+  {
+    "question": "Phishing is a cyber crime in which:",
+    "options": [
+      "A computer is physically stolen",
+      "A printer is damaged",
+      "Files are compressed",
+      "Fraudsters trick users into sharing sensitive information"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Phishing messages pretend to come from banks or well-known firms. Users should never share OTPs or passwords.",
+    "date": "RRB GK 10",
+    "topic": "",
+    "subject": "General Knowledge"
+  },
+  {
+    "question": "Who founded the Servants of India Society in 1905?",
+    "options": [
+      "Bal Gangadhar Tilak",
+      "Lala Lajpat Rai",
+      "Dadabhai Naoroji",
+      "Gopal Krishna Gokhale"
+    ],
+    "correctAnswer": 3,
+    "explanation": "The society trained people for public service. M. G. Ranade was Gokhale's mentor.",
+    "date": "RRB GK 10",
+    "topic": "",
+    "subject": "General Knowledge"
+  },
+  {
+    "question": "The BBNJ Agreement, or High Seas Treaty, which came into force in January 2026, relates to the conservation of:",
+    "options": [
+      "Wetlands of international importance",
+      "Trade in endangered species",
+      "Marine biodiversity in areas beyond national jurisdiction",
+      "Ozone-depleting substances"
+    ],
+    "correctAnswer": 2,
+    "explanation": "It is a legally binding treaty under UNCLOS. It enables the creation of marine protected areas in the high seas.",
+    "date": "RRB GK 10",
+    "topic": "",
+    "subject": "General Knowledge"
+  },
+  {
+    "question": "The final of the ICC Champions Trophy 2025, in which India beat New Zealand, was played in which city?",
+    "options": [
+      "Lahore",
+      "Dubai",
+      "Karachi",
+      "Abu Dhabi"
+    ],
+    "correctAnswer": 1,
+    "explanation": "India played all its matches in Dubai under the hybrid model. It was India's third Champions Trophy title.",
+    "date": "RRB GK 10",
+    "topic": "",
+    "subject": "General Knowledge"
+  },
+  {
+    "question": "Which Article provides for the appointment of the Governor of a State?",
+    "options": [
+      "Article 155",
+      "Article 164",
+      "Article 161",
+      "Article 153"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Article 155 says the Governor is appointed by the President. The Governor holds office during the pleasure of the President.",
+    "date": "RRB GK 10",
+    "topic": "",
+    "subject": "General Knowledge"
+  },
+  {
+    "question": "Under the Unified Pension Scheme in force from 1 April 2025, a government employee with 25 years of service gets what share of the average basic pay of the last 12 months as assured pension?",
+    "options": [
+      "50%",
+      "60%",
+      "40%",
+      "75%"
+    ],
+    "correctAnswer": 0,
+    "explanation": "It applies to central government employees who opt for it. It was introduced as an alternative to the National Pension System.",
+    "date": "RRB GK 10",
+    "topic": "",
+    "subject": "General Knowledge"
+  },
+  {
+    "question": "Justice B. R. Gavai, who took oath as the 52nd Chief Justice of India in May 2025, is the first CJI from which community?",
+    "options": [
+      "Sikh",
+      "Buddhist",
+      "Parsi",
+      "Jain"
+    ],
+    "correctAnswer": 1,
+    "explanation": "He is also the second Dalit CJI of India. He was succeeded by Justice Surya Kant in November 2025.",
+    "date": "RRB GK 10",
+    "topic": "",
+    "subject": "General Knowledge"
+  },
+  {
+    "question": "Guru Shikhar, the highest peak of the Aravalli range, is located near:",
+    "options": [
+      "Ajmer",
+      "Udaipur",
+      "Jaipur",
+      "Mount Abu"
+    ],
+    "correctAnswer": 3,
+    "explanation": "It rises to about 1,722 m in Rajasthan. Mount Abu is the only hill station of the state.",
+    "date": "RRB GK 10",
+    "topic": "",
+    "subject": "General Knowledge"
+  },
+  {
+    "question": "The Cripps Mission came to India in which year?",
+    "options": [
+      "1946",
+      "1942",
+      "1919",
+      "1930"
+    ],
+    "correctAnswer": 1,
+    "explanation": "It offered dominion status after the war but was rejected by the Congress. It was followed by the Quit India Movement.",
+    "date": "RRB GK 10",
+    "topic": "",
+    "subject": "General Knowledge"
+  },
+  {
+    "question": "The 2025 Nobel Peace Prize was awarded to María Corina Machado of which country?",
+    "options": [
+      "Venezuela",
+      "Brazil",
+      "Argentina",
+      "Colombia"
+    ],
+    "correctAnswer": 0,
+    "explanation": "She was honoured for promoting democratic rights. The prize is awarded in Oslo.",
+    "date": "RRB GK 10",
+    "topic": "",
+    "subject": "General Knowledge"
+  },
+  {
+    "question": "Which Indian state has the largest number of national parks?",
+    "options": [
+      "Madhya Pradesh",
+      "Kerala",
+      "Maharashtra",
+      "Assam"
+    ],
+    "correctAnswer": 0,
+    "explanation": "The state is known as the tiger state. It has parks such as Kanha, Bandhavgarh and Pench.",
+    "date": "RRB GK 10",
+    "topic": "",
+    "subject": "General Knowledge"
+  },
+  {
+    "question": "Which Part of the Constitution deals with Panchayats?",
+    "options": [
+      "Part XIV",
+      "Part XI",
+      "Part IX",
+      "Part VI"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Part IX was added by the 73rd Amendment. It has Articles 243 to 243O.",
+    "date": "RRB GK 10",
+    "topic": "",
+    "subject": "General Knowledge"
+  },
+  {
+    "question": "Which state is the largest producer of coffee in India?",
+    "options": [
+      "Assam",
+      "Kerala",
+      "Tamil Nadu",
+      "Karnataka"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Karnataka grows about two-thirds of India's coffee, mainly in Kodagu. Arabica and Robusta are the two main types.",
+    "date": "RRB GK 10",
+    "topic": "",
+    "subject": "General Knowledge"
+  },
+  {
+    "question": "Garba is a traditional folk dance of which state?",
+    "options": [
+      "Assam",
+      "Punjab",
+      "Gujarat",
+      "Kerala"
+    ],
+    "correctAnswer": 2,
+    "explanation": "It is performed mostly during Navratri. Dancers move in circles around a lamp or an image of the goddess.",
+    "date": "RRB GK 10",
+    "topic": "",
+    "subject": "General Knowledge"
+  },
+  {
+    "question": "India and which Gulf country signed a Comprehensive Economic Partnership Agreement in December 2025 during PM Modi's visit?",
+    "options": [
+      "Qatar",
+      "Oman",
+      "Kuwait",
+      "Bahrain"
+    ],
+    "correctAnswer": 1,
+    "explanation": "The agreement was signed at Muscat. It covers trade in goods, services and investment.",
+    "date": "RRB GK 10",
+    "topic": "",
+    "subject": "General Knowledge"
+  },
+  {
+    "question": "Which part of the brain regulates body temperature, hunger and thirst?",
+    "options": [
+      "Cerebellum",
+      "Cerebrum",
+      "Hypothalamus",
+      "Medulla oblongata"
+    ],
+    "correctAnswer": 2,
+    "explanation": "It also controls the pituitary gland. The medulla controls breathing.",
+    "date": "RRB GK 10",
+    "topic": "",
+    "subject": "General Knowledge"
+  },
+  {
+    "question": "What was the theme of the International Day of Yoga 2025, whose national event was led by PM Modi at Visakhapatnam?",
+    "options": [
+      "Yoga for Well-being",
+      "Yoga for Humanity",
+      "Yoga for One Earth, One Health",
+      "Yoga at Home, Yoga with Family"
+    ],
+    "correctAnswer": 2,
+    "explanation": "It was observed on 21 June 2025 in Andhra Pradesh. The Day was first observed in 2015 after a UN resolution.",
+    "date": "RRB GK 10",
+    "topic": "",
+    "subject": "General Knowledge"
+  },
+  {
+    "question": "Which is the main ore of aluminium?",
+    "options": [
+      "Haematite",
+      "Cinnabar",
+      "Galena",
+      "Bauxite"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Bauxite is found in Odisha, Jharkhand and Gujarat. Aluminium is extracted from it by electrolysis.",
+    "date": "RRB GK 10",
+    "topic": "",
+    "subject": "General Knowledge"
+  },
+  {
+    "question": "Which metal is present at the centre of a chlorophyll molecule?",
+    "options": [
+      "Zinc",
+      "Iron",
+      "Magnesium",
+      "Copper"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Haemoglobin has iron instead. Magnesium is needed for the green colour of plants.",
+    "date": "RRB GK 10",
+    "topic": "",
+    "subject": "General Knowledge"
+  },
+  {
+    "question": "The Mission for Aatmanirbharta in Pulses, approved in October 2025, aims for self-sufficiency in:",
+    "options": [
+      "Cotton",
+      "Pulses",
+      "Fertilisers",
+      "Edible oils"
+    ],
+    "correctAnswer": 1,
+    "explanation": "It has an outlay of about ₹11,440 crore over six years. The Ministry of Agriculture and Farmers Welfare is its nodal ministry.",
+    "date": "RRB GK 10",
+    "topic": "",
+    "subject": "General Knowledge"
+  },
+  {
+    "question": "Who won the men's Ballon d'Or in 2025?",
+    "options": [
+      "Ousmane Dembélé",
+      "Raphinha",
+      "Lamine Yamal",
+      "Kylian Mbappé"
+    ],
+    "correctAnswer": 0,
+    "explanation": "The award was presented in Paris in September 2025. Aitana Bonmatí won the women's award.",
+    "date": "RRB GK 10",
+    "topic": "",
+    "subject": "General Knowledge"
+  },
+  {
+    "question": "Former hockey goalkeeper P. R. Sreejesh received which Padma award in 2025?",
+    "options": [
+      "Bharat Ratna",
+      "Padma Shri",
+      "Padma Vibhushan",
+      "Padma Bhushan"
+    ],
+    "correctAnswer": 3,
+    "explanation": "He is from Kerala and was a two-time Olympic bronze medallist. He later became coach of the junior Indian team.",
+    "date": "RRB GK 10",
+    "topic": "",
+    "subject": "General Knowledge"
+  },
+  {
+    "question": "The Ajanta Caves, famous for ancient Buddhist paintings, are in which state?",
+    "options": [
+      "Maharashtra",
+      "Odisha",
+      "Bihar",
+      "Madhya Pradesh"
+    ],
+    "correctAnswer": 0,
+    "explanation": "They are in the Aurangabad district. They are a UNESCO World Heritage Site.",
+    "date": "RRB GK 10",
+    "topic": "",
+    "subject": "General Knowledge"
+  },
+  {
+    "question": "A no-confidence motion against the Council of Ministers can be moved only in:",
+    "options": [
+      "Both Houses",
+      "Rajya Sabha",
+      "Lok Sabha",
+      "Supreme Court"
+    ],
+    "correctAnswer": 2,
+    "explanation": "The government must show it has the confidence of the Lok Sabha. If the motion is passed, the Council of Ministers must resign.",
+    "date": "RRB GK 10",
+    "topic": "",
+    "subject": "General Knowledge"
+  },
+  {
+    "question": "INS Tamal, commissioned in July 2025, is notable as the last major warship of the Indian Navy built where?",
+    "options": [
+      "Russia",
+      "India",
+      "France",
+      "Germany"
+    ],
+    "correctAnswer": 0,
+    "explanation": "It was built at Kaliningrad in Russia. Later warships are being built in India under the Make in India programme.",
+    "date": "RRB GK 10",
+    "topic": "",
+    "subject": "General Knowledge"
+  },
+  {
+    "question": "What was India's rank in the Global Innovation Index 2025 released by WIPO?",
+    "options": [
+      "38th",
+      "48th",
+      "29th",
+      "56th"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Switzerland topped the index. India has been among the top 40 economies in recent years.",
+    "date": "RRB GK 10",
+    "topic": "",
+    "subject": "General Knowledge"
+  },
+  {
+    "question": "Which keyboard shortcut is used to switch between open windows in Windows?",
+    "options": [
+      "Ctrl + Tab",
+      "Alt + Tab",
+      "Shift + Tab",
+      "Windows + L"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Holding Alt and pressing Tab shows all open windows. Windows + L locks the screen.",
+    "date": "RRB GK 10",
+    "topic": "",
+    "subject": "General Knowledge"
+  },
+  {
+    "question": "The Meenakshi Temple at Madurai in its present form was built mainly under which dynasty?",
+    "options": [
+      "Nayaks of Madurai",
+      "Cholas",
+      "Pallavas",
+      "Hoysalas"
+    ],
+    "correctAnswer": 0,
+    "explanation": "The temple has tall gopurams and the Hall of a Thousand Pillars. It is dedicated to Goddess Meenakshi.",
+    "date": "RRB GK 10",
+    "topic": "",
+    "subject": "General Knowledge"
+  },
+  {
+    "question": "The India–US joint military exercise Yudh Abhyas 2025 was held in which place?",
+    "options": [
+      "Texas",
+      "Hawaii",
+      "Rajasthan",
+      "Alaska"
+    ],
+    "correctAnswer": 3,
+    "explanation": "The exercise is held every year, alternately in India and the United States. It was held in September 2025.",
+    "date": "RRB GK 10",
+    "topic": "",
+    "subject": "General Knowledge"
+  },
+  {
+    "question": "The 2025 Nobel Prize in Physics, shared by John Clarke, Michel Devoret and John Martinis, was awarded for discoveries related to:",
+    "options": [
+      "Dark energy",
+      "Macroscopic quantum tunnelling in an electric circuit",
+      "Gravitational waves",
+      "The Higgs boson"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Their work paved the way for quantum computers. The prize is awarded by the Royal Swedish Academy of Sciences.",
+    "date": "RRB GK 10",
+    "topic": "",
+    "subject": "General Knowledge"
+  },
+  {
+    "question": "The Second Five-Year Plan of India was based on the model of:",
+    "options": [
+      "J. M. Keynes",
+      "Adam Smith",
+      "P. C. Mahalanobis",
+      "Harrod–Domar"
+    ],
+    "correctAnswer": 2,
+    "explanation": "It focused on heavy industries and public sector growth. It ran from 1956 to 1961.",
+    "date": "RRB GK 10",
+    "topic": "",
+    "subject": "General Knowledge"
+  },
+  {
+    "question": "Humayun's Tomb in Delhi was commissioned by:",
+    "options": [
+      "Jodha Bai",
+      "Nur Jahan",
+      "Hamida Banu Begum",
+      "Mumtaz Mahal"
+    ],
+    "correctAnswer": 2,
+    "explanation": "It is the first garden tomb on the Indian subcontinent. It is a UNESCO World Heritage Site.",
+    "date": "RRB GK 10",
+    "topic": "",
+    "subject": "General Knowledge"
+  },
+  {
+    "question": "Sambhar Lake, the largest inland salt lake of India, is in which state?",
+    "options": [
+      "Rajasthan",
+      "Madhya Pradesh",
+      "Gujarat",
+      "Haryana"
+    ],
+    "correctAnswer": 0,
+    "explanation": "It lies near Jaipur and is a Ramsar site. Salt is produced from its water.",
+    "date": "RRB GK 10",
+    "topic": "",
+    "subject": "General Knowledge"
+  },
+  {
+    "question": "PM Surya Ghar: Muft Bijli Yojana, run by the Ministry of New and Renewable Energy, aims to install rooftop solar in how many households?",
+    "options": [
+      "10 lakh",
+      "50 lakh",
+      "5 crore",
+      "1 crore"
+    ],
+    "correctAnswer": 3,
+    "explanation": "The scheme was launched in February 2024 and offers up to 300 units of free electricity a month. Households get a central subsidy for the installation.",
+    "date": "RRB GK 10",
+    "topic": "",
+    "subject": "General Knowledge"
+  },
+  {
+    "question": "Newton's third law of motion states that:",
+    "options": [
+      "A body stays at rest unless acted upon",
+      "Every action has an equal and opposite reaction",
+      "Energy cannot be created",
+      "Force equals mass times acceleration"
+    ],
+    "correctAnswer": 1,
+    "explanation": "A rocket moves forward because of this law. The other two options describe the second and first laws.",
+    "date": "RRB GK 10",
+    "topic": "",
+    "subject": "General Knowledge"
+  },
+  {
+    "question": "By the Treaty of Allahabad in 1765, the East India Company received the Diwani of Bengal from:",
+    "options": [
+      "Shuja-ud-Daula",
+      "Shah Alam II",
+      "Mir Qasim",
+      "Siraj-ud-Daulah"
+    ],
+    "correctAnswer": 1,
+    "explanation": "The treaty came after the Battle of Buxar. It gave the Company the right to collect revenue.",
+    "date": "RRB GK 10",
+    "topic": "",
+    "subject": "General Knowledge"
+  },
+  {
+    "question": "Who won the 2025 Formula One Drivers' Championship with McLaren?",
+    "options": [
+      "Lando Norris",
+      "Max Verstappen",
+      "Charles Leclerc",
+      "Oscar Piastri"
+    ],
+    "correctAnswer": 0,
+    "explanation": "He won the title at the final race in Abu Dhabi. It was his first world championship.",
+    "date": "RRB GK 10",
+    "topic": "",
+    "subject": "General Knowledge"
+  },
+  {
+    "question": "National income estimates in India are released by which body?",
+    "options": [
+      "SEBI",
+      "NITI Aayog",
+      "National Statistical Office under MoSPI",
+      "Finance Commission"
+    ],
+    "correctAnswer": 2,
+    "explanation": "The NSO releases quarterly and annual estimates of GDP. MoSPI stands for the Ministry of Statistics and Programme Implementation.",
+    "date": "RRB GK 10",
+    "topic": "",
+    "subject": "General Knowledge"
+  }
+]
