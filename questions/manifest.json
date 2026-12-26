@@ -30,5 +30,9 @@
   {
     "section": "CA 1",
     "file": "rrb_ntpc_mcq_set1.json"
+  },
+  {
+    "section": "CA 2",
+    "file": "rrb_ntpc_mcq_set2.json"
   }
 ]
