@@ -26,5 +26,9 @@
   {
     "section": "CA 1",
     "file": "rrb_ntpc_ca_set1_v2.json"
+  },
+  {
+    "section": "CA 1",
+    "file": "rrb_ntpc_mcq_set1.json"
   }
 ]
