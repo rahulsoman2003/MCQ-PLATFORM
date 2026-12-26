@@ -1,0 +1,702 @@
+[
+  {
+    "question": "India hosted the 18th BRICS Summit in September 2026 in which city?",
+    "options": [
+      "Jaipur",
+      "Rio de Janeiro",
+      "New Delhi",
+      "Kazan"
+    ],
+    "correctAnswer": 2,
+    "explanation": "India chaired BRICS in 2026.",
+    "date": "CA 1",
+    "topic": "",
+    "subject": "General Knowledge"
+  },
+  {
+    "question": "Ursula von der Leyen and ______ were the chief guests at India's Republic Day 2026.",
+    "options": [
+      "António Costa",
+      "Emmanuel Macron",
+      "Charles Michel",
+      "Josep Borrell"
+    ],
+    "correctAnswer": 0,
+    "explanation": "The two EU leaders attended.",
+    "date": "CA 1",
+    "topic": "",
+    "subject": "General Knowledge"
+  },
+  {
+    "question": "Which city hosted the India AI Impact Summit 2026?",
+    "options": [
+      "Bengaluru",
+      "New Delhi",
+      "Hyderabad",
+      "Mumbai"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Held at Bharat Mandapam.",
+    "date": "CA 1",
+    "topic": "",
+    "subject": "General Knowledge"
+  },
+  {
+    "question": "The 21st G20 Summit recently ended with the Doral Declaration. It was held in which city?",
+    "options": [
+      "New York",
+      "Johannesburg",
+      "London",
+      "Miami"
+    ],
+    "correctAnswer": 3,
+    "explanation": "It ended with the Doral Declaration.",
+    "date": "CA 1",
+    "topic": "",
+    "subject": "General Knowledge"
+  },
+  {
+    "question": "India and ______ recently elevated their ties to a Strategic Partnership during PM Modi's visit to Prague.",
+    "options": [
+      "Slovakia",
+      "Austria",
+      "Czech Republic",
+      "Poland"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Signed during PM Modi's visit.",
+    "date": "CA 1",
+    "topic": "",
+    "subject": "General Knowledge"
+  },
+  {
+    "question": "VB-G RAM G is the new rural employment law. 'G RAM G' stands for?",
+    "options": [
+      "Guaranteed Rural Action and Management",
+      "Gram Rozgar and Annadata Mission (Gramin)",
+      "Gramin Rojgar and Awas Mission",
+      "Guarantee for Rozgar and Ajeevika Mission (Gramin)"
+    ],
+    "correctAnswer": 3,
+    "explanation": "The full name is Viksit Bharat – Guarantee for Rozgar and Ajeevika Mission (Gramin).",
+    "date": "CA 1",
+    "topic": "",
+    "subject": "General Knowledge"
+  },
+  {
+    "question": "How many days of wage employment does the VB-G RAM G Act guarantee to a rural household?",
+    "options": [
+      "150 days",
+      "100 days",
+      "175 days",
+      "125 days"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Raised from 100 days.",
+    "date": "CA 1",
+    "topic": "",
+    "subject": "General Knowledge"
+  },
+  {
+    "question": "SHANTI Act, 2025 opens which sector to private participation?",
+    "options": [
+      "Insurance",
+      "Shipping",
+      "Nuclear energy",
+      "Telecom"
+    ],
+    "correctAnswer": 2,
+    "explanation": "It opens nuclear power to private participation.",
+    "date": "CA 1",
+    "topic": "",
+    "subject": "General Knowledge"
+  },
+  {
+    "question": "The Union Cabinet recently approved Sagarmala 2.0. It comes under which ministry?",
+    "options": [
+      "Ministry of Ports, Shipping and Waterways",
+      "Ministry of Road Transport and Highways",
+      "Ministry of Jal Shakti",
+      "Ministry of Commerce and Industry"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Outlay Rs 8,872.85 crore.",
+    "date": "CA 1",
+    "topic": "",
+    "subject": "General Knowledge"
+  },
+  {
+    "question": "NAVYA 2.0, a vocational training initiative for girls and young women, was launched in which city?",
+    "options": [
+      "Jaipur",
+      "Patna",
+      "Rishikesh",
+      "Haridwar"
+    ],
+    "correctAnswer": 3,
+    "explanation": "NAVYA 2.0 was launched in November 2026.",
+    "date": "CA 1",
+    "topic": "",
+    "subject": "General Knowledge"
+  },
+  {
+    "question": "What is the fiscal deficit target, as a percentage of GDP, in the Union Budget 2026-27?",
+    "options": [
+      "4.8%",
+      "4.4%",
+      "4.3%",
+      "3.9%"
+    ],
+    "correctAnswer": 2,
+    "explanation": "The 2025-26 revised figure was 4.4%.",
+    "date": "CA 1",
+    "topic": "",
+    "subject": "General Knowledge"
+  },
+  {
+    "question": "The Economic Survey 2025-26 projected FY27 real GDP growth in the range of ______.",
+    "options": [
+      "6.3% to 6.8%",
+      "6.8% to 7.2%",
+      "7.5% to 8.0%",
+      "6.0% to 6.5%"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Tabled on 29 January 2026.",
+    "date": "CA 1",
+    "topic": "",
+    "subject": "General Knowledge"
+  },
+  {
+    "question": "The RBI raised the repo rate to what level in December 2026?",
+    "options": [
+      "6.00%",
+      "6.50%",
+      "5.75%",
+      "5.50%"
+    ],
+    "correctAnswer": 0,
+    "explanation": "A 50 basis point hike.",
+    "date": "CA 1",
+    "topic": "",
+    "subject": "General Knowledge"
+  },
+  {
+    "question": "Name the first Railway PSU to get Maharatna status.",
+    "options": [
+      "RVNL",
+      "IRFC",
+      "HAL",
+      "IRCTC"
+    ],
+    "correctAnswer": 1,
+    "explanation": "First Railway PSU with the status.",
+    "date": "CA 1",
+    "topic": "",
+    "subject": "General Knowledge"
+  },
+  {
+    "question": "India's real GDP grew by ______ in the July-September quarter of FY 2026-27.",
+    "options": [
+      "8.6%",
+      "6.5%",
+      "7.2%",
+      "7.9%"
+    ],
+    "correctAnswer": 3,
+    "explanation": "MoSPI data of 30 November 2026.",
+    "date": "CA 1",
+    "topic": "",
+    "subject": "General Knowledge"
+  },
+  {
+    "question": "Who among the following has been awarded the Nobel Peace Prize 2026?",
+    "options": [
+      "António Guterres",
+      "María Corina Machado",
+      "Navi Pillay",
+      "Narges Mohammadi"
+    ],
+    "correctAnswer": 2,
+    "explanation": "South African jurist.",
+    "date": "CA 1",
+    "topic": "",
+    "subject": "General Knowledge"
+  },
+  {
+    "question": "Name the author who won the Booker Prize 2026 for 'The End of Everything'.",
+    "options": [
+      "David Szalay",
+      "Samantha Harvey",
+      "Paul Lynch",
+      "M. John Harrison"
+    ],
+    "correctAnswer": 3,
+    "explanation": "For 'The End of Everything'.",
+    "date": "CA 1",
+    "topic": "",
+    "subject": "General Knowledge"
+  },
+  {
+    "question": "Which film won the Best Picture award at the Oscars 2026?",
+    "options": [
+      "One Battle After Another",
+      "Anora",
+      "Sinners",
+      "Hamnet"
+    ],
+    "correctAnswer": 0,
+    "explanation": "98th Academy Awards.",
+    "date": "CA 1",
+    "topic": "",
+    "subject": "General Knowledge"
+  },
+  {
+    "question": "Who has been selected for the Indira Gandhi Peace Prize 2026?",
+    "options": [
+      "Ratan Tata",
+      "Sonam Wangchuk",
+      "Kailash Satyarthi",
+      "Azim Premji"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Announced in December 2026.",
+    "date": "CA 1",
+    "topic": "",
+    "subject": "General Knowledge"
+  },
+  {
+    "question": "Which state was named the Best State at the 7th National Water Awards?",
+    "options": [
+      "Odisha",
+      "Uttar Pradesh",
+      "Gujarat",
+      "Haryana"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Haryana was second.",
+    "date": "CA 1",
+    "topic": "",
+    "subject": "General Knowledge"
+  },
+  {
+    "question": "Who recently took over as the Chairman of DRDO?",
+    "options": [
+      "Dr G. Satheesh Reddy",
+      "Dr Jagannath Nayak",
+      "Dr V. Narayanan",
+      "Dr Samir V. Kamat"
+    ],
+    "correctAnswer": 1,
+    "explanation": "A missile scientist.",
+    "date": "CA 1",
+    "topic": "",
+    "subject": "General Knowledge"
+  },
+  {
+    "question": "Who has been appointed as the CEO of NITI Aayog in 2026?",
+    "options": [
+      "Anurag Jain",
+      "Ashok Kumar Lahiri",
+      "Amitabh Kant",
+      "B. V. R. Subrahmanyam"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Lahiri is Vice Chairperson.",
+    "date": "CA 1",
+    "topic": "",
+    "subject": "General Knowledge"
+  },
+  {
+    "question": "Name the person who has been named India's next Foreign Secretary.",
+    "options": [
+      "Pavan Kapoor",
+      "Vinay Kwatra",
+      "Arindam Bagchi",
+      "Vikram Misri"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Succeeds Vikram Misri.",
+    "date": "CA 1",
+    "topic": "",
+    "subject": "General Knowledge"
+  },
+  {
+    "question": "Olympic medallist shooter ______ was elected President of the Indian Olympic Association.",
+    "options": [
+      "P. T. Usha",
+      "Vijender Singh",
+      "Gagan Narang",
+      "Abhinav Bindra"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Succeeded P. T. Usha.",
+    "date": "CA 1",
+    "topic": "",
+    "subject": "General Knowledge"
+  },
+  {
+    "question": "Who has been appointed as the first Chairperson of the National Sports Tribunal?",
+    "options": [
+      "Justice Shalinder Kaur",
+      "Justice Ravi Ranjan",
+      "Justice L. Nageswara Rao",
+      "Devesh Chaturvedi"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Set up under the 2025 sports governance law.",
+    "date": "CA 1",
+    "topic": "",
+    "subject": "General Knowledge"
+  },
+  {
+    "question": "India defeated ______ in the final to win the Men's T20 World Cup 2026.",
+    "options": [
+      "New Zealand",
+      "Australia",
+      "South Africa",
+      "England"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Played in Ahmedabad.",
+    "date": "CA 1",
+    "topic": "",
+    "subject": "General Knowledge"
+  },
+  {
+    "question": "Which country won the FIFA World Cup 2026?",
+    "options": [
+      "Spain",
+      "France",
+      "Argentina",
+      "England"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Spain beat Argentina in the final.",
+    "date": "CA 1",
+    "topic": "",
+    "subject": "General Knowledge"
+  },
+  {
+    "question": "How many medals did India win at the Asian Games 2026?",
+    "options": [
+      "107",
+      "92",
+      "71",
+      "85"
+    ],
+    "correctAnswer": 3,
+    "explanation": "21 gold, 27 silver, 37 bronze.",
+    "date": "CA 1",
+    "topic": "",
+    "subject": "General Knowledge"
+  },
+  {
+    "question": "Who became the 19th World Chess Champion by defeating D. Gukesh?",
+    "options": [
+      "Javokhir Sindarov",
+      "R. Praggnanandhaa",
+      "Ding Liren",
+      "D. Gukesh"
+    ],
+    "correctAnswer": 0,
+    "explanation": "He beat Gukesh 7.5–5.5.",
+    "date": "CA 1",
+    "topic": "",
+    "subject": "General Knowledge"
+  },
+  {
+    "question": "Anuj Shrivatri, India's 100th chess Grandmaster, hails from which state?",
+    "options": [
+      "West Bengal",
+      "Tamil Nadu",
+      "Madhya Pradesh",
+      "Maharashtra"
+    ],
+    "correctAnswer": 2,
+    "explanation": "He is Madhya Pradesh's first Grandmaster.",
+    "date": "CA 1",
+    "topic": "",
+    "subject": "General Knowledge"
+  },
+  {
+    "question": "Who became the first woman to travel on a lunar mission, aboard Artemis II?",
+    "options": [
+      "Christina Koch",
+      "Anne McClain",
+      "Jessica Meir",
+      "Sunita Williams"
+    ],
+    "correctAnswer": 0,
+    "explanation": "One of four crew members.",
+    "date": "CA 1",
+    "topic": "",
+    "subject": "General Knowledge"
+  },
+  {
+    "question": "ISRO's LVM3-M6 rocket launched which satellite in December 2025?",
+    "options": [
+      "NISAR",
+      "BlueBird Block-2",
+      "CMS-03",
+      "EOS-09"
+    ],
+    "correctAnswer": 1,
+    "explanation": "A US communication satellite.",
+    "date": "CA 1",
+    "topic": "",
+    "subject": "General Knowledge"
+  },
+  {
+    "question": "Matsya-6000 is a human submersible developed under which mission?",
+    "options": [
+      "Chandrayaan",
+      "Shukrayaan",
+      "Samudrayaan",
+      "Gaganyaan"
+    ],
+    "correctAnswer": 2,
+    "explanation": "India's human submersible.",
+    "date": "CA 1",
+    "topic": "",
+    "subject": "General Knowledge"
+  },
+  {
+    "question": "ISRO recently tested a new Gaganyaan main parachute at ______ in Madhya Pradesh.",
+    "options": [
+      "Balasore",
+      "Sheopur",
+      "Pokhran",
+      "Chitradurga"
+    ],
+    "correctAnswer": 1,
+    "explanation": "In Madhya Pradesh.",
+    "date": "CA 1",
+    "topic": "",
+    "subject": "General Knowledge"
+  },
+  {
+    "question": "Which country became the 79th signatory of the Artemis Accords?",
+    "options": [
+      "Vietnam",
+      "Kazakhstan",
+      "Nepal",
+      "Egypt"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Signed in December 2026.",
+    "date": "CA 1",
+    "topic": "",
+    "subject": "General Knowledge"
+  },
+  {
+    "question": "The joint military exercise SURYAKIRAN is held between India and ______.",
+    "options": [
+      "Bhutan",
+      "Maldives",
+      "Sri Lanka",
+      "Nepal"
+    ],
+    "correctAnswer": 3,
+    "explanation": "20th edition held in 2026.",
+    "date": "CA 1",
+    "topic": "",
+    "subject": "General Knowledge"
+  },
+  {
+    "question": "The Indian Air Force has given what name to the HTT-40 basic trainer aircraft?",
+    "options": [
+      "Deepak",
+      "Kiran",
+      "Ankur",
+      "Tejas"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Inducted at Tambaram.",
+    "date": "CA 1",
+    "topic": "",
+    "subject": "General Knowledge"
+  },
+  {
+    "question": "Name the indigenous light tank recently airlifted to Leh by the IAF.",
+    "options": [
+      "Vikrant",
+      "Arjun",
+      "Zorawar",
+      "Bhishma"
+    ],
+    "correctAnswer": 2,
+    "explanation": "It was airlifted to Leh.",
+    "date": "CA 1",
+    "topic": "",
+    "subject": "General Knowledge"
+  },
+  {
+    "question": "'SHER' is the fully indigenous version of which assault rifle?",
+    "options": [
+      "INSAS",
+      "SIG-716",
+      "AK-203",
+      "Tavor"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Made at Amethi.",
+    "date": "CA 1",
+    "topic": "",
+    "subject": "General Knowledge"
+  },
+  {
+    "question": "India's first Military Drone Technology Hub has been launched at which institute?",
+    "options": [
+      "IIT Madras",
+      "IIT Delhi",
+      "IISc Bengaluru",
+      "IIT Kanpur"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Launched in December 2026.",
+    "date": "CA 1",
+    "topic": "",
+    "subject": "General Knowledge"
+  },
+  {
+    "question": "What is India's rank in the UNDP Human Development Report 2026?",
+    "options": [
+      "134th",
+      "119th",
+      "127th",
+      "130th"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Out of 193; high human development category.",
+    "date": "CA 1",
+    "topic": "",
+    "subject": "General Knowledge"
+  },
+  {
+    "question": "India ranked ______ in the Lowy Institute's Asia Power Index 2026.",
+    "options": [
+      "5th",
+      "3rd",
+      "2nd",
+      "4th"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Behind the US and China.",
+    "date": "CA 1",
+    "topic": "",
+    "subject": "General Knowledge"
+  },
+  {
+    "question": "Which city topped the Super Swachh League in Swachh Survekshan 2025-26?",
+    "options": [
+      "Surat",
+      "Indore",
+      "Vijayawada",
+      "Navi Mumbai"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Surat was second.",
+    "date": "CA 1",
+    "topic": "",
+    "subject": "General Knowledge"
+  },
+  {
+    "question": "Which district became India's first e-waste-free district?",
+    "options": [
+      "Wayanad",
+      "Mysuru",
+      "Indore",
+      "Kottayam"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Declared in November 2026.",
+    "date": "CA 1",
+    "topic": "",
+    "subject": "General Knowledge"
+  },
+  {
+    "question": "Lonar Lake crater, recently named a geological heritage site, is located in which state?",
+    "options": [
+      "Rajasthan",
+      "Maharashtra",
+      "Meghalaya",
+      "Karnataka"
+    ],
+    "correctAnswer": 1,
+    "explanation": "In Buldhana district.",
+    "date": "CA 1",
+    "topic": "",
+    "subject": "General Knowledge"
+  },
+  {
+    "question": "Which festival of India was inscribed on UNESCO's Intangible Cultural Heritage list in December 2025?",
+    "options": [
+      "Deepavali",
+      "Navratri",
+      "Holi",
+      "Chhath Puja"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Inscribed at the New Delhi session.",
+    "date": "CA 1",
+    "topic": "",
+    "subject": "General Knowledge"
+  },
+  {
+    "question": "What was the theme of World AIDS Day 2026?",
+    "options": [
+      "Let Communities Lead",
+      "Ending AIDS Starts with Access",
+      "Take the Rights Path",
+      "Equalize"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Observed on 1 December.",
+    "date": "CA 1",
+    "topic": "",
+    "subject": "General Knowledge"
+  },
+  {
+    "question": "Who is the author of the book 'Shattered Lands'?",
+    "options": [
+      "Anita Anand",
+      "Sam Dalrymple",
+      "William Dalrymple",
+      "Ramachandra Guha"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Won the Kamaladevi Chattopadhyay NIF Prize.",
+    "date": "CA 1",
+    "topic": "",
+    "subject": "General Knowledge"
+  },
+  {
+    "question": "Which country became the 116th member of the International Solar Alliance?",
+    "options": [
+      "Fiji",
+      "Jamaica",
+      "Nepal",
+      "The Bahamas"
+    ],
+    "correctAnswer": 3,
+    "explanation": "ISA is headquartered at Gurugram.",
+    "date": "CA 1",
+    "topic": "",
+    "subject": "General Knowledge"
+  },
+  {
+    "question": "WHO has recently certified which of India's neighbours as malaria-free?",
+    "options": [
+      "Bhutan",
+      "Thailand",
+      "Nepal",
+      "Bangladesh"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Fourth in WHO South-East Asia Region.",
+    "date": "CA 1",
+    "topic": "",
+    "subject": "General Knowledge"
+  }
+]
