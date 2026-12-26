@@ -1,0 +1,702 @@
+[
+  {
+    "question": "COP31, the UN climate conference of 2026, was held in which city?",
+    "options": [
+      "Baku",
+      "Antalya",
+      "Adelaide",
+      "Belem"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Hosted by Türkiye.",
+    "date": "CA 2",
+    "topic": "",
+    "subject": "General Knowledge"
+  },
+  {
+    "question": "The India-EU Free Trade Agreement was signed in December 2026 in ______.",
+    "options": [
+      "Brussels",
+      "Luxembourg",
+      "New Delhi",
+      "Strasbourg"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Talks had concluded in January 2026.",
+    "date": "CA 2",
+    "topic": "",
+    "subject": "General Knowledge"
+  },
+  {
+    "question": "India recently handed over the BRICS chairship for 2027 to which country?",
+    "options": [
+      "Indonesia",
+      "China",
+      "South Africa",
+      "Brazil"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Handover at the Jaipur Sherpa meeting.",
+    "date": "CA 2",
+    "topic": "",
+    "subject": "General Knowledge"
+  },
+  {
+    "question": "Name the country whose President will be the chief guest at Republic Day 2027.",
+    "options": [
+      "Nepal",
+      "Sri Lanka",
+      "Japan",
+      "France"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Anura Kumara Dissanayake.",
+    "date": "CA 2",
+    "topic": "",
+    "subject": "General Knowledge"
+  },
+  {
+    "question": "The 28th Commonwealth Heads of Government Meeting was hosted by which country?",
+    "options": [
+      "Rwanda",
+      "Antigua and Barbuda",
+      "Samoa",
+      "Malta"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Held in St. John's.",
+    "date": "CA 2",
+    "topic": "",
+    "subject": "General Knowledge"
+  },
+  {
+    "question": "The VISTAR scheme recently approved by the Cabinet aims to modernise India's ______ system.",
+    "options": [
+      "Statistical",
+      "Power transmission",
+      "Policing",
+      "Postal"
+    ],
+    "correctAnswer": 0,
+    "explanation": "A MoSPI scheme.",
+    "date": "CA 2",
+    "topic": "",
+    "subject": "General Knowledge"
+  },
+  {
+    "question": "Stand-Up India Scheme has been extended till which year?",
+    "options": [
+      "2028",
+      "2035",
+      "2030",
+      "2031"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Covers women, SC and ST entrepreneurs.",
+    "date": "CA 2",
+    "topic": "",
+    "subject": "General Knowledge"
+  },
+  {
+    "question": "Vayo Samman Rashtriya Abhiyan is meant for which section of society?",
+    "options": [
+      "Transgender persons",
+      "Construction workers",
+      "Senior citizens",
+      "Children"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Launched under Atal Vayo Abhyuday Yojana.",
+    "date": "CA 2",
+    "topic": "",
+    "subject": "General Knowledge"
+  },
+  {
+    "question": "Atal Pension Yojana recently crossed how many crore enrolments?",
+    "options": [
+      "15 crore",
+      "5 crore",
+      "10 crore",
+      "20 crore"
+    ],
+    "correctAnswer": 2,
+    "explanation": "It was launched in May 2015.",
+    "date": "CA 2",
+    "topic": "",
+    "subject": "General Knowledge"
+  },
+  {
+    "question": "B.E.T.I., a campaign launched by the Skill Development Ministry, stands for?",
+    "options": [
+      "Boosting Employment Through Internship",
+      "Building Employability Through Inclusion",
+      "Bharat Employment and Training Initiative",
+      "Building Education Through Innovation"
+    ],
+    "correctAnswer": 1,
+    "explanation": "A campaign to raise women's participation in skilling and jobs.",
+    "date": "CA 2",
+    "topic": "",
+    "subject": "General Knowledge"
+  },
+  {
+    "question": "The Union Budget 2026-27 announced capital expenditure of about Rs ______ lakh crore.",
+    "options": [
+      "12.2",
+      "10.2",
+      "11.2",
+      "15.5"
+    ],
+    "correctAnswer": 0,
+    "explanation": "About 3.1% of GDP.",
+    "date": "CA 2",
+    "topic": "",
+    "subject": "General Knowledge"
+  },
+  {
+    "question": "CPI retail inflation stood at what level in November 2026?",
+    "options": [
+      "7.04%",
+      "4.25%",
+      "5.54%",
+      "6.17%"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Above the 6% upper limit.",
+    "date": "CA 2",
+    "topic": "",
+    "subject": "General Knowledge"
+  },
+  {
+    "question": "Name the three banks on the RBI's 2026 list of Domestic Systemically Important Banks.",
+    "options": [
+      "HDFC Bank, Axis Bank and Kotak",
+      "SBI, HDFC Bank and ICICI Bank",
+      "SBI, Bank of Baroda and ICICI Bank",
+      "SBI, PNB and Axis Bank"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Domestic systemically important banks.",
+    "date": "CA 2",
+    "topic": "",
+    "subject": "General Knowledge"
+  },
+  {
+    "question": "India recently concluded CEPA negotiations with which North American country?",
+    "options": [
+      "Canada",
+      "Mexico",
+      "Israel",
+      "Chile"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Signing is targeted for 2027.",
+    "date": "CA 2",
+    "topic": "",
+    "subject": "General Knowledge"
+  },
+  {
+    "question": "The RBI cut the repo rate to what level in December 2025?",
+    "options": [
+      "5.75%",
+      "5.50%",
+      "5.25%",
+      "6.00%"
+    ],
+    "correctAnswer": 2,
+    "explanation": "A 25 basis point cut.",
+    "date": "CA 2",
+    "topic": "",
+    "subject": "General Knowledge"
+  },
+  {
+    "question": "The 2026 Nobel Prize in Literature was awarded to which Canadian writer?",
+    "options": [
+      "Can Xue",
+      "Anne Carson",
+      "Han Kang",
+      "Salman Rushdie"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Canadian poet and writer.",
+    "date": "CA 2",
+    "topic": "",
+    "subject": "General Knowledge"
+  },
+  {
+    "question": "Francis Halzen, winner of the 2026 Nobel Prize in Physics, is associated with which neutrino observatory?",
+    "options": [
+      "Super-Kamiokande",
+      "IceCube",
+      "SNOLAB",
+      "KM3NeT"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Discovery of high-energy cosmic neutrinos.",
+    "date": "CA 2",
+    "topic": "",
+    "subject": "General Knowledge"
+  },
+  {
+    "question": "The 2026 Nobel Prize in Medicine was given for discoveries leading to which technique?",
+    "options": [
+      "Optogenetics",
+      "Immune tolerance",
+      "microRNA",
+      "mRNA vaccines"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Deisseroth, Hegemann and Nagel.",
+    "date": "CA 2",
+    "topic": "",
+    "subject": "General Knowledge"
+  },
+  {
+    "question": "Who among the following received the first Bharat Ratna Dr Bhupen Hazarika Award?",
+    "options": [
+      "Usha Mangeshkar",
+      "K. S. Chithra",
+      "Zubeen Garg",
+      "Asha Bhosle"
+    ],
+    "correctAnswer": 0,
+    "explanation": "An award instituted by Assam.",
+    "date": "CA 2",
+    "topic": "",
+    "subject": "General Knowledge"
+  },
+  {
+    "question": "Which film won the Golden Peacock at the 57th IFFI held in Goa?",
+    "options": [
+      "Gugu's World",
+      "Aquí",
+      "Angh",
+      "Fatherland"
+    ],
+    "correctAnswer": 1,
+    "explanation": "'Aquí', directed by Tiago Guedes.",
+    "date": "CA 2",
+    "topic": "",
+    "subject": "General Knowledge"
+  },
+  {
+    "question": "Who was elected President of Hockey India in December 2026?",
+    "options": [
+      "Bhola Nath Singh",
+      "Dr R. P. Singh",
+      "Dilip Tirkey",
+      "Dhanraj Pillay"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Term 2026–2030.",
+    "date": "CA 2",
+    "topic": "",
+    "subject": "General Knowledge"
+  },
+  {
+    "question": "Who took charge as the Chairperson of the Insolvency and Bankruptcy Board of India?",
+    "options": [
+      "Ravi Mital",
+      "M. S. Sahoo",
+      "Ashok Bhushan",
+      "Rahul Madan"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Succeeded Ravi Mital.",
+    "date": "CA 2",
+    "topic": "",
+    "subject": "General Knowledge"
+  },
+  {
+    "question": "Former Supreme Court judge ______ took charge as NCLAT Chairperson.",
+    "options": [
+      "Justice Ravi Ranjan",
+      "Justice Rajesh Bindal",
+      "Justice Ashok Bhushan",
+      "Justice Hima Kohli"
+    ],
+    "correctAnswer": 1,
+    "explanation": "A former Supreme Court judge.",
+    "date": "CA 2",
+    "topic": "",
+    "subject": "General Knowledge"
+  },
+  {
+    "question": "Name the Indian economist appointed as Chief Economist of the Asian Development Bank.",
+    "options": [
+      "Karthik Muralidharan",
+      "Albert Park",
+      "Gita Gopinath",
+      "Abhijit Banerjee"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Takes office in July 2027.",
+    "date": "CA 2",
+    "topic": "",
+    "subject": "General Knowledge"
+  },
+  {
+    "question": "Who was elected unopposed as President of the All India Football Federation?",
+    "options": [
+      "Bhaichung Bhutia",
+      "Subrata Dutta",
+      "Kalyan Chaubey",
+      "Praful Patel"
+    ],
+    "correctAnswer": 3,
+    "explanation": "He also held the post from 2009 to 2022.",
+    "date": "CA 2",
+    "topic": "",
+    "subject": "General Knowledge"
+  },
+  {
+    "question": "India finished at which position in the Commonwealth Games 2026 held in Glasgow?",
+    "options": [
+      "Third",
+      "Fourth",
+      "Second",
+      "Sixth"
+    ],
+    "correctAnswer": 1,
+    "explanation": "39 medals including 13 gold.",
+    "date": "CA 2",
+    "topic": "",
+    "subject": "General Knowledge"
+  },
+  {
+    "question": "Which team won the Syed Mushtaq Ali Trophy 2026-27?",
+    "options": [
+      "Baroda",
+      "Andhra",
+      "Tamil Nadu",
+      "Mumbai"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Final at Nagpur.",
+    "date": "CA 2",
+    "topic": "",
+    "subject": "General Knowledge"
+  },
+  {
+    "question": "Name the youngest Formula One world champion, who won the title in 2026.",
+    "options": [
+      "George Russell",
+      "Oscar Piastri",
+      "Kimi Antonelli",
+      "Max Verstappen"
+    ],
+    "correctAnswer": 2,
+    "explanation": "At 20 years of age.",
+    "date": "CA 2",
+    "topic": "",
+    "subject": "General Knowledge"
+  },
+  {
+    "question": "Which Indian city will host the 2030 Commonwealth Games?",
+    "options": [
+      "New Delhi",
+      "Hyderabad",
+      "Ahmedabad",
+      "Bhubaneswar"
+    ],
+    "correctAnswer": 2,
+    "explanation": "The centenary edition.",
+    "date": "CA 2",
+    "topic": "",
+    "subject": "General Knowledge"
+  },
+  {
+    "question": "Which state topped the 8th Khelo India Youth Games?",
+    "options": [
+      "Haryana",
+      "Tamil Nadu",
+      "Rajasthan",
+      "Maharashtra"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Hosted by Telangana.",
+    "date": "CA 2",
+    "topic": "",
+    "subject": "General Knowledge"
+  },
+  {
+    "question": "The Artemis II crewed lunar flyby was launched in which month of 2026?",
+    "options": [
+      "July",
+      "January",
+      "October",
+      "April"
+    ],
+    "correctAnswer": 3,
+    "explanation": "First crewed Moon flight since 1972.",
+    "date": "CA 2",
+    "topic": "",
+    "subject": "General Knowledge"
+  },
+  {
+    "question": "NVS-03, which recently became operational, is part of which navigation system?",
+    "options": [
+      "NavIC",
+      "INSAT-weather",
+      "GAGAN",
+      "RISAT"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Indian navigation satellites.",
+    "date": "CA 2",
+    "topic": "",
+    "subject": "General Knowledge"
+  },
+  {
+    "question": "India's first LED dome planetarium, COSMOS, was opened in which city?",
+    "options": [
+      "Mysuru",
+      "Kochi",
+      "Pune",
+      "Lucknow"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Opened in November 2026.",
+    "date": "CA 2",
+    "topic": "",
+    "subject": "General Knowledge"
+  },
+  {
+    "question": "RAPP-8, which recently attained first criticality, is located in which state?",
+    "options": [
+      "Maharashtra",
+      "Gujarat",
+      "Rajasthan",
+      "Tamil Nadu"
+    ],
+    "correctAnswer": 2,
+    "explanation": "RAPP-8 is at Rawatbhata.",
+    "date": "CA 2",
+    "topic": "",
+    "subject": "General Knowledge"
+  },
+  {
+    "question": "BepiColombo, a joint European-Japanese probe, entered orbit around which planet?",
+    "options": [
+      "Jupiter",
+      "Mars",
+      "Venus",
+      "Mercury"
+    ],
+    "correctAnswer": 3,
+    "explanation": "An ESA–JAXA mission.",
+    "date": "CA 2",
+    "topic": "",
+    "subject": "General Knowledge"
+  },
+  {
+    "question": "The multilateral naval exercise Malabar 2026 concluded in which country?",
+    "options": [
+      "Australia",
+      "India",
+      "Japan",
+      "United States"
+    ],
+    "correctAnswer": 2,
+    "explanation": "It concluded at Yokosuka.",
+    "date": "CA 2",
+    "topic": "",
+    "subject": "General Knowledge"
+  },
+  {
+    "question": "Exercise Mitra Shakti is conducted between India and ______.",
+    "options": [
+      "Oman",
+      "Mongolia",
+      "Thailand",
+      "Sri Lanka"
+    ],
+    "correctAnswer": 3,
+    "explanation": "12th edition held in 2026.",
+    "date": "CA 2",
+    "topic": "",
+    "subject": "General Knowledge"
+  },
+  {
+    "question": "The India-Malaysia joint army exercise is known as ______.",
+    "options": [
+      "Shakti",
+      "Maitree",
+      "Harimau Shakti",
+      "Garuda Shakti"
+    ],
+    "correctAnswer": 2,
+    "explanation": "It was held at Ipoh in 2026.",
+    "date": "CA 2",
+    "topic": "",
+    "subject": "General Knowledge"
+  },
+  {
+    "question": "Vindhyagiri, recently delivered to the Indian Navy, belongs to which project?",
+    "options": [
+      "Project 75",
+      "Project 17A",
+      "Project 28",
+      "Project 15B"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Built by GRSE.",
+    "date": "CA 2",
+    "topic": "",
+    "subject": "General Knowledge"
+  },
+  {
+    "question": "Name the last Adamya-class Fast Patrol Vessel commissioned by the Indian Coast Guard.",
+    "options": [
+      "ICGS Samudra Prachet",
+      "INS Amini",
+      "ICGS Aparajit",
+      "INS Surat"
+    ],
+    "correctAnswer": 2,
+    "explanation": "A Coast Guard vessel.",
+    "date": "CA 2",
+    "topic": "",
+    "subject": "General Knowledge"
+  },
+  {
+    "question": "India's rank in the Climate Change Performance Index 2027 is ______.",
+    "options": [
+      "10th",
+      "41st",
+      "28th",
+      "23rd"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Down five places.",
+    "date": "CA 2",
+    "topic": "",
+    "subject": "General Knowledge"
+  },
+  {
+    "question": "India ranked 176th out of 177 countries in which index released in 2026?",
+    "options": [
+      "Environmental Performance Index",
+      "Human Development Index",
+      "Climate Change Performance Index",
+      "Climate Risk Index"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Estonia topped the index.",
+    "date": "CA 2",
+    "topic": "",
+    "subject": "General Knowledge"
+  },
+  {
+    "question": "Which Indian institute ranked highest in the QS Asia University Rankings 2027?",
+    "options": [
+      "IISc Bengaluru",
+      "IIT Madras",
+      "IIT Bombay",
+      "IIT Delhi"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Ranked 66th.",
+    "date": "CA 2",
+    "topic": "",
+    "subject": "General Knowledge"
+  },
+  {
+    "question": "Ramgarh Vishdhari Tiger Reserve is located in which state?",
+    "options": [
+      "Madhya Pradesh",
+      "Chhattisgarh",
+      "Gujarat",
+      "Rajasthan"
+    ],
+    "correctAnswer": 3,
+    "explanation": "In Bundi district.",
+    "date": "CA 2",
+    "topic": "",
+    "subject": "General Knowledge"
+  },
+  {
+    "question": "The BBNJ Agreement, which India approved for ratification, is popularly known as the ______.",
+    "options": [
+      "High Seas Treaty",
+      "Polar Code",
+      "Kunming Pact",
+      "Plastics Treaty"
+    ],
+    "correctAnswer": 0,
+    "explanation": "It protects marine biodiversity.",
+    "date": "CA 2",
+    "topic": "",
+    "subject": "General Knowledge"
+  },
+  {
+    "question": "Which traditional art became India's 17th element on UNESCO's Intangible Heritage list?",
+    "options": [
+      "Garba",
+      "Durga Puja",
+      "Henna",
+      "Chhath Puja"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Joint nomination, December 2026.",
+    "date": "CA 2",
+    "topic": "",
+    "subject": "General Knowledge"
+  },
+  {
+    "question": "Who is the author of the book 'Karunanayak Ram'?",
+    "options": [
+      "Kailash Satyarthi",
+      "Devdutt Pattanaik",
+      "Amish Tripathi",
+      "Shashi Tharoor"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Launched in November 2026.",
+    "date": "CA 2",
+    "topic": "",
+    "subject": "General Knowledge"
+  },
+  {
+    "question": "Janjatiya Gaurav Diwas is observed on which date?",
+    "options": [
+      "9 August",
+      "31 October",
+      "15 November",
+      "26 November"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Birth anniversary of Birsa Munda.",
+    "date": "CA 2",
+    "topic": "",
+    "subject": "General Knowledge"
+  },
+  {
+    "question": "National Mathematics Day marks the birth anniversary of which mathematician?",
+    "options": [
+      "C. R. Rao",
+      "Shakuntala Devi",
+      "Aryabhata",
+      "Srinivasa Ramanujan"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Observed on 22 December.",
+    "date": "CA 2",
+    "topic": "",
+    "subject": "General Knowledge"
+  },
+  {
+    "question": "India will host the ITU Plenipotentiary Conference in which year?",
+    "options": [
+      "2032",
+      "2028",
+      "2027",
+      "2030"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Accepted at Doha.",
+    "date": "CA 2",
+    "topic": "",
+    "subject": "General Knowledge"
+  }
+]
