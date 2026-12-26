@@ -22,5 +22,9 @@
   {
     "section": "RRB GK 10",
     "file": "rrb_ga_set_10.json"
+  },
+  {
+    "section": "CA 1",
+    "file": "rrb_ntpc_ca_set1_v2.json"
   }
 ]
