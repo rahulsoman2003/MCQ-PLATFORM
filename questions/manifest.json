@@ -38,5 +38,9 @@
   {
     "section": "CA 3",
     "file": "rrb_ntpc_new_set1.json"
+  },
+  {
+    "section": "CA 4",
+    "file": "rrb_ntpc_new_set2.json"
   }
 ]
