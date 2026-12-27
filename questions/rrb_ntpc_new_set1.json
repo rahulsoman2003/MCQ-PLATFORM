@@ -1,0 +1,702 @@
+[
+  {
+    "question": "What was the theme focus of India's BRICS chairship in 2026?",
+    "options": [
+      "One Earth, One Family, One Future",
+      "Strengthening Global South Cooperation",
+      "Fostering BRICS Partnership for Mutually Accelerated Growth",
+      "Building for Resilience, Innovation, Cooperation and Sustainability"
+    ],
+    "correctAnswer": 3,
+    "explanation": "India chaired BRICS in 2026.",
+    "date": "CA 3",
+    "topic": "",
+    "subject": "General Knowledge"
+  },
+  {
+    "question": "India and which country concluded FTA negotiations in December 2025?",
+    "options": [
+      "Peru",
+      "Canada",
+      "New Zealand",
+      "Australia"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Announced on 22 December 2025.",
+    "date": "CA 3",
+    "topic": "",
+    "subject": "General Knowledge"
+  },
+  {
+    "question": "The G7 Summit 2026 was hosted by France at:",
+    "options": [
+      "Biarritz",
+      "Evian",
+      "Nice",
+      "Lyon"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Held in June 2026.",
+    "date": "CA 3",
+    "topic": "",
+    "subject": "General Knowledge"
+  },
+  {
+    "question": "The NATO Summit 2026 was held in which city?",
+    "options": [
+      "Brussels",
+      "Ankara",
+      "Vilnius",
+      "The Hague"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Hosted by Türkiye.",
+    "date": "CA 3",
+    "topic": "",
+    "subject": "General Knowledge"
+  },
+  {
+    "question": "Which strategic waterway was at the centre of the energy crisis after the 2026 Iran conflict began?",
+    "options": [
+      "Strait of Hormuz",
+      "Strait of Gibraltar",
+      "Bosphorus Strait",
+      "Strait of Malacca"
+    ],
+    "correctAnswer": 0,
+    "explanation": "A key route for oil and gas.",
+    "date": "CA 3",
+    "topic": "",
+    "subject": "General Knowledge"
+  },
+  {
+    "question": "What is the Centre-State funding ratio for most States under the VB-G RAM G Act?",
+    "options": [
+      "50:50",
+      "90:10",
+      "60:40",
+      "75:25"
+    ],
+    "correctAnswer": 2,
+    "explanation": "North-eastern and Himalayan States get 90:10.",
+    "date": "CA 3",
+    "topic": "",
+    "subject": "General Knowledge"
+  },
+  {
+    "question": "Which Budget 2026-27 scheme aims to make India a biopharma manufacturing hub?",
+    "options": [
+      "Ayushman Bio Mission",
+      "Jan Aushadhi 2.0",
+      "Biopharma SHAKTI",
+      "BioE3 Yojana"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Outlay of Rs 10,000 crore.",
+    "date": "CA 3",
+    "topic": "",
+    "subject": "General Knowledge"
+  },
+  {
+    "question": "SHE-Marts, announced in Budget 2026-27, are meant for:",
+    "options": [
+      "Ex-servicemen",
+      "Tribal artisans",
+      "Women-led enterprises",
+      "Fishermen cooperatives"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Community-owned retail outlets.",
+    "date": "CA 3",
+    "topic": "",
+    "subject": "General Knowledge"
+  },
+  {
+    "question": "The AI-based farm advisory tool announced in Budget 2026-27 is called:",
+    "options": [
+      "Bharat-VISTAAR",
+      "Kisan Mitra",
+      "Krishi Sakhi",
+      "AgriGPT"
+    ],
+    "correctAnswer": 0,
+    "explanation": "A multilingual tool.",
+    "date": "CA 3",
+    "topic": "",
+    "subject": "General Knowledge"
+  },
+  {
+    "question": "The Mahatma Gandhi Gram Swaraj initiative of Budget 2026-27 mainly supports:",
+    "options": [
+      "Rural roads",
+      "Drinking water",
+      "Khadi and handloom",
+      "Panchayat buildings"
+    ],
+    "correctAnswer": 2,
+    "explanation": "It also covers handicrafts.",
+    "date": "CA 3",
+    "topic": "",
+    "subject": "General Knowledge"
+  },
+  {
+    "question": "The Income-tax Act, 2025 came into force on:",
+    "options": [
+      "1 July 2026",
+      "1 April 2026",
+      "1 April 2025",
+      "1 January 2026"
+    ],
+    "correctAnswer": 1,
+    "explanation": "It replaced the 1961 Act.",
+    "date": "CA 3",
+    "topic": "",
+    "subject": "General Knowledge"
+  },
+  {
+    "question": "The States' share in the divisible tax pool under the 16th Finance Commission is:",
+    "options": [
+      "45%",
+      "41%",
+      "32%",
+      "42%"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Kept unchanged.",
+    "date": "CA 3",
+    "topic": "",
+    "subject": "General Knowledge"
+  },
+  {
+    "question": "The new base year of India's GDP series released in 2026 is:",
+    "options": [
+      "2020-21",
+      "2022-23",
+      "2017-18",
+      "2011-12"
+    ],
+    "correctAnswer": 1,
+    "explanation": "It replaced 2011-12.",
+    "date": "CA 3",
+    "topic": "",
+    "subject": "General Knowledge"
+  },
+  {
+    "question": "The defence allocation in Union Budget 2026-27 was about:",
+    "options": [
+      "Rs 9.50 lakh crore",
+      "Rs 6.81 lakh crore",
+      "Rs 6.21 lakh crore",
+      "Rs 7.85 lakh crore"
+    ],
+    "correctAnswer": 3,
+    "explanation": "About 15% higher than the previous budget estimate.",
+    "date": "CA 3",
+    "topic": "",
+    "subject": "General Knowledge"
+  },
+  {
+    "question": "Who presented the Union Budget 2026-27?",
+    "options": [
+      "Ashwini Vaishnaw",
+      "Piyush Goyal",
+      "Pankaj Chaudhary",
+      "Nirmala Sitharaman"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Her ninth consecutive Budget.",
+    "date": "CA 3",
+    "topic": "",
+    "subject": "General Knowledge"
+  },
+  {
+    "question": "How many Padma Awards were approved for 2026?",
+    "options": [
+      "139",
+      "106",
+      "119",
+      "131"
+    ],
+    "correctAnswer": 3,
+    "explanation": "5 Vibhushan, 13 Bhushan and 113 Shri.",
+    "date": "CA 3",
+    "topic": "",
+    "subject": "General Knowledge"
+  },
+  {
+    "question": "Which former Kerala Chief Minister received the Padma Vibhushan 2026 posthumously?",
+    "options": [
+      "Oommen Chandy",
+      "V. S. Achuthanandan",
+      "E. K. Nayanar",
+      "K. Karunakaran"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Under public affairs.",
+    "date": "CA 3",
+    "topic": "",
+    "subject": "General Knowledge"
+  },
+  {
+    "question": "Which book won the International Booker Prize 2026?",
+    "options": [
+      "Taiwan Travelogue",
+      "Kairos",
+      "Heart Lamp",
+      "Time Shelter"
+    ],
+    "correctAnswer": 0,
+    "explanation": "By Yang Shuang-zi, translated by Lin King.",
+    "date": "CA 3",
+    "topic": "",
+    "subject": "General Knowledge"
+  },
+  {
+    "question": "The Pritzker Architecture Prize 2026 went to:",
+    "options": [
+      "David Chipperfield",
+      "Liu Jiakun",
+      "Smiljan Radić",
+      "Riken Yamamoto"
+    ],
+    "correctAnswer": 2,
+    "explanation": "A Chilean architect.",
+    "date": "CA 3",
+    "topic": "",
+    "subject": "General Knowledge"
+  },
+  {
+    "question": "Who won Best Actor at the 98th Academy Awards?",
+    "options": [
+      "Leonardo DiCaprio",
+      "Timothée Chalamet",
+      "Ethan Hawke",
+      "Michael B. Jordan"
+    ],
+    "correctAnswer": 3,
+    "explanation": "For 'Sinners'.",
+    "date": "CA 3",
+    "topic": "",
+    "subject": "General Knowledge"
+  },
+  {
+    "question": "Who was re-elected Deputy Chairman of the Rajya Sabha in April 2026?",
+    "options": [
+      "Harivansh",
+      "P. Wilson",
+      "Sudhanshu Trivedi",
+      "Tiruchi Siva"
+    ],
+    "correctAnswer": 0,
+    "explanation": "His third term in the post.",
+    "date": "CA 3",
+    "topic": "",
+    "subject": "General Knowledge"
+  },
+  {
+    "question": "Who took office as Chairman of the US Federal Reserve in 2026?",
+    "options": [
+      "Christopher Waller",
+      "Kevin Hassett",
+      "Kevin Warsh",
+      "Jerome Powell"
+    ],
+    "correctAnswer": 2,
+    "explanation": "He succeeded Jerome Powell.",
+    "date": "CA 3",
+    "topic": "",
+    "subject": "General Knowledge"
+  },
+  {
+    "question": "Who became Prime Minister of Hungary after the 2026 election?",
+    "options": [
+      "Viktor Orbán",
+      "Péter Magyar",
+      "Klára Dobrev",
+      "Gergely Karácsony"
+    ],
+    "correctAnswer": 1,
+    "explanation": "His Tisza party won.",
+    "date": "CA 3",
+    "topic": "",
+    "subject": "General Knowledge"
+  },
+  {
+    "question": "Who won the 2026 presidential election in Portugal?",
+    "options": [
+      "António José Seguro",
+      "André Ventura",
+      "Marcelo Rebelo de Sousa",
+      "Luís Montenegro"
+    ],
+    "correctAnswer": 0,
+    "explanation": "A former Socialist Party leader.",
+    "date": "CA 3",
+    "topic": "",
+    "subject": "General Knowledge"
+  },
+  {
+    "question": "Who became Chief Minister of Puducherry again in 2026?",
+    "options": [
+      "V. Narayanasamy",
+      "A. Namassivayam",
+      "V. Vaithilingam",
+      "N. Rangasamy"
+    ],
+    "correctAnswer": 3,
+    "explanation": "He leads the AINRC.",
+    "date": "CA 3",
+    "topic": "",
+    "subject": "General Knowledge"
+  },
+  {
+    "question": "Who was the Player of the Tournament in the 2026 Men's T20 World Cup?",
+    "options": [
+      "Suryakumar Yadav",
+      "Sanju Samson",
+      "Jasprit Bumrah",
+      "Abhishek Sharma"
+    ],
+    "correctAnswer": 1,
+    "explanation": "He scored 321 runs.",
+    "date": "CA 3",
+    "topic": "",
+    "subject": "General Knowledge"
+  },
+  {
+    "question": "Who won the Australian Open 2026 women's singles title?",
+    "options": [
+      "Elena Rybakina",
+      "Aryna Sabalenka",
+      "Iga Swiatek",
+      "Madison Keys"
+    ],
+    "correctAnswer": 0,
+    "explanation": "She beat Sabalenka.",
+    "date": "CA 3",
+    "topic": "",
+    "subject": "General Knowledge"
+  },
+  {
+    "question": "Who won the French Open 2026 women's singles title?",
+    "options": [
+      "Maja Chwalińska",
+      "Mirra Andreeva",
+      "Coco Gauff",
+      "Iga Swiatek"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Her first Grand Slam title.",
+    "date": "CA 3",
+    "topic": "",
+    "subject": "General Knowledge"
+  },
+  {
+    "question": "Who won the Wimbledon 2026 women's singles title?",
+    "options": [
+      "Linda Nosková",
+      "Aryna Sabalenka",
+      "Karolína Muchová",
+      "Iga Swiatek"
+    ],
+    "correctAnswer": 0,
+    "explanation": "A Czech player.",
+    "date": "CA 3",
+    "topic": "",
+    "subject": "General Knowledge"
+  },
+  {
+    "question": "Who won the FIDE Women's Candidates Tournament 2026?",
+    "options": [
+      "R. Vaishali",
+      "Zhu Jiner",
+      "Divya Deshmukh",
+      "Koneru Humpy"
+    ],
+    "correctAnswer": 0,
+    "explanation": "She earned a world title match.",
+    "date": "CA 3",
+    "topic": "",
+    "subject": "General Knowledge"
+  },
+  {
+    "question": "Who was the commander of the Artemis II mission?",
+    "options": [
+      "Reid Wiseman",
+      "Victor Glover",
+      "Jeremy Hansen",
+      "Randy Bresnik"
+    ],
+    "correctAnswer": 0,
+    "explanation": "A NASA astronaut.",
+    "date": "CA 3",
+    "topic": "",
+    "subject": "General Knowledge"
+  },
+  {
+    "question": "Which private company developed the Vikram-1 orbital rocket?",
+    "options": [
+      "Bellatrix Aerospace",
+      "Pixxel",
+      "Skyroot Aerospace",
+      "Agnikul Cosmos"
+    ],
+    "correctAnswer": 2,
+    "explanation": "A Hyderabad company.",
+    "date": "CA 3",
+    "topic": "",
+    "subject": "General Knowledge"
+  },
+  {
+    "question": "Micron's semiconductor facility inaugurated in February 2026 is located at:",
+    "options": [
+      "Mohali",
+      "Dholera",
+      "Sanand",
+      "Sriperumbudur"
+    ],
+    "correctAnswer": 2,
+    "explanation": "In Gujarat.",
+    "date": "CA 3",
+    "topic": "",
+    "subject": "General Knowledge"
+  },
+  {
+    "question": "Who was the Canadian astronaut aboard Artemis II?",
+    "options": [
+      "Jeremy Hansen",
+      "David Saint-Jacques",
+      "Joshua Kutryk",
+      "Chris Hadfield"
+    ],
+    "correctAnswer": 0,
+    "explanation": "First non-American to fly to the Moon's vicinity.",
+    "date": "CA 3",
+    "topic": "",
+    "subject": "General Knowledge"
+  },
+  {
+    "question": "Artemis II was launched from which facility?",
+    "options": [
+      "Kennedy Space Center",
+      "Wallops Flight Facility",
+      "Vandenberg Space Force Base",
+      "Johnson Space Center"
+    ],
+    "correctAnswer": 0,
+    "explanation": "In Florida.",
+    "date": "CA 3",
+    "topic": "",
+    "subject": "General Knowledge"
+  },
+  {
+    "question": "The multinational naval exercise MILAN 2026 was hosted at:",
+    "options": [
+      "Mumbai",
+      "Port Blair",
+      "Visakhapatnam",
+      "Kochi"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Held in February 2026.",
+    "date": "CA 3",
+    "topic": "",
+    "subject": "General Knowledge"
+  },
+  {
+    "question": "The IAF firepower exercise Vayu Shakti 2026 was held at:",
+    "options": [
+      "Jamnagar",
+      "Tezpur",
+      "Gwalior",
+      "Pokhran"
+    ],
+    "correctAnswer": 3,
+    "explanation": "In Rajasthan.",
+    "date": "CA 3",
+    "topic": "",
+    "subject": "General Knowledge"
+  },
+  {
+    "question": "Exercise Dharma Guardian is conducted between India and:",
+    "options": [
+      "Mongolia",
+      "South Korea",
+      "Vietnam",
+      "Japan"
+    ],
+    "correctAnswer": 3,
+    "explanation": "An army exercise.",
+    "date": "CA 3",
+    "topic": "",
+    "subject": "General Knowledge"
+  },
+  {
+    "question": "The Defence Acquisition Council cleared the purchase of 114 of which fighter in February 2026?",
+    "options": [
+      "Su-57",
+      "F-35",
+      "Rafale",
+      "Gripen"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Most are to be made in India.",
+    "date": "CA 3",
+    "topic": "",
+    "subject": "General Knowledge"
+  },
+  {
+    "question": "Exercise Yudh Abhyas is held between India and:",
+    "options": [
+      "France",
+      "Australia",
+      "United Kingdom",
+      "United States"
+    ],
+    "correctAnswer": 3,
+    "explanation": "An annual army exercise.",
+    "date": "CA 3",
+    "topic": "",
+    "subject": "General Knowledge"
+  },
+  {
+    "question": "India's rank in the World Happiness Report 2026 was:",
+    "options": [
+      "126th",
+      "94th",
+      "118th",
+      "116th"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Finland topped again.",
+    "date": "CA 3",
+    "topic": "",
+    "subject": "General Knowledge"
+  },
+  {
+    "question": "India's rank in the Corruption Perceptions Index 2025, released in 2026, was:",
+    "options": [
+      "96th",
+      "91st",
+      "85th",
+      "107th"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Published by Transparency International.",
+    "date": "CA 3",
+    "topic": "",
+    "subject": "General Knowledge"
+  },
+  {
+    "question": "Which country hosted World Environment Day 2026?",
+    "options": [
+      "South Korea",
+      "Azerbaijan",
+      "Kenya",
+      "Saudi Arabia"
+    ],
+    "correctAnswer": 1,
+    "explanation": "The focus was climate action.",
+    "date": "CA 3",
+    "topic": "",
+    "subject": "General Knowledge"
+  },
+  {
+    "question": "The UN Biodiversity Conference COP17 of October 2026 was hosted by:",
+    "options": [
+      "Colombia",
+      "Armenia",
+      "Azerbaijan",
+      "Türkiye"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Held in Yerevan.",
+    "date": "CA 3",
+    "topic": "",
+    "subject": "General Knowledge"
+  },
+  {
+    "question": "The theme of Earth Day 2026 was:",
+    "options": [
+      "Invest in Our Planet",
+      "Our Power, Our Planet",
+      "Restore Our Earth",
+      "Planet vs. Plastics"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Observed on 22 April.",
+    "date": "CA 3",
+    "topic": "",
+    "subject": "General Knowledge"
+  },
+  {
+    "question": "The United Nations declared 2026 as the International Year of the:",
+    "options": [
+      "Woman Farmer",
+      "Camelids",
+      "Millets",
+      "Cooperatives"
+    ],
+    "correctAnswer": 0,
+    "explanation": "It is also the year of volunteers for development.",
+    "date": "CA 3",
+    "topic": "",
+    "subject": "General Knowledge"
+  },
+  {
+    "question": "The theme of International Day of Yoga 2026 was:",
+    "options": [
+      "Yoga for One Earth, One Health",
+      "Yoga for Humanity",
+      "Yoga for Healthy Ageing",
+      "Yoga for Self and Society"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Observed on 21 June.",
+    "date": "CA 3",
+    "topic": "",
+    "subject": "General Knowledge"
+  },
+  {
+    "question": "Which city was named UNESCO World Book Capital for 2026?",
+    "options": [
+      "Strasbourg",
+      "Accra",
+      "Rio de Janeiro",
+      "Rabat"
+    ],
+    "correctAnswer": 3,
+    "explanation": "In Morocco.",
+    "date": "CA 3",
+    "topic": "",
+    "subject": "General Knowledge"
+  },
+  {
+    "question": "'Mother Mary Comes to Me' is a memoir by:",
+    "options": [
+      "Arundhati Roy",
+      "Kiran Desai",
+      "Jhumpa Lahiri",
+      "Banu Mushtaq"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Published in 2025.",
+    "date": "CA 3",
+    "topic": "",
+    "subject": "General Knowledge"
+  },
+  {
+    "question": "Which day is observed on 23 August to mark Chandrayaan-3's landing?",
+    "options": [
+      "National Science Day",
+      "National Technology Day",
+      "Engineers' Day",
+      "National Space Day"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Observed every year since 2024.",
+    "date": "CA 3",
+    "topic": "",
+    "subject": "General Knowledge"
+  }
+]
