@@ -1,0 +1,702 @@
+[
+  {
+    "question": "Which force opposes the motion of a ball rolling on the ground?",
+    "options": [
+      "Magnetic force",
+      "Sliding friction",
+      "Rolling friction",
+      "Static friction"
+    ],
+    "correctAnswer": 2,
+    "explanation": "A rolling body experiences rolling friction.",
+    "date": "NCERT 1",
+    "topic": "",
+    "subject": "General Knowledge"
+  },
+  {
+    "question": "Which is the SI base-unit form of the joule?",
+    "options": [
+      "kg m² s⁻³",
+      "kg m s⁻¹",
+      "kg m s⁻²",
+      "kg m² s⁻²"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Work = force × distance.",
+    "date": "NCERT 1",
+    "topic": "",
+    "subject": "General Knowledge"
+  },
+  {
+    "question": "Sound cannot travel through which of these?",
+    "options": [
+      "Air",
+      "Steel",
+      "Water",
+      "Vacuum"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Sound needs a material medium.",
+    "date": "NCERT 1",
+    "topic": "",
+    "subject": "General Knowledge"
+  },
+  {
+    "question": "Heat from the Sun reaches the Earth mainly by",
+    "options": [
+      "Conduction",
+      "Radiation",
+      "Convection",
+      "Diffusion"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Radiation needs no medium.",
+    "date": "NCERT 1",
+    "topic": "",
+    "subject": "General Knowledge"
+  },
+  {
+    "question": "The bending of light as it passes from one medium to another is called",
+    "options": [
+      "Diffraction",
+      "Refraction",
+      "Reflection",
+      "Dispersion"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Its speed changes between media.",
+    "date": "NCERT 1",
+    "topic": "",
+    "subject": "General Knowledge"
+  },
+  {
+    "question": "If the current through a fixed resistor is doubled for the same time, the heat produced becomes",
+    "options": [
+      "Two times",
+      "Four times",
+      "Eight times",
+      "Half"
+    ],
+    "correctAnswer": 1,
+    "explanation": "H = I²Rt.",
+    "date": "NCERT 1",
+    "topic": "",
+    "subject": "General Knowledge"
+  },
+  {
+    "question": "Who proposed the nuclear model of the atom after the gold foil experiment?",
+    "options": [
+      "Ernest Rutherford",
+      "J. J. Thomson",
+      "Niels Bohr",
+      "John Dalton"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Most alpha particles passed through, a few rebounded.",
+    "date": "NCERT 1",
+    "topic": "",
+    "subject": "General Knowledge"
+  },
+  {
+    "question": "Iron displaces copper from copper sulphate solution because iron is",
+    "options": [
+      "Less reactive than copper",
+      "More reactive than copper",
+      "A non-metal",
+      "Heavier than copper"
+    ],
+    "correctAnswer": 1,
+    "explanation": "A more reactive metal displaces a less reactive one.",
+    "date": "NCERT 1",
+    "topic": "",
+    "subject": "General Knowledge"
+  },
+  {
+    "question": "Which gas is released when an acid reacts with a metal hydrogencarbonate?",
+    "options": [
+      "Oxygen",
+      "Hydrogen",
+      "Carbon dioxide",
+      "Chlorine"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Products are salt, water and CO₂.",
+    "date": "NCERT 1",
+    "topic": "",
+    "subject": "General Knowledge"
+  },
+  {
+    "question": "Pepsin in the stomach begins the digestion of",
+    "options": [
+      "Cellulose",
+      "Fats",
+      "Proteins",
+      "Starch"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Pepsin works in an acidic medium.",
+    "date": "NCERT 1",
+    "topic": "",
+    "subject": "General Knowledge"
+  },
+  {
+    "question": "In a monohybrid cross of tall (Tt × Tt) pea plants, the phenotype ratio is",
+    "options": [
+      "1 : 2 : 1",
+      "1 : 1",
+      "9 : 3 : 3 : 1",
+      "3 : 1"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Three tall to one short.",
+    "date": "NCERT 1",
+    "topic": "",
+    "subject": "General Knowledge"
+  },
+  {
+    "question": "Malaria is caused by a",
+    "options": [
+      "Protozoan",
+      "Fungus",
+      "Virus",
+      "Bacterium"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Plasmodium is a protozoan.",
+    "date": "NCERT 1",
+    "topic": "",
+    "subject": "General Knowledge"
+  },
+  {
+    "question": "Which Harappan site is known for its elaborate water reservoirs?",
+    "options": [
+      "Harappa",
+      "Alamgirpur",
+      "Dholavira",
+      "Banawali"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Dholavira is in Kutch, Gujarat.",
+    "date": "NCERT 1",
+    "topic": "",
+    "subject": "General Knowledge"
+  },
+  {
+    "question": "Which Veda is associated with melodies and music?",
+    "options": [
+      "Atharvaveda",
+      "Yajurveda",
+      "Samaveda",
+      "Rigveda"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Its verses are meant to be sung.",
+    "date": "NCERT 1",
+    "topic": "",
+    "subject": "General Knowledge"
+  },
+  {
+    "question": "Which Ashokan edict describes the Kalinga war and his remorse?",
+    "options": [
+      "Minor Rock Edict I",
+      "Major Rock Edict XIII",
+      "Pillar Edict VII",
+      "Major Rock Edict I"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Rock Edict XIII.",
+    "date": "NCERT 1",
+    "topic": "",
+    "subject": "General Knowledge"
+  },
+  {
+    "question": "The Allahabad Pillar inscription praises which ruler?",
+    "options": [
+      "Kumaragupta I",
+      "Skandagupta",
+      "Chandragupta I",
+      "Samudragupta"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Composed by Harishena.",
+    "date": "NCERT 1",
+    "topic": "",
+    "subject": "General Knowledge"
+  },
+  {
+    "question": "Who introduced token currency in the Delhi Sultanate?",
+    "options": [
+      "Alauddin Khalji",
+      "Balban",
+      "Iltutmish",
+      "Muhammad bin Tughlaq"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Bronze and copper tokens.",
+    "date": "NCERT 1",
+    "topic": "",
+    "subject": "General Knowledge"
+  },
+  {
+    "question": "Akbar’s revenue system based on measured land is linked with",
+    "options": [
+      "Man Singh",
+      "Birbal",
+      "Todar Mal",
+      "Abul Fazl"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Known as the zabt system.",
+    "date": "NCERT 1",
+    "topic": "",
+    "subject": "General Knowledge"
+  },
+  {
+    "question": "The Company received the Diwani of Bengal, Bihar and Orissa in",
+    "options": [
+      "1765",
+      "1773",
+      "1757",
+      "1764"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Treaty of Allahabad.",
+    "date": "NCERT 1",
+    "topic": "",
+    "subject": "General Knowledge"
+  },
+  {
+    "question": "Birsa Munda led an uprising in the region of",
+    "options": [
+      "Bundelkhand",
+      "Khasi Hills",
+      "Chotanagpur",
+      "Malabar"
+    ],
+    "correctAnswer": 2,
+    "explanation": "The Munda Ulgulan of 1899–1900.",
+    "date": "NCERT 1",
+    "topic": "",
+    "subject": "General Knowledge"
+  },
+  {
+    "question": "The revolt of 1857 broke out on 10 May at",
+    "options": [
+      "Kanpur",
+      "Meerut",
+      "Delhi",
+      "Jhansi"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Sepoys then marched to Delhi.",
+    "date": "NCERT 1",
+    "topic": "",
+    "subject": "General Knowledge"
+  },
+  {
+    "question": "Satyashodhak Samaj was founded by",
+    "options": [
+      "Jyotirao Phule",
+      "M. G. Ranade",
+      "Keshub Chandra Sen",
+      "Dayanand Saraswati"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Founded in 1873.",
+    "date": "NCERT 1",
+    "topic": "",
+    "subject": "General Knowledge"
+  },
+  {
+    "question": "Gandhi withdrew the Non-Cooperation Movement after the incident at",
+    "options": [
+      "Kakori",
+      "Dandi",
+      "Chauri Chaura",
+      "Jallianwala Bagh"
+    ],
+    "correctAnswer": 2,
+    "explanation": "February 1922.",
+    "date": "NCERT 1",
+    "topic": "",
+    "subject": "General Knowledge"
+  },
+  {
+    "question": "The porous belt where streams disappear at the foot of the Shiwaliks is the",
+    "options": [
+      "Khadar",
+      "Terai",
+      "Bhangar",
+      "Bhabar"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Streams re-emerge in the Terai.",
+    "date": "NCERT 1",
+    "topic": "",
+    "subject": "General Knowledge"
+  },
+  {
+    "question": "Which soil is best known for growing cotton?",
+    "options": [
+      "Alluvial soil",
+      "Black soil",
+      "Arid soil",
+      "Laterite soil"
+    ],
+    "correctAnswer": 1,
+    "explanation": "It retains moisture well.",
+    "date": "NCERT 1",
+    "topic": "",
+    "subject": "General Knowledge"
+  },
+  {
+    "question": "Winter rain in north-west India is mainly brought by",
+    "options": [
+      "Retreating monsoon",
+      "Mango showers",
+      "Western disturbances",
+      "Loo"
+    ],
+    "correctAnswer": 2,
+    "explanation": "These systems move in from the Mediterranean region.",
+    "date": "NCERT 1",
+    "topic": "",
+    "subject": "General Knowledge"
+  },
+  {
+    "question": "Teak is the most dominant species of which forest?",
+    "options": [
+      "Tropical thorn",
+      "Mangrove",
+      "Montane",
+      "Tropical deciduous"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Also called monsoon forests.",
+    "date": "NCERT 1",
+    "topic": "",
+    "subject": "General Knowledge"
+  },
+  {
+    "question": "Which of these peninsular rivers flows west into the Arabian Sea?",
+    "options": [
+      "Krishna",
+      "Godavari",
+      "Narmada",
+      "Mahanadi"
+    ],
+    "correctAnswer": 2,
+    "explanation": "It flows through a rift valley.",
+    "date": "NCERT 1",
+    "topic": "",
+    "subject": "General Knowledge"
+  },
+  {
+    "question": "The S-wave shadow zone shows that the Earth’s outer core is",
+    "options": [
+      "Hollow",
+      "Liquid",
+      "Solid",
+      "Gaseous"
+    ],
+    "correctAnswer": 1,
+    "explanation": "S-waves cannot pass through liquids.",
+    "date": "NCERT 1",
+    "topic": "",
+    "subject": "General Knowledge"
+  },
+  {
+    "question": "A crescent-shaped sand dune is called a",
+    "options": [
+      "Delta",
+      "Barchan",
+      "Moraine",
+      "Cirque"
+    ],
+    "correctAnswer": 1,
+    "explanation": "A wind depositional landform.",
+    "date": "NCERT 1",
+    "topic": "",
+    "subject": "General Knowledge"
+  },
+  {
+    "question": "In Stage III of demographic transition, fertility and mortality are",
+    "options": [
+      "Low and high respectively",
+      "Both high",
+      "High and low respectively",
+      "Both low"
+    ],
+    "correctAnswer": 3,
+    "explanation": "As classified in NCERT Fundamentals of Human Geography.",
+    "date": "NCERT 1",
+    "topic": "",
+    "subject": "General Knowledge"
+  },
+  {
+    "question": "Kudremukh in Karnataka is known for",
+    "options": [
+      "Bauxite",
+      "Iron ore",
+      "Mica",
+      "Copper"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Western Ghats iron ore deposits.",
+    "date": "NCERT 1",
+    "topic": "",
+    "subject": "General Knowledge"
+  },
+  {
+    "question": "Which words were added to the Preamble by the 42nd Amendment?",
+    "options": [
+      "Justice and Liberty",
+      "Sovereign and Republic",
+      "Democratic and Fraternity",
+      "Socialist, Secular and Integrity"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Added in 1976.",
+    "date": "NCERT 1",
+    "topic": "",
+    "subject": "General Knowledge"
+  },
+  {
+    "question": "Which Article did Ambedkar call the heart and soul of the Constitution?",
+    "options": [
+      "Article 32",
+      "Article 14",
+      "Article 19",
+      "Article 21"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Right to constitutional remedies.",
+    "date": "NCERT 1",
+    "topic": "",
+    "subject": "General Knowledge"
+  },
+  {
+    "question": "Organisation of village panchayats is directed by",
+    "options": [
+      "Article 44",
+      "Article 50",
+      "Article 48A",
+      "Article 40"
+    ],
+    "correctAnswer": 3,
+    "explanation": "A Directive Principle.",
+    "date": "NCERT 1",
+    "topic": "",
+    "subject": "General Knowledge"
+  },
+  {
+    "question": "Who presides over a joint sitting of Parliament?",
+    "options": [
+      "Speaker of the Lok Sabha",
+      "President",
+      "Prime Minister",
+      "Vice-President"
+    ],
+    "correctAnswer": 0,
+    "explanation": "The President summons it; the Speaker presides.",
+    "date": "NCERT 1",
+    "topic": "",
+    "subject": "General Knowledge"
+  },
+  {
+    "question": "President’s Rule in a state is imposed under",
+    "options": [
+      "Article 365 only",
+      "Article 356",
+      "Article 360",
+      "Article 352"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Failure of constitutional machinery.",
+    "date": "NCERT 1",
+    "topic": "",
+    "subject": "General Knowledge"
+  },
+  {
+    "question": "The power and procedure to amend the Constitution are in",
+    "options": [
+      "Article 368",
+      "Article 280",
+      "Article 356",
+      "Article 13"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Part XX.",
+    "date": "NCERT 1",
+    "topic": "",
+    "subject": "General Knowledge"
+  },
+  {
+    "question": "The basic structure doctrine was laid down in",
+    "options": [
+      "Minerva Mills case",
+      "Maneka Gandhi case",
+      "Kesavananda Bharati case",
+      "Golaknath case"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Decided in 1973.",
+    "date": "NCERT 1",
+    "topic": "",
+    "subject": "General Knowledge"
+  },
+  {
+    "question": "Which Amendment gave constitutional status to municipalities?",
+    "options": [
+      "86th",
+      "74th",
+      "73rd",
+      "61st"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Part IXA and Twelfth Schedule.",
+    "date": "NCERT 1",
+    "topic": "",
+    "subject": "General Knowledge"
+  },
+  {
+    "question": "The Finance Commission is set up under",
+    "options": [
+      "Article 280",
+      "Article 315",
+      "Article 324",
+      "Article 263"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Constituted every five years or earlier.",
+    "date": "NCERT 1",
+    "topic": "",
+    "subject": "General Knowledge"
+  },
+  {
+    "question": "Which is a tertiary sector activity?",
+    "options": [
+      "Mining",
+      "Transport",
+      "Weaving cloth",
+      "Fishing"
+    ],
+    "correctAnswer": 1,
+    "explanation": "It provides a service.",
+    "date": "NCERT 1",
+    "topic": "",
+    "subject": "General Knowledge"
+  },
+  {
+    "question": "More people working on a farm than needed is called",
+    "options": [
+      "Frictional unemployment",
+      "Structural unemployment",
+      "Disguised unemployment",
+      "Cyclical unemployment"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Removing some would not reduce output.",
+    "date": "NCERT 1",
+    "topic": "",
+    "subject": "General Knowledge"
+  },
+  {
+    "question": "Which was a part of the 1991 liberalisation?",
+    "options": [
+      "Ending licensing for most industries",
+      "Starting the First Five Year Plan",
+      "Nationalising more banks",
+      "Raising import barriers"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Industrial licensing was largely abolished.",
+    "date": "NCERT 1",
+    "topic": "",
+    "subject": "General Knowledge"
+  },
+  {
+    "question": "The rate at which the RBI lends short-term funds to banks against securities is the",
+    "options": [
+      "Statutory liquidity ratio",
+      "Reverse repo rate",
+      "Cash reserve ratio",
+      "Repo rate"
+    ],
+    "correctAnswer": 3,
+    "explanation": "A key monetary policy tool.",
+    "date": "NCERT 1",
+    "topic": "",
+    "subject": "General Knowledge"
+  },
+  {
+    "question": "Which is not a dimension of the Human Development Index?",
+    "options": [
+      "Standard of living",
+      "Health",
+      "Education",
+      "Poverty ratio"
+    ],
+    "correctAnswer": 3,
+    "explanation": "HDI has three dimensions.",
+    "date": "NCERT 1",
+    "topic": "",
+    "subject": "General Knowledge"
+  },
+  {
+    "question": "The Planning Commission was set up in",
+    "options": [
+      "1950",
+      "1951",
+      "1947",
+      "1956"
+    ],
+    "correctAnswer": 0,
+    "explanation": "NITI Aayog replaced it in 2015.",
+    "date": "NCERT 1",
+    "topic": "",
+    "subject": "General Knowledge"
+  },
+  {
+    "question": "The rise in DDT concentration along a food chain is called",
+    "options": [
+      "Biomagnification",
+      "Eutrophication",
+      "Bioremediation",
+      "Succession"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Highest at the top trophic level.",
+    "date": "NCERT 1",
+    "topic": "",
+    "subject": "General Knowledge"
+  },
+  {
+    "question": "Eutrophication is mainly caused by excess",
+    "options": [
+      "Nitrogen and phosphorus",
+      "Argon and neon",
+      "Iron and silica",
+      "Calcium and sodium"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Nutrient enrichment causes algal blooms.",
+    "date": "NCERT 1",
+    "topic": "",
+    "subject": "General Knowledge"
+  },
+  {
+    "question": "National parks are an example of",
+    "options": [
+      "In-situ conservation",
+      "Captive breeding",
+      "Cryopreservation",
+      "Ex-situ conservation"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Species are protected in natural habitat.",
+    "date": "NCERT 1",
+    "topic": "",
+    "subject": "General Knowledge"
+  }
+]
