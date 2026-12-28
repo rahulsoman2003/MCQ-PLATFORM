@@ -1,0 +1,702 @@
+[
+  {
+    "question": "Which of these loses its data when power is switched off?",
+    "options": [
+      "RAM",
+      "ROM",
+      "SSD",
+      "DVD"
+    ],
+    "correctAnswer": 0,
+    "explanation": "RAM is volatile.",
+    "date": "NCERT 2",
+    "topic": "",
+    "subject": "General Knowledge"
+  },
+  {
+    "question": "A printer driver is an example of",
+    "options": [
+      "Application software",
+      "System software",
+      "Firmware of the monitor",
+      "A spreadsheet"
+    ],
+    "correctAnswer": 1,
+    "explanation": "It lets the OS control hardware.",
+    "date": "NCERT 2",
+    "topic": "",
+    "subject": "General Knowledge"
+  },
+  {
+    "question": "Which shortcut opens Find and Replace in MS Word?",
+    "options": [
+      "Ctrl + R",
+      "Ctrl + H",
+      "Ctrl + J",
+      "Ctrl + E"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Ctrl + F opens find/navigation.",
+    "date": "NCERT 2",
+    "topic": "",
+    "subject": "General Knowledge"
+  },
+  {
+    "question": "Which power state saves the session to disk and then powers off?",
+    "options": [
+      "Sign out",
+      "Lock",
+      "Sleep",
+      "Hibernate"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Sleep keeps it in RAM.",
+    "date": "NCERT 2",
+    "topic": "",
+    "subject": "General Knowledge"
+  },
+  {
+    "question": "Tall gopurams are a hallmark of which temple style?",
+    "options": [
+      "Nagara",
+      "Gandhara",
+      "Dravida",
+      "Pala"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Seen across South India.",
+    "date": "NCERT 2",
+    "topic": "",
+    "subject": "General Knowledge"
+  },
+  {
+    "question": "Sattriya is a classical dance of",
+    "options": [
+      "Odisha",
+      "Manipur",
+      "Kerala",
+      "Assam"
+    ],
+    "correctAnswer": 3,
+    "explanation": "It grew in Vaishnava monasteries called sattras.",
+    "date": "NCERT 2",
+    "topic": "",
+    "subject": "General Knowledge"
+  },
+  {
+    "question": "Pandit Shivkumar Sharma is associated with the",
+    "options": [
+      "Santoor",
+      "Sitar",
+      "Flute",
+      "Sarod"
+    ],
+    "correctAnswer": 0,
+    "explanation": "He brought santoor to the classical stage.",
+    "date": "NCERT 2",
+    "topic": "",
+    "subject": "General Knowledge"
+  },
+  {
+    "question": "Purandara Dasa is linked with which tradition?",
+    "options": [
+      "Hindustani music",
+      "Rabindra Sangeet",
+      "Carnatic music",
+      "Qawwali"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Often called its Pitamaha.",
+    "date": "NCERT 2",
+    "topic": "",
+    "subject": "General Knowledge"
+  },
+  {
+    "question": "Tholpavakoothu is a shadow puppetry of",
+    "options": [
+      "Tamil Nadu",
+      "Kerala",
+      "Karnataka",
+      "Andhra Pradesh"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Performed in Bhagavati temples.",
+    "date": "NCERT 2",
+    "topic": "",
+    "subject": "General Knowledge"
+  },
+  {
+    "question": "Pattachitra is chiefly associated with",
+    "options": [
+      "Rajasthan",
+      "Odisha",
+      "Gujarat",
+      "Bihar"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Also practised in West Bengal.",
+    "date": "NCERT 2",
+    "topic": "",
+    "subject": "General Knowledge"
+  },
+  {
+    "question": "The headquarters of South Western Railway is at",
+    "options": [
+      "Mysuru",
+      "Bengaluru",
+      "Hubballi",
+      "Secunderabad"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Karnataka.",
+    "date": "NCERT 2",
+    "topic": "",
+    "subject": "General Knowledge"
+  },
+  {
+    "question": "Marmagao port is at the mouth of which estuary?",
+    "options": [
+      "Periyar",
+      "Zuari",
+      "Mandovi",
+      "Narmada"
+    ],
+    "correctAnswer": 1,
+    "explanation": "It is in Goa.",
+    "date": "NCERT 2",
+    "topic": "",
+    "subject": "General Knowledge"
+  },
+  {
+    "question": "Atal Tunnel passes through which range?",
+    "options": [
+      "Shiwalik",
+      "Zanskar",
+      "Pir Panjal",
+      "Karakoram"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Near Rohtang in Himachal Pradesh.",
+    "date": "NCERT 2",
+    "topic": "",
+    "subject": "General Knowledge"
+  },
+  {
+    "question": "‘Playing It My Way’ is the autobiography of",
+    "options": [
+      "Kapil Dev",
+      "M. S. Dhoni",
+      "Sunil Gavaskar",
+      "Sachin Tendulkar"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Published in 2014.",
+    "date": "NCERT 2",
+    "topic": "",
+    "subject": "General Knowledge"
+  },
+  {
+    "question": "The Calcutta Cup is played between England and Scotland in",
+    "options": [
+      "Cricket",
+      "Football",
+      "Rugby",
+      "Golf"
+    ],
+    "correctAnswer": 2,
+    "explanation": "A rugby union trophy.",
+    "date": "NCERT 2",
+    "topic": "",
+    "subject": "General Knowledge"
+  },
+  {
+    "question": "The Venus Rosewater Dish goes to the winner of",
+    "options": [
+      "Wimbledon women’s singles",
+      "French Open women’s singles",
+      "Uber Cup",
+      "US Open mixed doubles"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Presented at Wimbledon.",
+    "date": "NCERT 2",
+    "topic": "",
+    "subject": "General Knowledge"
+  },
+  {
+    "question": "The Sahitya Akademi mainly promotes",
+    "options": [
+      "Scientific research",
+      "Performing arts",
+      "Visual arts",
+      "Literature in Indian languages"
+    ],
+    "correctAnswer": 3,
+    "explanation": "National academy of letters.",
+    "date": "NCERT 2",
+    "topic": "",
+    "subject": "General Knowledge"
+  },
+  {
+    "question": "The age of entry into Atal Pension Yojana is",
+    "options": [
+      "18–50 years",
+      "18–60 years",
+      "21–60 years",
+      "18–40 years"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Pension begins at 60.",
+    "date": "NCERT 2",
+    "topic": "",
+    "subject": "General Knowledge"
+  },
+  {
+    "question": "The Right to Information Act was enacted in",
+    "options": [
+      "2009",
+      "2005",
+      "2002",
+      "2013"
+    ],
+    "correctAnswer": 1,
+    "explanation": "It came into force that year.",
+    "date": "NCERT 2",
+    "topic": "",
+    "subject": "General Knowledge"
+  },
+  {
+    "question": "The Indian Statistical Institute was founded by",
+    "options": [
+      "Vikram Sarabhai",
+      "C. V. Raman",
+      "Homi Bhabha",
+      "P. C. Mahalanobis"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Founded in Kolkata in 1931.",
+    "date": "NCERT 2",
+    "topic": "",
+    "subject": "General Knowledge"
+  },
+  {
+    "question": "Which agreement aims to phase out ozone-depleting substances?",
+    "options": [
+      "Ramsar Convention",
+      "Basel Convention",
+      "Montreal Protocol",
+      "Kyoto Protocol"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Adopted in 1987.",
+    "date": "NCERT 2",
+    "topic": "",
+    "subject": "General Knowledge"
+  },
+  {
+    "question": "India’s literacy rate in Census 2011 was about",
+    "options": [
+      "74.04%",
+      "82.14%",
+      "68.34%",
+      "64.83%"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Provisional figure widely used in exams.",
+    "date": "NCERT 2",
+    "topic": "",
+    "subject": "General Knowledge"
+  },
+  {
+    "question": "What was India’s sex ratio (females per 1000 males) in Census 2011?",
+    "options": [
+      "943",
+      "972",
+      "933",
+      "919"
+    ],
+    "correctAnswer": 0,
+    "explanation": "919 is the child sex ratio.",
+    "date": "NCERT 2",
+    "topic": "",
+    "subject": "General Knowledge"
+  },
+  {
+    "question": "The Nobel Prize in Chemistry 2025 was shared by Kitagawa, Yaghi and",
+    "options": [
+      "Richard Robson",
+      "John Jumper",
+      "David Baker",
+      "Moungi Bawendi"
+    ],
+    "correctAnswer": 0,
+    "explanation": "For metal–organic frameworks.",
+    "date": "NCERT 2",
+    "topic": "",
+    "subject": "General Knowledge"
+  },
+  {
+    "question": "Who became Japan’s first woman Prime Minister in 2025?",
+    "options": [
+      "Seiko Noda",
+      "Yuriko Koike",
+      "Sanae Takaichi",
+      "Yoko Kamikawa"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Took office in October 2025.",
+    "date": "NCERT 2",
+    "topic": "",
+    "subject": "General Knowledge"
+  },
+  {
+    "question": "Operation Sindoor was launched in",
+    "options": [
+      "April 2024",
+      "February 2025",
+      "August 2025",
+      "May 2025"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Followed the Pahalgam attack.",
+    "date": "NCERT 2",
+    "topic": "",
+    "subject": "General Knowledge"
+  },
+  {
+    "question": "Which city was chosen to host the 2030 Commonwealth Games?",
+    "options": [
+      "Ahmedabad",
+      "Bhubaneswar",
+      "New Delhi",
+      "Abuja"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Confirmed in November 2025.",
+    "date": "NCERT 2",
+    "topic": "",
+    "subject": "General Knowledge"
+  },
+  {
+    "question": "National Unity Day on 31 October marks the birth anniversary of",
+    "options": [
+      "Subhas Chandra Bose",
+      "Sardar Patel",
+      "Lal Bahadur Shastri",
+      "B. R. Ambedkar"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Observed since 2014.",
+    "date": "NCERT 2",
+    "topic": "",
+    "subject": "General Knowledge"
+  },
+  {
+    "question": "The Sun Temple at Konark was built under",
+    "options": [
+      "Rajaraja I",
+      "Kapilendra Deva",
+      "Anantavarman Chodaganga",
+      "Narasimhadeva I"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Thirteenth century.",
+    "date": "NCERT 2",
+    "topic": "",
+    "subject": "General Knowledge"
+  },
+  {
+    "question": "The Sardar Sarovar Project is built on which river?",
+    "options": [
+      "Narmada",
+      "Mahi",
+      "Tapi",
+      "Sabarmati"
+    ],
+    "correctAnswer": 0,
+    "explanation": "The dam is in Gujarat.",
+    "date": "NCERT 2",
+    "topic": "",
+    "subject": "General Knowledge"
+  },
+  {
+    "question": "Which Article abolishes untouchability?",
+    "options": [
+      "Article 17",
+      "Article 18",
+      "Article 23",
+      "Article 15"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Part III of the Constitution.",
+    "date": "NCERT 2",
+    "topic": "",
+    "subject": "General Knowledge"
+  },
+  {
+    "question": "The maximum strength of the Rajya Sabha under the Constitution is",
+    "options": [
+      "250",
+      "238",
+      "260",
+      "245"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Of these, 12 are nominated.",
+    "date": "NCERT 2",
+    "topic": "",
+    "subject": "General Knowledge"
+  },
+  {
+    "question": "The anti-defection provisions are in which Schedule?",
+    "options": [
+      "Ninth",
+      "Eleventh",
+      "Tenth",
+      "Eighth"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Added by the 52nd Amendment.",
+    "date": "NCERT 2",
+    "topic": "",
+    "subject": "General Knowledge"
+  },
+  {
+    "question": "Which Amendment lowered the voting age from 21 to 18 years?",
+    "options": [
+      "61st",
+      "44th",
+      "73rd",
+      "42nd"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Passed in 1988 and in force from 1989.",
+    "date": "NCERT 2",
+    "topic": "",
+    "subject": "General Knowledge"
+  },
+  {
+    "question": "The Election Commission of India is provided for in",
+    "options": [
+      "Article 280",
+      "Article 324",
+      "Article 148",
+      "Article 315"
+    ],
+    "correctAnswer": 1,
+    "explanation": "It supervises elections.",
+    "date": "NCERT 2",
+    "topic": "",
+    "subject": "General Knowledge"
+  },
+  {
+    "question": "Who completed the construction of the Qutb Minar started by Aibak?",
+    "options": [
+      "Alauddin Khalji",
+      "Firuz Shah Tughlaq",
+      "Balban",
+      "Iltutmish"
+    ],
+    "correctAnswer": 3,
+    "explanation": "He was Aibak’s successor and son-in-law.",
+    "date": "NCERT 2",
+    "topic": "",
+    "subject": "General Knowledge"
+  },
+  {
+    "question": "The Third Battle of Panipat (1761) was fought between the Marathas and",
+    "options": [
+      "Nadir Shah",
+      "Ahmad Shah Abdali",
+      "Babur",
+      "Hemu"
+    ],
+    "correctAnswer": 1,
+    "explanation": "The Marathas were defeated.",
+    "date": "NCERT 2",
+    "topic": "",
+    "subject": "General Knowledge"
+  },
+  {
+    "question": "The Lahore session that declared Purna Swaraj (1929) was presided over by",
+    "options": [
+      "Mahatma Gandhi",
+      "Jawaharlal Nehru",
+      "Motilal Nehru",
+      "Subhas Chandra Bose"
+    ],
+    "correctAnswer": 1,
+    "explanation": "December 1929.",
+    "date": "NCERT 2",
+    "topic": "",
+    "subject": "General Knowledge"
+  },
+  {
+    "question": "The Buddha gave his first sermon at",
+    "options": [
+      "Kushinagar",
+      "Bodh Gaya",
+      "Sarnath",
+      "Lumbini"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Called Dharmachakra Pravartana.",
+    "date": "NCERT 2",
+    "topic": "",
+    "subject": "General Knowledge"
+  },
+  {
+    "question": "The Brihadisvara temple at Thanjavur was built by",
+    "options": [
+      "Krishnadevaraya",
+      "Rajaraja I",
+      "Narasimhavarman I",
+      "Rajendra I"
+    ],
+    "correctAnswer": 1,
+    "explanation": "A Chola monument.",
+    "date": "NCERT 2",
+    "topic": "",
+    "subject": "General Knowledge"
+  },
+  {
+    "question": "The Tropic of Cancer does NOT pass through",
+    "options": [
+      "Tripura",
+      "Odisha",
+      "Mizoram",
+      "Gujarat"
+    ],
+    "correctAnswer": 1,
+    "explanation": "It crosses eight states.",
+    "date": "NCERT 2",
+    "topic": "",
+    "subject": "General Knowledge"
+  },
+  {
+    "question": "Chilika lagoon is in",
+    "options": [
+      "Tamil Nadu",
+      "Andhra Pradesh",
+      "Odisha",
+      "Kerala"
+    ],
+    "correctAnswer": 2,
+    "explanation": "A brackish water lagoon.",
+    "date": "NCERT 2",
+    "topic": "",
+    "subject": "General Knowledge"
+  },
+  {
+    "question": "Nathu La pass is in",
+    "options": [
+      "Sikkim",
+      "Himachal Pradesh",
+      "Arunachal Pradesh",
+      "Uttarakhand"
+    ],
+    "correctAnswer": 0,
+    "explanation": "It links India with China.",
+    "date": "NCERT 2",
+    "topic": "",
+    "subject": "General Knowledge"
+  },
+  {
+    "question": "Which river is known as the ‘Sorrow of Bihar’?",
+    "options": [
+      "Ghaghara",
+      "Gandak",
+      "Son",
+      "Kosi"
+    ],
+    "correctAnswer": 3,
+    "explanation": "It often shifts its course.",
+    "date": "NCERT 2",
+    "topic": "",
+    "subject": "General Knowledge"
+  },
+  {
+    "question": "Deficiency of vitamin C causes",
+    "options": [
+      "Rickets",
+      "Night blindness",
+      "Scurvy",
+      "Beriberi"
+    ],
+    "correctAnswer": 2,
+    "explanation": "It affects the gums.",
+    "date": "NCERT 2",
+    "topic": "",
+    "subject": "General Knowledge"
+  },
+  {
+    "question": "Which hormone lowers blood glucose levels?",
+    "options": [
+      "Adrenaline",
+      "Glucagon",
+      "Insulin",
+      "Thyroxine"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Secreted by the pancreas.",
+    "date": "NCERT 2",
+    "topic": "",
+    "subject": "General Knowledge"
+  },
+  {
+    "question": "A body of mass 5 kg accelerates at 2 m/s². The net force on it is",
+    "options": [
+      "2.5 N",
+      "3 N",
+      "7 N",
+      "10 N"
+    ],
+    "correctAnswer": 3,
+    "explanation": "F = ma.",
+    "date": "NCERT 2",
+    "topic": "",
+    "subject": "General Knowledge"
+  },
+  {
+    "question": "The direct change of a solid into gas is called",
+    "options": [
+      "Sublimation",
+      "Condensation",
+      "Evaporation",
+      "Fusion"
+    ],
+    "correctAnswer": 0,
+    "explanation": "Camphor is an example.",
+    "date": "NCERT 2",
+    "topic": "",
+    "subject": "General Knowledge"
+  },
+  {
+    "question": "NABARD was established in",
+    "options": [
+      "1990",
+      "1982",
+      "1975",
+      "1969"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Apex bank for rural credit.",
+    "date": "NCERT 2",
+    "topic": "",
+    "subject": "General Knowledge"
+  },
+  {
+    "question": "GST was rolled out in India on",
+    "options": [
+      "1 January 2018",
+      "1 April 2017",
+      "1 April 2016",
+      "1 July 2017"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Enabled by the 101st Amendment.",
+    "date": "NCERT 2",
+    "topic": "",
+    "subject": "General Knowledge"
+  }
+]
