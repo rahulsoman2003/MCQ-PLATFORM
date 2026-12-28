@@ -42,5 +42,9 @@
   {
     "section": "CA 4",
     "file": "rrb_ntpc_new_set2.json"
+  },
+  {
+    "section": "NCERT 1",
+    "file": "rrb_set1_ncert_50.json"
   }
 ]
